@@ -1,0 +1,1 @@
+Copie para cá a pasta assets/personagens do site atual (*.jpg e a subpasta tinta/*.webp).

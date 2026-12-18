@@ -1,0 +1,181 @@
+{
+ "Lutador": {
+  "r": {
+   "1": "Habilidade Base – Corpo Treinado e Empolgação",
+   "2": "Reflexo Evasivo, Habilidade de Lutador",
+   "3": "Habilidade de Lutador",
+   "4": "2 Pontos de Atributo, Habilidade de Lutador",
+   "5": "Gosto pela Luta, Habilidade de Lutador",
+   "6": "Habilidade de Lutador",
+   "7": "Habilidade de Lutador",
+   "8": "2 Pontos de Atributo, Habilidade de Lutador",
+   "9": "Habilidade de Lutador",
+   "10": "Habilidade de Lutador",
+   "11": "Habilidade de Lutador",
+   "12": "2 Pontos de Atributo, Habilidade de Lutador",
+   "13": "Habilidade de Lutador",
+   "14": "Habilidade de Lutador",
+   "15": "Habilidade de Lutador",
+   "16": "2 Pontos de Atributo, Habilidade de Lutador",
+   "17": "Habilidade de Lutador",
+   "18": "Habilidade de Lutador",
+   "19": "Habilidade de Lutador",
+   "20": "Lutador Superior, 2 Pontos de Atributo, Habilidade de Lutador"
+  },
+  "n": [
+   "Ao invés de uma Habilidade de Lutador, você pode escolher receber um Talento.",
+   "Sempre que subir de nível, você recebe também uma aptidão amaldiçoada.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ },
+ "Especialista em Combate": {
+  "r": {
+   "1": "Habilidade Base – Repertório do Especialista e Artes do Combate",
+   "2": "Habilidade de Especialista em Combate",
+   "3": "Habilidade de Especialista em Combate",
+   "4": "2 Pontos de Atributo, Golpe Especial, Habilidade de Especialista em Combate",
+   "5": "Habilidade de Especialista em Combate",
+   "6": "Renovação pelo Sangue, Habilidade de Especialista em Combate",
+   "7": "Habilidade de Especialista em Combate",
+   "8": "2 Pontos de Atributo, Habilidade de Especialista em Combate",
+   "9": "Habilidade de Especialista em Combate",
+   "10": "Habilidade de Especialista em Combate",
+   "11": "Habilidade de Especialista em Combate",
+   "12": "2 Pontos de Atributo, Habilidade de Especialista em Combate",
+   "13": "Habilidade de Especialista em Combate",
+   "14": "Habilidade de Especialista em Combate",
+   "15": "Habilidade de Especialista em Combate",
+   "16": "2 Pontos de Atributo, Habilidade de Especialista em Combate",
+   "17": "Habilidade de Especialista em Combate",
+   "18": "Habilidade de Especialista em Combate",
+   "19": "Habilidade de Especialista em Combate",
+   "20": "Autossuficiente, 2 Pontos de Atributo, Habilidade de Especialista em Combate"
+  },
+  "n": [
+   "Ao invés de uma habilidade de Especialista em Combate, você pode escolher receber um talento.",
+   "Sempre que subir de nível, você recebe também uma aptidão amaldiçoada.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ },
+ "Especialista em Técnica": {
+  "r": {
+   "1": "Habilidade Base – Domínio dos Fundamentos e Conjuração Aprimorada",
+   "2": "Habilidade de Especialista em Técnicas",
+   "3": "Habilidade de Especialista em Técnicas",
+   "4": "2 Pontos de Atributo, Adiantar Evolução, Habilidade de Especialista em Técnicas",
+   "5": "Habilidade de Especialista em Técnicas",
+   "6": "Habilidade de Especialista em Técnicas",
+   "7": "Habilidade de Especialista em Técnicas",
+   "8": "2 Pontos de Atributo, Habilidade de Especialista em Técnicas",
+   "9": "Habilidade de Especialista em Técnicas",
+   "10": "Foco Amaldiçoado, Habilidade de Especialista em Técnicas",
+   "11": "Habilidade de Especialista em Técnicas",
+   "12": "2 Pontos de Atributo, Habilidade de Especialista em Técnicas",
+   "13": "Habilidade de Especialista em Técnicas",
+   "14": "Habilidade de Especialista em Técnicas",
+   "15": "Habilidade de Especialista em Técnicas",
+   "16": "2 Pontos de Atributo, Habilidade de Especialista em Técnicas",
+   "17": "Habilidade de Especialista em Técnicas",
+   "18": "Habilidade de Especialista em Técnicas",
+   "19": "Habilidade de Especialista em Técnicas",
+   "20": "2 Pontos de Atributo, Habilidade de Especialista em Técnicas, O Honrado"
+  },
+  "n": [
+   "Ao invés de uma Habilidade de Especialista em Técnica, você pode escolher receber um talento.",
+   "Sempre que subir de nível, você recebe também uma aptidão amaldiçoada.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ },
+ "Controlador": {
+  "r": {
+   "1": "Habilidade Base – Treinamento em Controle",
+   "2": "Habilidade de Controlador",
+   "3": "Habilidade de Controlador",
+   "4": "2 Pontos de Atributo, Controle Aprimorado, Habilidade de Controlador",
+   "5": "Habilidade de Controlador",
+   "6": "Apogeu, Habilidade de Controlador",
+   "7": "Habilidade de Controlador",
+   "8": "2 Pontos de Atributo, Habilidade de Controlador",
+   "9": "Habilidade de Controlador",
+   "10": "Reserva para Invocação, Habilidade de Controlador",
+   "11": "Habilidade de Controlador",
+   "12": "2 Pontos de Atributo, Habilidade de Controlador",
+   "13": "Habilidade de Controlador",
+   "14": "Habilidade de Controlador",
+   "15": "Habilidade de Controlador",
+   "16": "2 Pontos de Atributo, Habilidade de Controlador",
+   "17": "Habilidade de Controlador",
+   "18": "Habilidade de Controlador",
+   "19": "Habilidade de Controlador",
+   "20": "2 Pontos de Atributo, Habilidade de Controlador, Ápice do Controle"
+  },
+  "n": [
+   "Ao invés de uma Habilidade de Controlador, você pode escolher receber um talento.",
+   "Sempre que subir de nível, você recebe também uma aptidão amaldiçoada.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ },
+ "Suporte": {
+  "r": {
+   "1": "Habilidade Base – Suporte em Combate",
+   "2": "Habilidade de Suporte",
+   "3": "Presença Inspiradora, Habilidade de Suporte",
+   "4": "2 Pontos de Atributo, Habilidade de Suporte",
+   "5": "Versatilidade, Habilidade de Suporte",
+   "6": "Habilidade de Suporte",
+   "7": "Habilidade de Suporte",
+   "8": "2 Pontos de Atributo, Habilidade de Suporte",
+   "9": "Habilidade de Suporte",
+   "10": "Habilidade de Suporte, Medicina Infalível",
+   "11": "Habilidade de Suporte",
+   "12": "2 Pontos de Atributo, Habilidade de Suporte",
+   "13": "Habilidade de Suporte",
+   "14": "Habilidade de Suporte",
+   "15": "Habilidade de Suporte",
+   "16": "2 Pontos de Atributo, Habilidade de Suporte",
+   "17": "Habilidade de Suporte",
+   "18": "Habilidade de Suporte",
+   "19": "Habilidade de Suporte",
+   "20": "2 Pontos de Atributo, Habilidade de Suporte, Suporte Absoluto"
+  },
+  "n": [
+   "Ao invés de uma Habilidade de Suporte, você pode escolher receber um talento.",
+   "Sempre que subir de nível, você recebe também uma aptidão amaldiçoada.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ },
+ "Restringido": {
+  "r": {
+   "1": "Habilidade Base – Restrito pelos Céus",
+   "2": "Ataque Furtivo, Habilidade de Restringido",
+   "3": "Esquiva Sobre-humana, Habilidade de Restringido",
+   "4": "2 Pontos de Atributo, Dádiva do Céu, Habilidade de Restringido",
+   "5": "Habilidade de Restringido",
+   "6": "Habilidade de Restringido",
+   "7": "Habilidade de Restringido",
+   "8": "2 Pontos de Atributo, Dádiva do Céu, Habilidade de Restringido",
+   "9": "Habilidade de Restringido",
+   "10": "Restrição Definitiva, Habilidade de Restringido",
+   "11": "Habilidade de Restringido",
+   "12": "2 Pontos de Atributo, Dádiva do Céu, Habilidade de Restringido",
+   "13": "Habilidade de Restringido",
+   "14": "Habilidade de Restringido",
+   "15": "Habilidade de Restringido",
+   "16": "2 Pontos de Atributo, Dádiva do Céu, Habilidade de Restringido",
+   "17": "Habilidade de Restringido",
+   "18": "Habilidade de Restringido",
+   "19": "Habilidade de Restringido",
+   "20": "2 Pontos de Atributo, Dádiva do Céu, Habilidade de Restringido, Liberação do Destino"
+  },
+  "n": [
+   "Ao invés de receber uma Habilidade de Restringido, você pode escolher receber um talento.",
+   "No 10º nível você se torna mestre em uma perícia a sua escolha.",
+   "Nos níveis 5, 9, 13 e 17 seu bônus de treinamento aumenta em +1."
+  ]
+ }
+}

@@ -1,0 +1,282 @@
+import React,{useState,useEffect} from 'react';
+import {load,salvar,KEY} from './utils/storage.js';
+import {useAuth} from './hooks/useAuth.js';
+import {useNuvem,ROTULO_STATUS} from './hooks/useNuvem.js';
+import {PERS,Emblema,Decoracao,Heroi,lerImagem,GaleriaRetrato,Bar} from './components/Visual.jsx';
+import {ACC,ESPS,FEIT,CURA,DECO_TAB,INIT,ORIGENS,ATTRS,VIDA,PEN,CLAS,TRS,GRAUS,PERICIAS} from './data/regras.js';
+import {num,bt,mod,sg,classeDe} from './utils/calc.js';
+import {novoId} from './utils/id.js';
+import {ContaPainel} from './components/ContaPainel.jsx';
+import {Mestre} from './pages/Mestre.jsx';
+import {UI} from './components/UI.jsx';
+import renderCombate from './pages/Combate.jsx';
+import renderShikigami from './pages/Shikigami.jsx';
+import renderFeiticos from './pages/Feiticos.jsx';
+import renderInventario from './pages/Inventario.jsx';
+import renderHabilidades from './pages/Habilidades.jsx';
+import renderVitalidade from './pages/Vitalidade.jsx';
+import renderNotas from './pages/Notas.jsx';
+import renderLevelUp from './pages/LevelUp.jsx';
+import renderStatus from './pages/Status.jsx';
+import renderWizard from './pages/Wizard.jsx';
+
+export default function App(){
+ const [f,setF]=useState(load);
+ const [res,setRes]=useState(null);
+ const [hist,setHist]=useState([]);
+ const [ui,setUi]=useState({}),uiRef=React.useRef(ui);uiRef.current=ui;
+ const uv=(k,d="")=>ui[k]??d,setU=(k,v)=>setUi(p=>({...p,[k]:v})),campo=(k,d="")=>({value:uv(k,d),onChange:e=>setU(k,e.target.value)});
+ const [modo,setModo]=useState("normal");
+ const [tab,setTab]=useState("ficha");
+ const [mestre,setMestre]=useState(false);
+ const [conta,setConta]=useState(false),{user}=useAuth(),nuvem=useNuvem(f,setF,user);
+ const [busca,setBusca]=useState("");
+ const [sub,setSub]=useState("base");
+ const [fe,setFe]=useState({});
+ const [fm,setFm]=useState({});
+ const [bk,setBk]=useState("");
+ const [nf,setNf]=useState(null);
+ const [na,setNa]=useState(null);
+ const [lv,setLv]=useState(null);
+ const [faltam,setFaltam]=useState(null);
+ const [avOk,setAvOk]=useState(false);
+ const [votoLoading,setVotoLoading]=useState(false);
+ const [votoResultado,setVotoResultado]=useState(null);
+ const [votoErro,setVotoErro]=useState("");
+ const [votoApiKey,setVotoApiKey]=useState("");
+ const [votoMostrarChave,setVotoMostrarChave]=useState(false);
+ const [votoModelo,setVotoModelo]=useState("openai/gpt-4o-mini");
+ useEffect(()=>{const lista=[...Object.keys(PERS).map(k=>"assets/personagens/"+k+".jpg"),...[...Object.keys(PERS),"familia"].map(k=>"assets/personagens/tinta/"+k+".webp")];let feitos=0;const bad=[];
+  lista.forEach(u=>{const im=new Image();const fim=()=>{feitos++;if(feitos===lista.length)setFaltam({bad,total:lista.length})};im.onload=fim;im.onerror=()=>{bad.push(u);fim()};im.src=u})},[]);
+ const [wz,setWz]=useState({passo:0,metodo:"fixos",pool:[15,14,13,12,10,8],asg:{},pts:{FOR:10,DES:10,CON:10,INT:10,SAB:10,PRE:10},origem:"",cla:"",b21:{},bf:{},esp:"",chave:"INT",nome:"",nivel:1});
+ useEffect(()=>{const c=ACC[f.pronto?f.esp:wz.esp]||["#7c3aed","#8b5cf6","#a78bfa"],r=document.documentElement.style;r.setProperty("--acc",c[0]);r.setProperty("--acc2",c[1]);r.setProperty("--accl",c[2])},[f.esp,wz.esp,f.pronto]);
+ useEffect(()=>{salvar(KEY,f)},[f]);
+ const set=(k,v)=>setF(p=>({...p,[k]:v}));
+ const nivel=Math.max(1,Math.min(20,num(f.nivel)||1)),meio=Math.floor(nivel/2),B=bt(nivel),preparoMax=f.esp==="Especialista em Combate"?Math.max(0,nivel+mod(f.attrs.SAB)):0;
+ const temEnergiaReversa=(f.habs||[]).some(h=>(h.k||"hab")==="apt"&&(h.n||"").toUpperCase().includes("ENERGIA REVERSA"));
+ const aptControle=num((f.aptN||{})["Controle e Leitura"]),feiticariaTreinada=(f.graus||{})["Feitiçaria"]>=1;
+ const podeAprenderEnergiaReversa=nivel>=8&&aptControle>=3&&feiticariaTreinada;
+ const M=a=>mod(f.attrs[a]);
+ const bonusGrau=g=>g===2?B+Math.floor(B/2):g===1?B:0;
+const almaMax=f.pv[1],almaAt=Math.min(almaMax,f.alma??almaMax),almaPct=almaMax?almaAt/almaMax:1,estadoAlma=almaAt<=0?"Destruída":almaPct>=.75?"Estável":almaPct>=.5?"Danificado":almaPct>=.25?"Instável":"Crítico",almaPen={"Estável":0,"Danificado":3,"Instável":6,"Crítico":8,"Destruída":8}[estadoAlma],almaCusto={"Estável":0,"Danificado":2,"Instável":3,"Crítico":5,"Destruída":5}[estadoAlma];
+
+ function rolar(nome,partes,aviso){partes=[...partes,...(almaPen?[["Alma "+estadoAlma,-almaPen]]:[]),...((f.exaust||0)?[["Exaustão "+f.exaust,-f.exaust]]:[])];if(estadoAlma==="Crítico")aviso=(aviso?aviso+" ":"")+"Alma Crítica: role com desvantagem.";
+  const d=()=>1+Math.floor(Math.random()*20);
+  const a=d(),b=modo==="normal"?null:d();
+  const dado=b===null?a:modo==="vantagem"?Math.max(a,b):Math.min(a,b);
+  const total=dado+partes.reduce((s,p)=>s+p[1],0);
+  const r={nome,dado,dados:b===null?null:[a,b],modo,partes,total,aviso};
+  setRes(r);setHist(h=>[r,...h].slice(0,15));
+ }
+ const d20r=()=>1+Math.floor(Math.random()*20);
+ const rd=(expr,crit)=>{let tot=0,pt=[];String(expr||"").replace(/\s/g,"").replace(/([+-]?)(\d+)d(\d+)|([+-]?)(\d+)(?!d)/g,(m,s1,n,fc,s2,k)=>{if(n){const sgn=s1==="-"?-1:1,cnt=num(n)*(crit?2:1),rs=[];for(let i=0;i<cnt;i++)rs.push(1+Math.floor(Math.random()*num(fc)));tot+=sgn*rs.reduce((a,b)=>a+b,0);pt.push((s1==="-"?"−":"")+cnt+"d"+fc+" ["+rs.join(",")+"]")}else if(k){const v=(s2==="-"?-1:1)*num(k);tot+=v;pt.push(sg(v))}return m});return{tot,txt:pt.join(" ")}};
+ const mostrar=(r)=>{setRes(r);setHist(h=>[r,...h].slice(0,15))};
+ function atacar(nome,partes,dano,margem,extra){partes=[...partes,...(almaPen?[["Alma "+estadoAlma,-almaPen]]:[]),...((f.exaust||0)?[["Exaustão "+f.exaust,-f.exaust]]:[])];
+  const a=d20r(),b=modo==="normal"?null:d20r();
+  const dado=b===null?a:modo==="vantagem"?Math.max(a,b):Math.min(a,b);
+  const crit=dado>=(margem||20),total=dado+partes.reduce((t,x)=>t+x[1],0);
+  const linhas=[...(extra||[])];
+  if(dano){const r=rd(dano,crit);linhas.push("Dano se acertar"+(crit?" (crítico: dados ×2)":"")+": "+r.tot,r.txt)}
+  mostrar({nome,dado,dados:b===null?null:[a,b],modo,partes,total,linhas,tag:dado===20?"CRÍTICO — acerta sempre":crit?"CRÍTICO — acerta se superar a Defesa":dado===1?"DESASTRE — erra sempre; o alvo pode atacar você como reação":null});
+ }
+ const modAt=k=>M(k);
+ const rolaDano=(nome,expr)=>{const r=rd(expr,false);mostrar({nome,semD20:true,total:r.tot,partes:[],linhas:[r.txt]})};
+ const partesBase=(attr,grau,outros)=>[[`Mod. ${attr}`,M(attr)],["½ Nível",meio],...(grau?[[grau===2?"Treinamento (Mestre)":"Treinamento",bonusGrau(grau)]]:[]),...(outros?[["Outros",outros]]:[])];
+
+ const espInfo=ESPS[f.esp]||[0,0];
+ const limite=8+2*M("FOR"),ocup=f.itens.reduce((t,i)=>t+(+i.q||0)*(+i.e||0),0),sobre=ocup>limite,imposs=ocup>limite*2;
+ const bonUni=f.itens.filter(i=>i.t==="uniforme"&&i.eq).reduce((t,i)=>t+num(i.def),0);
+ const defesa=10+M("DES")+meio+num(f.defOutros)+bonUni-(sobre?5:0);
+ const percGrau=f.graus["Percepção"]||0;
+ const atencao=10+M("SAB")+meio+bonusGrau(percGrau)+num(f.outros["Percepção"]);
+ const D20=<svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 2l-4 9h8zM3 7l5 4M21 7l-5 4M8 11l4 11 4-11M3 17l5-6M21 17l-5-6"/></svg>;
+ const DiceBtn=({onClick})=><button onClick={onClick} title="Rolar d20" className="p-1.5 rounded-lg bg-violet-600 hover:bg-violet-500 active:scale-95 text-white">{D20}</button>;
+
+
+ const CARD="bg-[#12121f] border border-[#26263f] rounded-xl p-3";
+ const BTN="px-3 py-1 rounded-lg bg-[#26263f] hover:bg-[#33335a] text-sm";
+ const PRI="px-3 py-1 rounded-lg bg-violet-600 hover:bg-violet-500 text-sm text-white disabled:bg-[#26263f] disabled:text-gray-500";
+ const upd=(id,patch)=>set("itens",f.itens.map(i=>i.id===id?{...i,...patch}:i));
+
+
+ const Combate=(...args)=>renderCombate({f,nivel,M,meio,B,atacar,rd,mostrar,fm,set,CARD,DiceBtn,setFm,hist,PRI,setF,BTN,rolar,setNa,na,setTab,bonusGrau,partesBase},...args);
+
+
+ const Shiki=(...args)=>renderShikigami({f,set,CARD,PRI,setF,BTN,setTab,fm,setFm,DiceBtn,atacar,rd,mostrar,rolar},...args);
+ const CombateRaiz=()=>{const cs=fm.cs||"ataques",n=(f.shiki||[]).length;
+  return <div className="space-y-4"><div className="grid grid-cols-2 gap-1">{[["ataques","Ataques"],["shiki","Shikigamis"+(n?" ("+n+")":"")]].map(([k,t])=><button key={k} onClick={()=>setFm({...fm,cs:k})} className={"py-2 rounded-lg text-sm font-semibold "+(cs===k?"bg-violet-600 text-white":"bg-[#161616] border border-[#2a2a2a] text-gray-300")}>{t}</button>)}</div>{cs==="shiki"?Shiki():Combate()}</div>};
+ const defFe=(nv,tipo)=>{const T=FEIT[nv];return{custo:tipo==="marcial"?0:T[1],alcance:T[5]+" m",area:tipo==="area"&&T[6]?T[6]+" m":"",dano:tipo==="tr"?T[2]:tipo==="atq"?T[3]:tipo==="area"?(T[4]||T[2]):tipo==="cura"&&CURA[nv]?CURA[nv][0]:"",rec:tipo==="marcial"?"Estamina":"PE"}};
+ const addSp=(b)=>set("spells",[...f.spells,{...b,classe:classeDe(b),id:novoId(),fonte:b.fonte||"livro"}]);
+ const Feiticos=(...args)=>renderFeiticos({nivel,f,meio,M,fm,set,mostrar,setTab,setFm,rd,atacar,B,PRI,addSp,nf,BTN,setNf,defFe,CARD,campo,uv,setU},...args);
+
+ const Inventario=(...args)=>renderInventario({fm,nivel,set,f,M,meio,B,atacar,ocup,limite,CARD,imposs,sobre,bonUni,setFm,PRI,upd,DiceBtn},...args);
+
+ const Habilidades=(...args)=>renderHabilidades({busca,fe,f,fm,set,setSub,sub,nivel,podeAprenderEnergiaReversa,setFe,setBusca,setFm,BTN,setF},...args);
+
+ const Vitalidade=(...args)=>renderVitalidade({f,uv,d20r,mostrar,set,setF,CARD,PRI,BTN,campo,almaPen,estadoAlma,almaAt,almaMax,rolar,partesBase,B,setU,setVotoResultado,setVotoErro,votoMostrarChave,votoApiKey,setVotoApiKey,setVotoMostrarChave,votoModelo,setVotoModelo,votoLoading,votoErro,votoResultado,nivel,setVotoLoading,uiRef,ui},...args);
+const Notas=(...args)=>renderNotas({f,set,CARD,BTN,setBk,PRI,setF,bk},...args);
+
+
+
+ const Aviso=()=>faltam&&faltam.bad.length>0&&!avOk?<div className="fixed bottom-2 left-2 right-2 z-50 max-w-xl mx-auto bg-amber-900/95 border border-amber-500 rounded-xl p-3 text-xs text-amber-100 shadow-xl">
+  <div className="flex justify-between gap-2"><b>Imagens não encontradas ({faltam.bad.length} de {faltam.total})</b><button className="underline" onClick={()=>setAvOk(true)}>fechar</button></div>
+  <p className="mt-1">O app procurou estes arquivos e não achou. Confira se a pasta <b>assets</b> foi enviada junto com o index.html e se nomes e extensões são idênticos (maiúsculas contam).</p>
+  <p className="mt-1 break-all">Endereço esperado, por exemplo: {new URL(faltam.bad[0],location.href).href}</p>
+  <details className="mt-1"><summary className="cursor-pointer">Ver lista completa</summary><ul className="mt-1 max-h-40 overflow-y-auto">{faltam.bad.map(u=><li key={u} className="break-all">{u}</li>)}</ul></details></div>:null;
+ const Avatar=(sz)=>f.retrato?<img src={f.retrato} alt="" style={{width:sz,height:sz,borderColor:"var(--acc)"}} className="selo rounded-full object-cover object-top bg-white shrink-0"/>:<span style={{width:sz,height:sz,color:"var(--acc)",borderColor:"var(--acc)"}} className="selo rounded-full bg-[#12121f] flex items-center justify-center shrink-0"><Emblema k={f.esp} s={Math.round(sz*0.6)}/></span>;
+ const LevelUp=(...args)=>renderLevelUp({lv,f,nivel,setF,setLv,BTN,B,PRI},...args);
+ const NAVI={ficha:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/>',combate:'<path d="M5 4l14 14M19 4L5 18M3 6l3-3M21 6l-3-3M7 20l-3-3M17 20l3-3"/>',feiticos:'<circle cx="12" cy="12" r="2"/><path d="M12 7a5 5 0 1 1-5 5M12 2.5a9.5 9.5 0 1 1-9.5 9.5"/>',pessoa:'<rect x="5" y="8" width="14" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',notas:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>'},GRUPOS=[{id:"ficha",nome:"Ficha",tabs:[["ficha","Resumo"],["pericias","Perícias"]]},{id:"combate",nome:"Combate",tabs:[["combate","Ataques e Shikigamis"],["vida","Vida e Alma"]]},{id:"feiticos",nome:"Feitiços",tabs:[["feiticos","Feitiços"]]},{id:"pessoa",nome:"Personagem",tabs:[["hab","Habilidades"],["inv","Inventário"],["prog","Evolução"]]},{id:"notas",nome:"Notas",tabs:[["notas","Notas"]]}],
+grupoAtual=GRUPOS.find(g=>g.tabs.some(t=>t[0]===tab))||GRUPOS[0],irTab=k=>{setTab(k);try{window.scrollTo({top:0})}catch(e){}};
+const Status=(...args)=>renderStatus({Avatar,f,nivel,temEnergiaReversa,set,preparoMax,almaPen,almaCusto,estadoAlma,defesa,setLv},...args);
+
+ const Wizard=(...args)=>renderWizard({wz,setWz,setF,setTab,Aviso,setMestre,setConta,user,CARD,PRI,BTN,set},...args);
+
+ const PainelConta=conta?<ContaPainel user={user} nuvem={nuvem} f={f} mestre={null} onFechar={()=>setConta(false)}/>:null;
+ if(mestre)return <Mestre onSair={()=>setMestre(false)}/>;
+ if(!f.pronto)return <>{Wizard()}{PainelConta}</>;
+ return <>{PainelConta}<Decoracao key={tab} par={DECO_TAB[tab]||DECO_TAB.ficha}/>{Aviso()}<div className="palco max-w-5xl mx-auto p-3 sm:p-5 space-y-4">
+  <Heroi><header className="flex flex-wrap items-center justify-between gap-3">
+   <div className="flex items-center gap-3">{Avatar(56)}<div><h1 className="jp text-2xl sm:text-3xl font-extrabold tracking-tight"><span className="text-violet-400">F&amp;M:</span> Feiticeiros</h1><p className="text-xs text-gray-300">{f.nome||"Feiticeiro sem nome"}{f.esp?" · "+f.esp:""}{f.nivel?" · Nível "+f.nivel:""}</p></div></div>
+   <div className="flex flex-wrap items-center gap-2 text-sm">
+    <span className="text-gray-400">Rolagem:</span>
+    {["desvantagem","normal","vantagem"].map(m=><button key={m} onClick={()=>setModo(m)} className={"px-2 py-1 rounded-lg capitalize "+(modo===m?"bg-violet-600 text-white":"bg-[#1b1b30] text-gray-300")}>{m}</button>)}
+    <button onClick={()=>setConta(true)} className="px-2 py-1 rounded-lg bg-[#1b1b30] text-emerald-300 inline-flex items-center gap-1.5">{user&&user.photoURL&&<img src={user.photoURL} alt="" referrerPolicy="no-referrer" className="w-4 h-4 rounded-full"/>}{user?(user.displayName||user.email||"Conta").split(/[ @]/)[0]:"Entrar"}</button>
+    {user&&<span role="status" aria-live="polite" className={"text-[11px] "+(nuvem.status==="erro"?"text-red-300":nuvem.status==="offline"?"text-amber-300":"text-gray-400")}>{ROTULO_STATUS[nuvem.status]}</span>}
+     <button onClick={()=>setMestre(true)} className="px-2 py-1 rounded-lg bg-[#1b1b30] text-violet-300">Modo Mestre</button>
+    <button onClick={async()=>{if(await UI.confirm("Refazer a criação do personagem? Atributos, origem e especialização serão redefinidos."))set("pronto",false)}} className="px-2 py-1 rounded-lg bg-[#1b1b30] text-violet-300">Refazer criação</button>
+    <button onClick={async()=>{if(await UI.confirm("Apagar toda a ficha?")){setF(INIT);setHist([])}}} className="px-2 py-1 rounded-lg bg-[#1b1b30] text-red-300">Limpar</button>
+   </div>
+  </header></Heroi>
+
+ <div className="sticky top-0 z-30 bg-[#0a0a12]/95 pb-1 pt-1 space-y-1">{Status()}
+  <nav className="navprinc grid grid-cols-5 gap-1" aria-label="Seções do site">
+   {GRUPOS.map(g=>{const ativo=g.id===grupoAtual.id,alerta=g.id==="combate"&&f.pv[0]<=0;return <button key={g.id} onClick={()=>irTab(ativo?tab:g.tabs[0][0])} aria-current={ativo?"page":undefined} className={"relative min-h-[44px] px-1 rounded-lg text-[11px] sm:text-sm font-semibold leading-tight "+(ativo?"bg-violet-600 text-white":"bg-[#1b1b30] text-gray-300")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={{__html:NAVI[g.id]}}/><span>{g.nome}</span>{alerta&&<span className="absolute top-1 right-1 w-2.5 h-2.5 rounded-full bg-red-500" title="PV 0: veja Vida e Alma"/>}</button>})}
+   </nav>
+   {grupoAtual.tabs.length>1&&<div className="flex gap-1">{grupoAtual.tabs.map(([k,n])=><button key={k} onClick={()=>irTab(k)} className={"flex-1 min-h-[40px] px-2 rounded-lg text-xs sm:text-sm "+(tab===k?"bg-[#33335a] text-white font-semibold":"bg-[#161626] text-gray-300")}>{n}</button>)}</div>}
+  </div>
+  {tab==="combate"&&CombateRaiz()}{tab==="vida"&&Vitalidade("vida")}{tab==="prog"&&Vitalidade("prog")}{tab==="feiticos"&&Feiticos()}{tab==="inv"&&Inventario()}{tab==="hab"&&Habilidades()}{tab==="notas"&&Notas()}
+  {tab==="ficha"&&<>
+  <section className="flex items-center gap-3 bg-[#12121f] border border-[#26263f] rounded-xl p-3">{Avatar(64)}<div className="text-sm space-y-1 min-w-0"><div className="flex flex-wrap gap-2"><label className="cursor-pointer px-3 py-1 rounded-lg bg-[#26263f] hover:bg-[#33335a] text-sm">Enviar retrato<input type="file" accept="image/*" className="hidden" onChange={e=>lerImagem(e.target.files[0],d=>set("retrato",d))}/></label>{f.retrato&&<button className="px-3 py-1 rounded-lg bg-[#26263f] text-red-300 text-sm" onClick={()=>set("retrato","")}>Remover</button>}</div><p className="text-xs text-gray-500">Envie uma imagem sua ou escolha um personagem abaixo. O retrato fica salvo só neste navegador. Sem retrato, aparece o emblema da especialização.</p><GaleriaRetrato atual={f.retrato} onPick={v=>set("retrato",v)}/></div></section>
+  <section className="grid grid-cols-2 md:grid-cols-4 gap-2 bg-[#12121f] border border-[#26263f] rounded-xl p-3">
+   <label className="col-span-2 text-xs text-gray-400">Nome do Personagem<input className="w-full text-base" value={f.nome} onChange={e=>set("nome",e.target.value)}/></label>
+   <label className="text-xs text-gray-400">Nível (1-20)<input type="number" min="1" max="20" className="w-full text-base" value={f.nivel} onChange={e=>set("nivel",e.target.value)}/></label>
+   <label className="text-xs text-gray-400">Origem<select className="w-full text-base" value={f.origem} onChange={e=>setF(p=>({...p,origem:e.target.value,cla:"",esp:e.target.value==="Restringido"?"Restringido":p.esp}))}><option value="">—</option>{Object.keys(ORIGENS).map(k=><option key={k}>{k}</option>)}</select></label>
+   <label className="col-span-2 md:col-span-3 text-xs text-gray-400">Especialização
+    <select className="w-full text-base" value={f.esp} onChange={e=>set("esp",e.target.value)}>{Object.keys(ESPS).map(k=><option key={k}>{k}</option>)}</select></label>
+   <div className="flex gap-1 items-end"><label className="text-xs text-gray-400 flex-1">Atrib. chave<select className="w-full" value={f.chave} onChange={e=>set("chave",e.target.value)}>{ATTRS.map(([k])=><option key={k}>{k}</option>)}</select></label>
+   <button className="text-xs rounded-lg bg-[#26263f] hover:bg-[#33335a] px-2 py-2" title="PV: fixo do 1º nível + valor fixo por nível + CON. PE: valor da especialização por nível (+ mod. chave uma vez)." onClick={()=>{const [v1,,fx]=VIDA[f.esp],c=M("CON"),pv=v1+c+(nivel-1)*(fx+c),pn=PEN[f.esp],pe=f.esp==="Restringido"?0:pn*nivel+(["Especialista em Técnica","Controlador","Suporte"].includes(f.esp)?M(f.chave):0),es=f.esp==="Restringido"?4*nivel:f.est[1];setF(p=>({...p,pv:[pv,pv],pe:[pe,pe],est:[es,es]}))}}>Calcular PV/PE/Estamina máx.</button></div>
+  </section>
+
+  <section className="bg-[#12121f] border border-[#26263f] rounded-xl p-3 space-y-2">
+   <b className="text-violet-300 text-sm">Atributos e níveis de aptidão</b>
+   <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center">{ATTRS.map(([k])=><div key={k} className="bg-[#161626] rounded-lg p-2"><div className="text-xs text-gray-400">{k}</div><div className="text-lg font-bold">{f.attrs[k]}</div><div className="text-xs text-violet-300">{sg(M(k))}</div></div>)}</div>
+   <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">{["Aura","Controle e Leitura","Domínio","Barreira","Energia Reversa"].map(k=><label key={k} className="bg-[#161626] rounded-lg p-2 text-center block"><div className="text-[11px] text-gray-400">{k}</div><input aria-label={"Nível de aptidão: "+k} type="number" min="0" max="5" step="1" className="w-full text-center text-lg font-bold bg-transparent border border-[#383852] rounded mt-1" value={num((f.aptN||{})[k])} onChange={e=>set("aptN",{...(f.aptN||{}),[k]:Math.max(0,Math.min(5,num(e.target.value)))})}/><div className="text-[10px] text-gray-500">de 5</div></label>)}</div>
+   <p className="text-xs text-gray-400">Energia Reversa: requer nível 8, Controle e Leitura 3 e Feitiçaria Treinada. {podeAprenderEnergiaReversa?"Pré-requisitos atendidos.":"Pré-requisitos ainda não atendidos."}</p>
+  </section>
+
+  {ORIGENS[f.origem]&&<section className="bg-[#12121f] border border-[#26263f] rounded-xl p-3 text-sm space-y-1">
+   <div><b className="text-violet-300">{f.origem}</b> — <span className="text-gray-400">Atributos: {ORIGENS[f.origem][0]}</span></div>
+   <p className="text-gray-300">{ORIGENS[f.origem][1]}</p>
+   {f.origem==="Herdado"&&<div className="pt-1">
+    <select className="text-base" value={f.cla} onChange={e=>set("cla",e.target.value)}><option value="">Escolha o clã</option>{Object.keys(CLAS).map(k=><option key={k}>{k}</option>)}</select>
+    {CLAS[f.cla]&&<div className="mt-2"><span className="text-gray-400">Atributos: {CLAS[f.cla][0]}</span><p className="text-gray-300">{CLAS[f.cla][1]}</p></div>}
+   </div>}
+  </section>}
+
+  <section className="grid md:grid-cols-3 gap-2">
+   <Bar label="PV — Pontos de Vida" color="#ef4444" val={f.pv} onChange={v=>set("pv",v)}/>
+   {f.esp==="Restringido"?<Bar label="Estamina" color="#f59e0b" val={f.est} onChange={v=>set("est",v)}/>:<Bar label="PE — Energia Amaldiçoada" color="#8b5cf6" val={f.pe} onChange={v=>set("pe",v)}/>}
+   {f.esp==="Especialista em Combate"&&<Bar label="PP — Pontos de Preparo" color="#f97316" val={[f.pp?.[0]||0,preparoMax]} onChange={v=>set("pp",[Math.max(0,Math.min(preparoMax,v[0])),preparoMax])}/>}
+   {(temEnergiaReversa||((f.aptN||{})["Energia Reversa"]||0)>0||(f.per||[0,0])[1]>0)&&<Bar label="PER — Energia Reversa" color="#34d399" val={f.per||[0,0]} onChange={v=>set("per",[Math.max(0,Math.min(Math.max(0,v[1]),v[0])),Math.max(0,v[1])])}/>}
+  </section>
+
+  <section className="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center">
+   {[["Bônus Treino",sg(B)],["Defesa",defesa],["Atenção",atencao],["Deslocamento",(f.desloc-(sobre?4.5:0))+" m"],["Integridade Alma",almaAt+"/"+almaMax],["Iniciativa",sg(M("DES")+num(f.iniOutros))]].map(([l,v])=>
+    <div key={l} className="bg-[#12121f] border border-[#26263f] rounded-xl p-2"><div className="text-[11px] text-gray-400">{l}</div><div className="text-xl font-bold">{v}</div></div>)}
+  </section>
+  <div className="flex flex-wrap gap-3 text-xs text-gray-400 items-center">
+   <label>Outros Defesa <input type="number" className="w-14" value={f.defOutros} onChange={e=>set("defOutros",e.target.value)}/></label>
+   <label>Outros Iniciativa <input type="number" className="w-14" value={f.iniOutros} onChange={e=>set("iniOutros",e.target.value)}/></label>
+   <label>Deslocamento (m) <input type="number" className="w-14" value={f.desloc} onChange={e=>set("desloc",num(e.target.value))}/></label>
+   <span className="flex items-center gap-1">Rolar Iniciativa <DiceBtn onClick={()=>rolar("Iniciativa",[["Mod. DES",M("DES")],...(num(f.iniOutros)?[["Outros",num(f.iniOutros)]]:[])])}/></span>
+  </div>
+
+  <section>
+   <h2 className="font-bold mb-2">Atributos</h2>
+   <div className="grid grid-cols-3 md:grid-cols-6 gap-2">
+    {ATTRS.map(([k,n])=><div key={k} className="bg-[#12121f] border border-[#26263f] rounded-xl p-2 text-center">
+     <div className="text-xs text-gray-400">{n}</div>
+     <div className="text-2xl font-black text-violet-300">{sg(M(k))}</div>
+     <div className="flex items-center justify-center gap-1 mt-1">
+      <button className="w-6 h-6 rounded bg-[#26263f]" onClick={()=>set("attrs",{...f.attrs,[k]:Math.max(1,f.attrs[k]-1)})}>−</button>
+      <input type="number" className="w-12 text-center" value={f.attrs[k]} onChange={e=>set("attrs",{...f.attrs,[k]:Math.max(1,Math.min(30,num(e.target.value)))})}/>
+      <button className="w-6 h-6 rounded bg-[#26263f]" onClick={()=>set("attrs",{...f.attrs,[k]:Math.min(30,f.attrs[k]+1)})}>+</button>
+     </div>
+     <div className="text-[11px] text-gray-500 mt-1">{k}</div>
+    </div>)}
+   </div>
+  </section>
+
+  <div className="grid md:grid-cols-2 gap-4">
+   <section>
+    <h2 className="font-bold mb-2">Testes de Resistência</h2>
+    <div className="space-y-1">
+     {TRS.map(([n,a])=>{const g=f.graus["TR:"+n]||0,o=num(f.outros["TR:"+n]);
+      return <div key={n} className="flex items-center gap-2 bg-[#12121f] border border-[#26263f] rounded-lg p-2">
+       <button onClick={()=>set("graus",{...f.graus,["TR:"+n]:(g+1)%3})} className={"text-[11px] w-20 rounded py-1 "+(g===2?"bg-amber-500 text-black":g===1?"bg-violet-700":"bg-[#26263f] text-gray-400")}>{GRAUS[g]}</button>
+       <div className="flex-1"><b>{n}</b> <span className="text-xs text-gray-400">({a})</span></div>
+       <input type="number" title="Outros bônus" className="w-12 text-center" value={f.outros["TR:"+n]||0} onChange={e=>set("outros",{...f.outros,["TR:"+n]:e.target.value})}/>
+       <span className="w-10 text-right font-bold">{sg(M(a)+meio+bonusGrau(g)+o)}</span>
+       <DiceBtn onClick={()=>rolar("TR "+n,partesBase(a,g,o))}/>
+      </div>})}
+    </div>
+   </section>
+
+   <section>
+    <h2 className="font-bold mb-2">Histórico</h2>
+    <div className="space-y-1 text-sm max-h-72 overflow-y-auto">
+     {hist.length===0&&<p className="text-gray-500">Nenhuma rolagem ainda.</p>}
+     {hist.map((h,i)=><div key={i} className="flex justify-between bg-[#12121f] border border-[#26263f] rounded-lg px-3 py-1.5">
+      <span>{h.nome}</span><span className="text-gray-400">{h.semD20?"dano":"d20 "+h.dado}{h.dados?` [${h.dados.join(",")}]`:""}</span><b className={h.dado===20?"text-emerald-400":h.dado===1?"text-red-400":""}>{h.total}</b></div>)}
+    </div>
+   </section>
+  </div>
+
+  </>}
+  {tab==="pericias"&&<>
+  <section>
+   <h2 className="font-bold mb-1">Perícias</h2>
+   <p className="text-xs text-gray-400 mb-2">Clique no grau para alternar Destreinado → Treinado → Mestre. Bônus = Mod. do atributo + ½ nível + treinamento (Mestre = 1,5× o bônus) + outros.</p>
+   <div className="grid md:grid-cols-2 gap-1">
+    {PERICIAS.map(([n,a,req,comp])=>{const g=f.graus[n]||0,o=num(f.outros[n]),bloq=req&&g===0;
+     return <div key={n} className="flex items-center gap-2 bg-[#12121f] border border-[#26263f] rounded-lg p-2">
+      <button onClick={()=>set("graus",{...f.graus,[n]:(g+1)%3})} className={"text-[11px] w-20 rounded py-1 "+(g===2?"bg-amber-500 text-black":g===1?"bg-violet-700":"bg-[#26263f] text-gray-400")}>{GRAUS[g]}</button>
+      <div className="flex-1 leading-tight"><b>{n}</b> <span className="text-xs text-gray-400">({a})</span>
+       <div className="text-[10px] text-gray-500">{req?"requer treino ":""}{comp?"· complementar":""}</div></div>
+      <input type="number" title="Outros bônus" className="w-12 text-center" value={f.outros[n]||0} onChange={e=>set("outros",{...f.outros,[n]:e.target.value})}/>
+      <span className="w-10 text-right font-bold">{sg(M(a)+meio+bonusGrau(g)+o)}</span>
+      <DiceBtn onClick={()=>rolar(n,partesBase(a,g,o),bloq?"Esta perícia exige treinamento segundo o livro.":null)}/>
+     </div>})}
+   </div>
+  </section>
+  </>}
+  <p className="text-xs text-gray-500 pb-6">Salvo automaticamente neste navegador (localStorage).{user?" Também na nuvem ("+user.email+").":""} Regras: Feiticeiros &amp; Maldições v2.5.2.</p>
+
+  {lv&&LevelUp()}
+  {res&&<div className="fixed inset-0 bg-black/70 flex items-center justify-center p-4 z-50" onClick={()=>setRes(null)}>
+   <div className="bg-[#14142a] border border-violet-500 rounded-2xl p-5 w-full max-w-sm text-center" onClick={e=>e.stopPropagation()}>
+    <div className="text-sm text-gray-400">{res.nome}{res.modo&&res.modo!=="normal"&&" · "+res.modo}</div>
+    <div className={"text-6xl font-black my-2 "+(res.total&&res.dado===20?"text-emerald-400":res.dado===1?"text-red-400":"text-white")}>{res.semTotal?"—":res.total}</div>
+    {(res.tag||(res.dado===20?"20 natural!":res.dado===1?"1 natural":null))&&<div className={"text-sm font-bold "+(res.dado===1?"text-red-400":"text-emerald-400")}>{res.tag||(res.dado===20?"20 natural!":"1 natural")}</div>}
+    
+    <div className="mt-2 text-sm space-y-1">
+     {!res.semD20&&<div>d20: <b>{res.dado}</b>{res.dados&&<span className="text-gray-400"> (dados: {res.dados.join(" e ")})</span>}</div>}
+     {res.partes.map(([l,v],i)=><div key={i} className="text-gray-300">{l}: <b>{sg(v)}</b></div>)}
+     {(res.linhas||[]).map((l,i)=><div key={"l"+i} className="text-violet-200">{l}</div>)}
+    </div>
+    {res.aviso&&<div className="mt-3 text-xs text-amber-300">{res.aviso}</div>}
+    <button className="mt-4 px-4 py-2 rounded-lg bg-violet-600" onClick={()=>setRes(null)}>Fechar</button>
+   </div>
+  </div>}
+ </div></>;
+}

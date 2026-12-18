@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Fase 3A: cada usuário logado lê e escreve somente em users/{uid}/**
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // ---- Recursos que o app já usa e que continuam funcionando (Modo Mestre / campanhas) ----
+
+    // Ficha do modelo anterior (somente o dono; a Fase 3A só lê para migrar).
+    match /fichas/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Mesa do mestre salva na nuvem.
+    match /mestres/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Campanhas: o código é a "chave" para entrar; só o mestre altera a campanha.
+    match /campanhas/{codigo} {
+      allow get: if request.auth != null;
+      allow list: if request.auth != null && resource.data.mestre == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.mestre == request.auth.uid;
+      allow update, delete: if request.auth != null && resource.data.mestre == request.auth.uid;
+
+      // Cada jogador escreve apenas a própria ficha; o jogador e o mestre da campanha podem ler.
+      match /jogadores/{jogadorUid} {
+        allow write: if request.auth != null && request.auth.uid == jogadorUid;
+        allow read: if request.auth != null && (
+          request.auth.uid == jogadorUid ||
+          get(/databases/$(database)/documents/campanhas/$(codigo)).data.mestre == request.auth.uid
+        );
+      }
+    }
+  }
+}

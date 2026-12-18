@@ -1,0 +1,142 @@
+[
+ {
+  "n": "Condenado",
+  "g": "Média",
+  "d": "Um personagem condenado tem o custo em PE de todas as suas habilidades aumentado em 1."
+ },
+ {
+  "n": "Engasgando",
+  "g": "Média",
+  "d": "O alvo fica mudo e precisa segurar o Ar."
+ },
+ {
+  "n": "Enjoado",
+  "g": "Média",
+  "d": "Um personagem enjoado não pode converter suas ações dentro da Hierarquia de Ações."
+ },
+ {
+  "n": "Envenenado",
+  "g": "Média",
+  "d": "Recebe -2 em jogadas de ataque, testes de resistência e testes de perícia enquanto o veneno durar."
+ },
+ {
+  "n": "Sangramento",
+  "g": "Variável",
+  "d": "Um personagem com sangramento recebe perda de vida no início de seu turno, e deve realizar um teste de resistência de Fortitude no final dele. Em uma falha, a condição persiste; em um sucesso, a condição se encerra. A CD e a perda de vida do sangramento dependem do causador da condição (veja página 213)."
+ },
+ {
+  "n": "Sofrendo",
+  "g": "Leve",
+  "d": "Você está sofrendo de uma dor horrível. Você recebe -5 em testes de concentração e em testes de Prestidigitação para realizar rituais e perde 3 metros de movimento."
+ },
+ {
+  "n": "Atordoado",
+  "g": "Extrema",
+  "d": "O personagem fica desprevenido e não pode realizar ações ou reações."
+ },
+ {
+  "n": "Inconsciente",
+  "g": "Extrema",
+  "d": "O personagem não pode realizar ações ou reações e fica caído. Larga tudo que estiver segurando e não pode falar. Falha automaticamente em testes de resistência de Reflexos, todo ataque realizado contra ela acerta e é considerado um acerto crítico. Uma criatura inconsciente que não esteja nas portas da morte é desperta se tomar dano ou uma criatura gastar uma ação comum para a chacoalhar."
+ },
+ {
+  "n": "Paralisado",
+  "g": "Extrema",
+  "d": "O personagem não pode realizar ações ou reações, exceto ações completamente mentais. O personagem recebe -10 de Defesa, falha automaticamente em testes de resistência de Reflexos e todo ataque corpo a corpo que acerte o personagem é considerado um acerto crítico."
+ },
+ {
+  "n": "Indefeso",
+  "g": "Especial",
+  "d": "Uma criatura fica Imóvel e atordoado. Se estiver com uma criatura indefesa ao seu alcance de toque você pode gastar uma ação completa e, se o fizer, pode matá-la ou causar um Ferimento Complexo na criatura indefesa."
+ },
+ {
+  "n": "Abalado",
+  "g": "Fraca",
+  "d": "O personagem sofre -1 em jogadas de ataque e testes de perícia."
+ },
+ {
+  "n": "Amedrontado",
+  "g": "Média",
+  "d": "O personagem sofre -3 em jogadas de ataque e testes de perícia. Os prejuízos desta condição não se acumulam com os de Abalado, sendo uma evolução direta dela."
+ },
+ {
+  "n": "Aterrorizado",
+  "g": "Forte",
+  "d": "Não pode se aproximar voluntariamente da criatura que infligiu a condição."
+ },
+ {
+  "n": "Confuso",
+  "g": "Média",
+  "d": "Um personagem confuso se comporta da maneira aleatória. Você sofre -4 em testes de Fortitude e Atletismo para se manter de pé e, logo após se movimentar 1,5 metros rode 1d4 (1: frente, 2: trás, 3: direita ou 4: esquerda) você se move 3 metros nessa direção. Repita o processo em um intervalo de 1,5 metros de movimento voluntário entre as rolagens. Se sua movimentação permitir, rode 1d6 ao invés de 1d4 (onde 5 é para baixo e 6 para cima)."
+ },
+ {
+  "n": "Enfeitiçado",
+  "g": "Média",
+  "d": "A criatura enfeitiçada recebe um prejuízo de -2 em todos os testes que realizar contra quem a enfeitiçou."
+ },
+ {
+  "n": "Agarrado",
+  "g": "Média",
+  "d": "Enquanto agarrado, o personagem fica desprevenido e imóvel. Um personagem fazendo um ataque à distância contra uma criatura envolvida em uma ação de agarrar, tem 50% de chance de acertar o alvo errado (1 a 5 em 1d10). Se um personagem agarrando se mover a criatura agarrada acompanha ele."
+ },
+ {
+  "n": "Caído",
+  "g": "Fraca",
+  "d": "O personagem sofre -3 em ataques corpo a corpo e só pode se mover 4,5 metros, rastejando, ou utilizar uma ação de movimento para se levantar. Além disso, se estiver caído no chão você tem -3 de Defesa contra ataques corpo a corpo, mas recebe +3 de Defesa contra ataques a distância. Um personagem caído que esteja voando imediatamente perde seu deslocamento de voo até que fique de pé."
+ },
+ {
+  "n": "Enredado",
+  "g": "Média",
+  "d": "Tem o deslocamento reduzido à metade e recebe -2 na sua Defesa e em rolagens de ataque."
+ },
+ {
+  "n": "Imóvel",
+  "g": "Forte",
+  "d": "A criatura se torna incapaz de utilizar as Ações de Movimento Andar, Esgueirar, Levantar e Pular, porém pode usar Sacar e ações que gastem seu movimento, mas que não te deslocam para outro ponto, como a aptidão Canalizar em Golpe. Além disso, você não pode receber Deslocamento de qualquer fonte."
+ },
+ {
+  "n": "Lento",
+  "g": "Média",
+  "d": "Toda forma de movimento do personagem — como seu valor de Deslocamento — é reduzida pela metade."
+ },
+ {
+  "n": "Cego",
+  "g": "Forte",
+  "d": "O personagem fica Surpreso e Lento, falha em qualquer teste envolvendo a visão e sofre -5 em Percepção. Todos os alvos de seus ataques recebem"
+ },
+ {
+  "n": "Desorientado",
+  "g": "Fraca",
+  "d": "Fica incapaz de utilizar reações contra a próxima ação ofensiva realizada contra você ou ataques de oportunidade. A condição se encerra após seu efeito ser realizado."
+ },
+ {
+  "n": "Desprevenido",
+  "g": "Fraca",
+  "d": "O personagem sofre -3 na Defesa e em Testes de Resistência de Reflexos. Você fica desprevenido contra inimigos que não possa ver mas saiba que estão perto."
+ },
+ {
+  "n": "Invisível",
+  "g": "Especial",
+  "d": "O personagem não pode ser visto, recebe +10 em testes de Furtividade e, ao receber a condição, pode utilizar Esconder como uma Ação Livre. Caso esteja Invisível durante a rolagem de Iniciativa, você possui vantagem nela."
+ },
+ {
+  "n": "Surdo",
+  "g": "Média",
+  "d": "O personagem falha em qualquer teste envolvendo a audição e sofre -5 em rolagens de Iniciativa. Caso já esteja em combate, seu valor atual de Iniciativa também é reduzido em -5, alterando a ordem dos turnos."
+ },
+ {
+  "n": "Surpreso",
+  "g": "Especial",
+  "d": "O personagem fica Desprevenido e não pode realizar reações contra uma criatura que o deixou surpreso. Uma criatura Surpreendida ou que não saiba da existência do perigo fica surpresa contra ele."
+ },
+ {
+  "n": "Exposto",
+  "g": "Forte",
+  "d": "Jogadas de Ataque contra a criatura recebem +4 e, caso acertem, seus ataques causam dano adicional igual ao nível do atacante, em cada rolagem de dano."
+ },
+ {
+  "n": "Fragilizado",
+  "g": "Forte",
+  "d": "Seus valores de Redução de Dano são reduzidos a zero, assim como suas resistências são anuladas (imunidades não são anuladas). Enquanto possuir esta condição, você não pode ter sua Redução de Dano aumentada e nem se tornar resistente a nada."
+ }
+]

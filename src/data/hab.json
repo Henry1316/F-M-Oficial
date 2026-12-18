@@ -1,0 +1,3723 @@
+{
+ "Lutador": [
+  {
+   "l": 1,
+   "n": "CORPO TREINADO",
+   "d": "Sendo um lutador, você recebe as seguintes capacidades: •  Você sabe desferir golpes rápidos com o seu corpo. Quando realizar um ataque desarmado ou com uma arma marcial, você pode realizar um ataque desarmado como uma ação bônus. • Você treinou e se dedicou a fazer com que seu corpo fosse uma arma por si só. O dano dos seus ataques desarmados se torna 1d8. Nos níveis 5, 9, 13 e 17 seu dano desarmado aumenta para 1d10, 1d12, e 2d12, respectivamente. • 49 Versatilidade e adaptabilidade são importantes. Você pode escolher usar tanto Força quanto Destreza nos seus ataques desarmados e ataques com armas marciais. 2d8",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 1,
+   "n": "EMPOLGAÇÃO",
+   "d": "Para isso, você precisa continuar acertando golpes: você começa um combate com Nível de Empolgação 1 e, caso acerte pelo menos um ataque ou manobra (agarrar, empurrar etc.) durante seu turno, no começo do seu próximo turno você sobe um nível de empolgação, até um máximo de 5 níveis. NÍVEL DE EMPOLGAÇÃO DADO DE EMPOLGAÇÃO Nível 2 1d4 Nível 3 1d6 Nível 4 2d4 Nível 5 2d6 A empolgação te permite realizar certas manobras especiais, as quais normalmente são fortalecidas por um bônus, que é o Dado de Empolgação, cujo valor varia com o nível, seguindo a tabela acima. Cada manobra pode ser realizada apenas uma vez por rodada. Caso passe uma rodada sem acertar um ataque, você desce um nível de empolgação. Você aprende duas das manobras abaixo, aprendendo outras no nível 6, 12 e 18. •  Ajuste. Às vezes um bom golpe só precisa de um ajuste. Uma vez por rodada, ao realizar um ataque, você pode adicionar seu dado de empolgação na rolagem de acerto e no dano. Você pode escolher adicionar o bônus antes ou depois de saber o resultado da rolagem de acerto. • Comando. Sua empolgação pode acabar contagiando seus aliados. Ao realizar um ataque, você comanda um aliado dentro de 1,5 metros a realizar um ataque corpoa-corpo o acompanhando no mesmo alvo, como uma reação dele. Você ou aliado deve pagar 1 ponto de energia amaldiçoada para realizar o ataque. Caso use essa habilidade, você não pode utilizar ataque extra. • Desarme. Uma boa luta não deve ser contida pelo porte de uma arma. Ao acertar uma criatura com um ataque você aproveita para tentar a desarmar. Você adiciona seu dado de empolgação ao dano desse ataque e o alvo deve fazer uma jogada de ataque corpo a corpo contra o resultado do seu ataque. Em uma falha ele larga um item à sua escolha que esteja manejando. • Esquiva. Com o sangue fervendo, é mais fácil se esquivar de ataques. Ao ser acertado por um ataque cor",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "REFLEXO EVASIVO",
+   "d": "Em busca de uma boa luta, e conseguir durar nela, você começa a desenvolver um reflexo para evitar danos. Você recebe redução de dano a todo tipo, exceto alma, igual a metade do seu nível de Lutador.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "IMPLEMENTO MARCIAL",
+   "d": "Você recebe +2 na CD de suas Habilidades de Especialização, Feitiços e Aptidões Amaldiçoadas. Esse bônus aumenta em 1 nos níveis 8° e 16° de Lutador.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 5,
+   "n": "GOSTO PELA LUTA",
+   "d": "Você passa a adicionar +2 em jogadas de ataque desarmadas ou com armas marciais e +1 em rolagens de Fortitude e de dano. Nos níveis 8, 12, 16 e 20 o bônus em jogadas de ataque aumenta em +1, enquanto nos níveis 9, 13 e 17 o bônus em Fortitude e dano aumenta em +1.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna treinado em um segundo teste de resistência e mestre no concedido pela sua especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 11,
+   "n": "EMPOLGAÇÃO MÁXIMA",
+   "d": "Os seus dados de empolgação se tornam 2d4, 2d6, 2d8 e 3d6, respectivamente.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "LUTADOR SUPERIOR",
+   "d": "Seus ataques desarmados causam 1 dado de dano adicional e uma vez por rodada, você pode realizar um ataque desarmado como uma ação livre gastando 2PE. Além disso, você inicia todo combate com um Nível de Empolgação a mais.",
+   "b": 1,
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "APARAR ATAQUE",
+   "d": "Você rebate um ataque com outro ataque, assim conseguindo aparar um golpe. Você pode realizar uma jogada de ataque contra o atacante. Caso seu teste supere o do inimigo, você evita o ataque.",
+   "execucao": "Reação",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Quando for alvo de um ataque corpo a corpo",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "APARAR PROJÉTEIS",
+   "d": "Utilizando de sua agilidade e reflexos, você consegue tentar aparar projéteis em sua direção, reduzindo o dano deles. Você pode tentar aparar o projétil, reduzindo o dano recebido em 2d6 + modificador de atributo-chave + bônus de treinamento.",
+   "execucao": "Reação",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Quando receber um ataque à distância",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ATAQUE INCONSEQUENTE",
+   "d": "Você baixa a guarda para atacar de maneira inconsequente, aumentando seu potencial de dano. Uma vez por rodada, ao realizar um ataque, você pode escolher receber vantagem na jogada de ataque e +5 na rolagem de dano dele. Porém, ao realizar um ataque inconsequente, você fica Desprevenido por 1 rodada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CAMINHO DA MÃO VAZIA",
+   "d": "Todo ataque desarmado que você realizar causa dano adicional igual ao seu bônus de treinamento e você soma metade do seu bônus de treinamento em jogadas de ataque desarmados.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "COMPLEMENTAÇÃO MARCIAL",
+   "d": "Enquanto estiver desarmado ou empunhando uma arma marcial, você recebe um bônus de +2 em testes para Desarmar, Derrubar ou Empurrar, assim como para resistir a esses efeitos. R ebe uma habilidade de lutador a sua escolha. o para poder obter a habilidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "DEBOCHE DESCONCERTANTE",
+   "d": "Escolha uma criatura que possa te ver ou ouvir: realize um teste de Intimidação contra um teste de Vontade dela, no qual você recebe um bônus de +2. Caso você suceda, a criatura recebe uma penalidade igual ao seu bônus de treinamento em todos os testes que ela realizar até o começo do seu próximo turno.",
+   "execucao": "Ação Bônus",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Intimidação"
+  },
+  {
+   "l": 2,
+   "n": "DEDICAÇÃO EM ARMA",
+   "d": "Escolha três armas para serem suas Armas Dedicadas, as quais não podem possuir as propriedades Duas Mãos ou Pesada, exceto caso já possuam a propriedade Marcial. Suas armas escolhidas passam a ser contadas como marciais, se não forem, e enquanto empunhar uma Arma Dedicada, o dano dela aumenta em 1 nível.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ESQUIVA RÁPIDA",
+   "d": "Realize um teste de Acrobacia contra a Atenção de um inimigo dentro do seu alcance corpo a corpo. Caso suceda no teste, o alvo recebe metade do seu modificador de Destreza como penalidade em jogadas de ataque feitas contra você até o começo do seu próximo turno.",
+   "execucao": "Ação Bônus",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "FINTA MELHORADA",
+   "d": "Você pode optar por utilizar Destreza ao invés de Presença em testes de Enganação para fintar. Além disso, acertar um inimigo desprevenido pela sua finta causa um dado de dano adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "IMPACTO MISTO",
+   "d": "Você recebe +2 em jogadas de ataque e dano desarmados até o começo do seu próximo turno. Nos níveis 5, 10, 15 e 20, o bônus em dano aumenta em +1, enquanto nos níveis 6, 12 e 18 o bônus em jogadas de ataque aumenta em +1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando acertar uma criatura com um ataque com arma marcial",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "KIAI INTIMIDADOR",
+   "d": "Sendo a exteriorização da energia e força corporal, um kiai é liberado diante um bom golpe, intimidando com um grito. Uma vez por rodada, quando conseguir um crítico em um ataque corpo a corpo você pode realizar um teste de Intimidação contra Vontade do alvo e, caso suceda, ela fica Abalada por uma rodada. Se aplicar esta habilidade em uma criatura que já está Abalada, ela fica Amedrontada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "MÃOS AMALDIÇOADAS",
+   "d": "Você pode substituir a jogada de ataque de técnica por uma jogada de ataque corpo a corpo e, também, somar seu modificador de Força ou Destreza no total.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "Toque",
+   "gatilho": "Quando utilizar um Feitiço ofensivo com alcance de Toque",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PUXAR UM AR",
+   "d": "Você pode realizar uma rolagem do seu dano desarmado e se curar nesse valor. Esta habilidade pode ser usada uma quantidade de vezes igual ao seu bônus de treinamento, por descanso curto ou longo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "QUEBRANDO TUDO",
+   "d": "Como parte de um ataque, você pode agarrar um objeto pequeno ou menor adjacente a você. Objetos usados de arma improvisada (Página 326) recebem +1d no dano e são considerados armas marciais.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "RESISTIR",
+   "d": "Você pode utilizar da energia para fortalecer seu corpo e resistir com mais eficiência. Quando realizar um teste de resistência de Fortitude ou Reflexos, você pode gastar até 2PE para receber um bônus de +2 para cada PE gasto.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "AÇÃO ÁGIL",
+   "d": "Você otimiza o seu tempo de ação. Uma vez por rodada, você pode receber uma Ação Ágil, a qual pode ser utilizada para Andar, Desengajar ou Esconder.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ACROBATA",
+   "d": "Você passa a utilizar Destreza como atributo para calcular sua distância de pulo, assim como pode utilizar Acrobacia no lugar de Atletismo em testes para aumentar a sua distância de salto.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ATACAR E RECUAR",
+   "d": "Você consegue atacar e aproveitar a brecha do golpe para se afastar do inimigo. Uma vez por turno, quando acertar uma criatura com um ataque, você pode se mover até 4,5 metros para longe da criatura acertada. Este movimento não causa ataques de oportunidade.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Esquiva Rápida"
+  },
+  {
+   "l": 4,
+   "n": "BRUTALIDADE",
+   "d": "Existe uma brutalidade guardada no seu interior, a qual pode ser canalizada como uma fúria para combate. Você pode adentrar no estado de Brutalidade: enquanto nesse estado, você recebe +2 em jogadas de ataque corpo a corpo e dano. Entretanto, enquanto estiver em Brutalidade, você não pode manter a concentração nem utilizar Feitiços ou Técnicas de Estilo. Caso já estivesse se concentrando em algo, a concentração quebra. A Brutalidade se encerra no final do seu turno caso você não tenha atacado ninguém nele ou caso você a encerre como uma Ação Livre. Nos níveis 8, 12, 16 e 20 você pode gastar 2 PE a mais para aumentar o bônus em jogadas de ataque e dano em +1.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "DEFESA MARCIAL",
+   "d": "Você é capaz de incorporar a leveza de seus movimentos em sua defesa. Enquanto estiver desarmado ou empunhando uma arma marcial, você soma 1 + metade do seu Bônus de Treinamento à sua Defesa.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Complementação Marcial"
+  },
+  {
+   "l": 4,
+   "n": "DEVOLVER PROJÉTEIS",
+   "d": "O dado de Aparar Projéteis se torna 3d10 e soma também o seu Nível de Lutador. Caso você use Aparar Projéteis e o dano se torne nulo ou negativo, você pode devolver o projétil como parte da reação, causando no atacante o dano que você receberia.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Aparar Projéteis"
+  },
+  {
+   "l": 4,
+   "n": "FLUXO",
+   "d": "A cada nível de empolgação que você subir, você recebe +1 em rolagens de dano e, no começo de toda rodada, recebe 4 pontos de vida temporários para cada nível de empolgação acima do primeiro.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "FÚRIA DA VINGANÇA",
+   "d": "Ao ver um personagem aliado (Invocações não são consideradas) chegar a 0 pontos de vida e cair, você recebe os seguintes benefícios durante uma rodada: seus ataques causam 4 de dano adicional; sua Defesa aumenta em 2; você recebe +2 em TRs de Fortitude e Vontade. Os benefícios são aplicados apenas contra o inimigo alvo da vingança e outras criaturas que tentarem o impedir de alcançá-lo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "IMPRUDÊNCIA MOTIVADORA",
+   "d": "Você pode escolher lutar com uma restrição auto imposta, escolha um dos seus sensos ou membros (como não usar a visão ou não usar uma das pernas), até o final da cena, recebe as mesmas penalidades de perder um membro (Veja Ferimentos Complexos, página 315). Se vencer o combate com a restrição, você recupera uma quantidade de PE igual ao seu nível de personagem; recebe +2 em rolagens de ataque e tem sua margem de crítico reduzida em 1 até o fim da missão atual.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao iniciar uma cena de combate",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "MÚSCULOS DESENVOLVIDOS",
+   "d": "Sua força o fez ter músculos desenvolvidos, os quais por consequência acabaram ficando mais preparados para receber golpes, sendo mais difícil o acertar de maneira efetiva. Você pode optar por somar seu Modificador de Força ao invés de Destreza em sua Defesa, modificando o cálculo padrão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "REDIRECIONAR FORÇA",
+   "d": "Você consegue redirecionar um golpe direcionado a você, mudando o alvo. Quando um inimigo errar um ataque corpo a corpo contra você, você pode gastar 2PE e sua reação para tentar redirecionar o ataque: escolha outra criatura dentro do alcance do golpe e, caso o resultado da jogada de ataque dela seja superior à Defesa do novo alvo, ele recebe o ataque.",
+   "execucao": "Reação",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando um inimigo errar um ataque corpo a corpo contra você",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "SEGURA PRA MIM",
+   "d": "Uma criatura agarrada pode ser utilizada como escudo. Você pode tentar colocar uma criatura que esteja agarrando na frente, faça um teste de Atletismo contra o Atletismo ou Acrobacia da criatura agarrada. Se for bem sucedido, a criatura recebe os efeitos do ataque ou habilidade no seu lugar e você imediatamente para de agarrar ela.",
+   "execucao": "Passiva",
+   "custo": "3 PE",
+   "alcance": "",
+   "gatilho": "Quando for alvo de um ataque corpo a corpo ou uma habilidade com alvo único",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "SOBREVIVENTE",
+   "d": "Enquanto estiver com menos da metade dos seus pontos de vida máximos, sempre que começar seu turno, você recupera 1d6 + seu modificador de Constituição em pontos de vida. Esta habilidade não funciona caso esteja Inconsciente ou nos portões da morte. Nos níveis 8, 12, 16 e 20, a cura aumenta em 1d6.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Constituição 16"
+  },
+  {
+   "l": 4,
+   "n": "VOADORA",
+   "d": "Quando realizar uma Investida, e estiver desarmado, você pode realizar uma Voadora. Caso o faça, você causa 1d8 de dano adicional para cada 3 metros que se deslocar até o alvo, limitado pelo seu modificador de Força ou Destreza.",
+   "execucao": "Passiva",
+   "custo": "3 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "APRIMORAMENTO MARCIAL",
+   "d": "Você passa a somar metade do seu Bônus de Treinamento em sua CD de Especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ATAQUE EXTRA",
+   "d": "Você pode atacar duas vezes ao invés de uma.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Ao realizar a ação Atacar",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "BRUTALIDADE SANGUINÁRIA",
+   "d": "Enquanto no estado de Brutalidade, sempre que tiver um acerto crítico ou reduzir a vida de uma criatura a 0 ou menos, você aumenta o nível de dano dos seus ataques corpo a corpo em 1, acumulando até um limite igual ao seu bônus de treinamento. Esse aumento dura enquanto permanecer com o estado de Brutalidade ativo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Brutalidade"
+  },
+  {
+   "l": 6,
+   "n": "CORPO CALEJADO",
+   "d": "De tanto combater e receber golpes, todo seu corpo já está calejado e mais resistente. Você passa a adicionar metade do seu Modificador de Constituição na sua Defesa e recebe pontos de vida adicionais igual ao seu nível de Lutador.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ELIMINAR E CONTINUAR",
+   "d": "Sempre que um inimigo ao qual você causou dano cair ou morrer, você recebe 2d6 + nível de personagem + modificador de atributochave em PV temporários, os quais acumulam. No nível 8, o valor aumenta para 3d6, no nível 12 aumenta para 4d6, no nível 16 aumenta para 4d8 e no nível 20 aumenta para 4d12.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "9 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "FOGUETE SEM RÉ",
+   "d": "Você se mover até uma distância igual ao dobro do seu deslocamento; sempre que passar por uma criatura durante essa investida, ela deve realizar um teste de resistência de Reflexos, sofrendo Xd10 + modificador de Força ou Destreza (onde X é o seu bônus de treinamento) de dano de Impacto e não podendo realizar Ataques de Oportunidade contra você em uma falha. Você pode realizar um ataque contra ela.",
+   "execucao": "Ação Completa",
+   "custo": "6 PE",
+   "alcance": "",
+   "gatilho": "Ao terminar seu movimento adjacente a uma criatura",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "GOLPE DA MÃO ABERTA",
+   "d": "Como uma ação comum, você pode gastar 4 PE para realizar um golpe de mão aberta. Você realiza um ataque desarmado contra um alvo dentro do seu alcance corpo a corpo e, em um acerto, ele deve realizar um teste de resistência de Fortitude e, em um fracasso, ele fica Desorientado, Enjoado e Exposto até o início do seu próximo turno. O Golpe da Mão Aberta conta como um ataque desarmado para propósitos de habilidades que apenas funcionam com ataques e você não pode usar ataque extra com esse golpe.",
+   "execucao": "Ação Comum",
+   "custo": "4 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "IGNORAR DOR",
+   "d": "Você recebe redução de danos contra todos os tipos, menos alma, igual ao seu nível de empolgação atual. Contra danos físicos, a redução de dano é dobrada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "MANOBRAS FINALIZADORAS",
+   "d": "Você libera acesso a novas manobras, listadas no final da especialização. Você pode realizar uma Manobra Finalizadora.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao realizar um ataque",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "PODER CORPORAL",
+   "d": "O dano de seus ataques desarmados aumenta em 2 níveis e, uma vez por rodada, ao realizar um ataque desarmado, você pode escolher realizar uma Manobra como parte do ataque, aplicando seu efeito juntamente do dano.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Caminho da Mão Vazia"
+  },
+  {
+   "l": 6,
+   "n": "POTÊNCIA SUPERIOR",
+   "d": "Quando Derrubar um inimigo com sucesso, ele também recebe 2d6 + seu modificador de Força de dano de impacto; quando Empurrar um inimigo, a distância padrão se torna 4,5 metros ao invés de 1,5 metros.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Complementação Marcial"
+  },
+  {
+   "l": 6,
+   "n": "SEQUÊNCIA INCONSEQUENTE",
+   "d": "Você passa a receber o dano adicional em todos seus ataques realizados durante o turno.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar Ataque Inconsequente",
+   "pre": "Ataque Inconsequente"
+  },
+  {
+   "l": 6,
+   "n": "UM COM A ARMA",
+   "d": "Uma quantidade de vezes igual a metade do seu nível de Lutador, por descanso curto, suas armas dedicadas conseguem superar resistência ao tipo de dano delas em um ataque. Caso erre o ataque, o uso não é consumido. Uma vez por rodada, ao ser desarmado de uma das suas armas dedicadas, você pode evitar, mantendo-se em posse da arma.",
+   "execucao": "Reação",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Dedicação em Arma"
+  },
+  {
+   "l": 8,
+   "n": "APTIDÕES DE LUTA",
+   "d": "Você pode aumentar o seu nível de aptidão em Aura ou Controle e Leitura em 1. Você pode pegar esta habilidade duas vezes, uma para cada aptidão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "ATAQUES RESSOANTES",
+   "d": "Você pode que todos os inimigos adjacentes ao alvo, com a Defesa inferior ao resultado do seu ataque, recebam dano igual a metade do dano causado no alvo.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Ao realizar um ataque contra um inimigo",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "BRUTALIDADE APRIMORADA",
+   "d": "Você recebe uma quantidade de pontos de vida temporários igual ao seu nível + modificador do atributo para CD de Especialização. O bônus inicial em dano se torna +4 e o aumento no dano por ponto de energia adicional gasto se torna +2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao entrar no estado de brutalidade",
+   "pre": "Brutalidade"
+  },
+  {
+   "l": 8,
+   "n": "FEITIÇO E PUNHO",
+   "d": "Uma vez por rodada, quando utilizar um Feitiço de dano com alvo único, você pode realizar um ataque corpo a corpo contra o mesmo alvo, desde que ele esteja dentro do seu alcance.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Mãos Amaldiçoadas"
+  },
+  {
+   "l": 8,
+   "n": "GOLPEAR BRECHA",
+   "d": "Você consegue aproveitar de um golpe aparado para atacar a brecha que se abre na defesa do inimigo. Você pode gastar 2PE adicionais para realizar um ataque contra o inimigo como parte da reação.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando utilizar Aparar Ataque e conseguir aparar com sucesso",
+   "pre": "Aparar Ataque"
+  },
+  {
+   "l": 8,
+   "n": "OPORTUNISTA",
+   "d": "Você sabe aproveitar bem brechas na defesa dos inimigos. Uma vez por rodada, quando um inimigo dentro do seu alcance corpo a corpo é atingido por um ataque de uma criatura o flanqueando, você pode fazer um ataque corpo a corpo contra a criatura.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "PANCADA DESNORTEANTE",
+   "d": "Você pode fazer com que o alvo do ataque receba desvantagem contra um TR à sua escolha, até o início do seu próximo turno.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando conseguir um acerto crítico em um ataque corpo a corpo",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "PUNHOS LETAIS",
+   "d": "Enquanto estiver desarmado, sua margem de crítico diminui em 1 e seus ataques ignoram RD igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Poder Corporal"
+  },
+  {
+   "l": 10,
+   "n": "ALMA QUIETA",
+   "d": "Você recebe vantagem para resistir às seguintes condições: Condenado, Enfeitiçado e Fragilizado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Vontade"
+  },
+  {
+   "l": 10,
+   "n": "CORPO SINCRONIZADO",
+   "d": "Você recebe vantagem para resistir às seguintes condições: Caído e Exposto.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Fortitude"
+  },
+  {
+   "l": 10,
+   "n": "EMPOLGAR-SE",
+   "d": "Em certos momentos, a própria antecipação que você guarda para uma luta pode se transformar na empolgação necessária. Uma quantidade de vezes igual ao seu Bônus de treinamento, por descanso longo, você pode escolher subir dois níveis de empolgação, ao invés de um, no começo de um turno em que ele aumentaria.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "IMPACTO DEMOLIDOR",
+   "d": "Você consegue colocar tanta força em um golpe que o alvo se torna uma bola de demolição. Realize uma jogada de ataque corpo a corpo contra um alvo dentro do seu alcance corpo a corpo e, caso acerte, você causa o dano do ataque e realiza a ação Empurrar como parte dele: a distância total que o alvo será empurrado é dobrada e ele quebra todo objeto ou obstáculos em sua parede, como paredes ou contêiners, recebendo o Dano de Fontes Externas (p.327). Não é possível utilizar Ataque Extra nesta ação.",
+   "execucao": "Ação Comum",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Potência Superior"
+  },
+  {
+   "l": 10,
+   "n": "INSISTÊNCIA",
+   "d": "Uma vez por cena, caso você fosse ter os seus pontos de vida reduzidos a 0, você pode escolher retornar ao nível de empolgação 1 para continuar de pé, curando-se em um valor igual a uma rolagem de dano do seu ataque desarmado. Após usar essa habilidade, até que realize um descanso longo, o seu nível máximo de empolgação abaixa em 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Ignorar Dor"
+  },
+  {
+   "l": 10,
+   "n": "MENTE EM PAZ",
+   "d": "Você recebe vantagem para resistir às seguintes condições Amedrontado, Atordoado e Confuso.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Astúcia"
+  },
+  {
+   "l": 12,
+   "n": "ARMAS ABSOLUTAS",
+   "d": "Enquanto estiver empunhando uma Arma Dedicada, você pode receber os seguintes bônus por uma rodada: você escolhe aumentar sua Defesa em 3 ou receber +3 em Jogadas de Ataque e, uma vez por ataque, ao errar com uma arma dedicada, você pode rolar novamente o ataque, ficando com o melhor resultado. Para cada rodada após a primeira, você deve gastar mais 2PE para manter, ou os bônus se encerram.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Um Com a Arma"
+  },
+  {
+   "l": 12,
+   "n": "CORPO ARSENAL",
+   "d": "Você pode optar por infligir o efeito de um grupo adicional entre Bastão, Haste ou Martelo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando realizar um acerto crítico com um ataque desarmado",
+   "pre": "Punhos Letais"
+  },
+  {
+   "l": 16,
+   "n": "CORPO SUPREMO",
+   "d": "Você recebe mais 3 metros de movimento adicionais, +4 na sua Defesa e redução de dano igual a metade do seu nível de personagem contra dano cortante, perfurante e de impacto, além de mais um tipo à sua escolha, exceto alma. Contra os outros tipos de dano não escolhidos, a redução de dano é igual a 1/4 do seu nível.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "SEJA ÁGUA",
+   "d": "Seu Deslocamento aumenta em 3 metros, você ignora terreno difícil por fontes físicas (como detritos ou solo destruído) e, uma vez por rodada, pode evitar ser agarrado sem a necessidade de teste.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "TEMPESTADE SUFOCANTE",
+   "d": "Para cada ataque corpo a corpo desarmado ou com arma marcial que você acertar em um mesmo alvo, ele recebe -1 na Defesa e em Testes de Resistência realizados contra você, acumulando até um máximo igual ao seu bônus de treinamento. O prejuízo dura até o começo do próximo turno da criatura afetada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "DURO NA QUEDA",
+   "d": "Você pode escolher receber uma falha garantida para fazer um teste de Vontade contra a CD X, sendo X igual a 15 + 1 para cada 3 pontos de vida negativos. Se passar, você levanta com 1 de vida e recebe 1 ponto de exaustão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando estiver nas portas da morte",
+   "pre": "Treinado em Vontade"
+  }
+ ],
+ "Especialista em Combate": [
+  {
+   "l": 1,
+   "n": "REPERTÓRIO DO ESPECIALISTA",
+   "d": "Como um Especialista em Combate, você pode escolher um estilo principal para seguir em sua especialização. No primeiro nível, você recebe um dos estilos de combate abaixo: •  Estilo Defensivo. Você foca em aprimorar a sua defesa. Sua Defesa aumenta em 2 e, nos níveis 4, 8, 12 e 16 aumenta em +1. • Estilo do Arremessador. Você se versa em armas de arremesso. Você pode sacar uma arma de arremesso como parte do ataque, além de receber +2 em rolagens de dano com elas, o qual aumenta em +1 nos níveis 4, 8, 12 e 16. • Estilo do Duelista. Você foca em duelar com uma única arma em mãos. Ao usar uma arma em uma mão e ter a outra livre, você recebe +1 em rolagens de acerto e +2 em rolagens de dano. Nos níveis 4, 8, 12 e 16, o bônus em dano aumenta em +1; nos níveis 8 e 16, o bônus em acerto aumenta em +1. • Estilo do Interceptador. Você se dedica a utilizar de suas armas para interceptar ataques em seus aliados. Quando um aliado dentro do seu alcance receber um ataque, você pode usar sua reação para reduzir o dano causado em 1d10 + seu modificador de força, destreza ou sabedoria, aumentando em um dado nos níveis 4, 8, 12 e 16.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 1,
+   "n": "ARTES DO COMBATE",
+   "d": "Você recebe uma quantidade de Pontos de Preparo igual ao seu nível de Especialista em Combate + Modificador de Sabedoria, os quais são usados para realizar artes de combate. Você sabe as seguintes artes de combate: •  Arremesso Ágil. Ao realizar um ataque corpo-a-corpo, você pode gastar 1 ponto de preparo para, como uma ação livre, realizar um outro ataque, com uma arma de arremesso, contra um segundo alvo. • Distração Letal. Ao realizar um ataque, você pode gastar 1 ponto de preparo para fazer com que ele foque em distrair o alvo. Caso o ataque acerte, a criatura atingida tem a sua Defesa reduzida em um valor igual a metade do seu Modificador de Sabedoria por uma rodada. • Execução Silenciosa. Ao realizar um ataque em uma criatura desprevenida, você pode gastar 1 ponto de preparo para aumentar a letalidade do ataque, adicionando 1d6 de dano. A cada +2 no Modificador de Sabedoria, o dano aumenta em +1d6. • Golpe Descendente. Ao realizar um ataque corpo-a-corpo, você pode gastar 1 ponto de preparo para fazer com que ele venha por cima. Ao acertar um golpe descendente, sua Defesa aumenta em um valor igual a metade do seu Modificador de Sabedoria até o começo do seu próximo turno. • Investida Imediata. Ao realizar a ação de ataque, você pode gastar 2 pontos de preparo para tornar esse ataque em uma investida imediata, aproximando-se uma quantidade de metros igual ao seu Modificador de Sabedoria x 1,5m de um alvo e realizando o ataque logo após. Esse movimento não causa ataques de oportunidade. Sempre que eliminar um inimigo, você recupera um Ponto de Preparo; você pode usar sua ação comum para analisar o campo de batalha, recuperando dois Pontos de Preparo. Em um descanso curto, você recupera metade do seu máximo, enquanto em um descanso longo os recupera por completo.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "GOLPE ESPECIAL",
+   "d": "Quando realizar um ataque, ou arte do combate que envolva um ataque, você pode o montar como um ataque especial, escolhendo entre as opções abaixo: •  Amplo. O ataque atinge uma criatura a mais. +2PE • Atroz. Em um acerto, o ataque causa 1 dado de dano adicional. +1PE • Impactante. Empurra o alvo em 1,5 metros para cada 15 pontos de dano causados. Fortitude reduz à metade. +1PE • Letal. Diminui em 1 a margem de crítico do ataque. +2PE • Longo. Aumenta o alcance da arma em 1,5 metros para corpo-a-corpo ou 9 metros para ataques a distância. +1PE • Penetrante. Ignora redução a dano em um valor igual a metade do seu nível de personagem. +2PE • Preciso. Recebe vantagem no ataque. Após o primeiro uso na rodada, o custo aumenta para 2PE. +1PE/+2PE • Sanguinário. Uma criatura atingida sofre sangramento leve (CD de Especialização). Pode ser pego uma segunda vez para causar sangramento médio ao invés de leve. +2PE • Lento. O ataque deve ser usado como ação completa. -2PE • Sacrifício. Recebe 15 de dano ao efetuar o ataque. -1PE • Desfocado. O ataque recebe uma penalidade de 4 no acerto (cumulativo até três vezes). -1PE Certas propriedades aumentam ou diminuem o custo e, ao terminar de montar o ataque especial, você paga o seu custo total; um ataque especial deve custar no mínimo 1 ponto de energia amaldiçoada (PE). No quarto nível você também recebe a habilidade Implemento Marcial: Implemento Marcial. Você recebe +2 na CD de suas Habilidades de Especialização, Feitiços e Aptidões Amaldiçoadas. Esse bônus aumenta em 1 nos níveis 8° e 16° de Especialista em Combate.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "RENOVAÇÃO PELO SANGUE",
+   "d": "Com tamanha precisão e letalidade, você passa a ser capaz de renovar seu próprio estoque de energia a partir do sangue. Ao acertar um ataque crítico em um inimigo ou reduzir seus pontos de vida a 0, você recupera um ponto de energia amaldiçoada.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna treinado em um segundo teste de resistência e mestre no concedido pela sua especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "AUTOSSUFICIENTE",
+   "d": "Tornando-se um mestre das técnicas armadas, você consegue ser autossuficiente na energia para usar seu golpe especial. Sempre que realizar um Golpe Especial, recebe 3 PE temporários para serem usados no ataque. Uma vez por cena, você pode escolher transformar esse valor em 6. Além disso, todos seus ataques causam um dado de dano adicional, do mesmo tipo da arma manuseada.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ARREMESSOS POTENTES",
+   "d": "Seus ataques com armas de arremesso contam como um nível de dano acima. Além disso, no começo do seu turno, você pode fazer com que seus ataques com armas de arremesso ignorem RD igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ARSENAL CÍCLICO",
+   "d": "Uma vez por rodada, você pode sacar ou trocar um item com uma ação livre. Você recebe +1d até o fim do seu próximo turno com a arma trocada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao realizar um golpe com um grupo de armas e trocar para outra arma de outro grupo na mesma rodada ou na próxima",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ASSUMIR POSTURA",
+   "d": "Você recebe acesso às posturas, explicadas e listadas no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "DISPAROS SINCRONIZADOS",
+   "d": "Caso esteja manejando duas armas a distância ou de fogo, você pode usar suas ações de ataque juntas para tentar sincronizar os dois tiros. Realize os dois ataques e, caso ambos acertem, você combina o dano em uma única instância, depois adicionando efeitos aplicáveis para ambas as armas, além de aplicar resistências ou fraquezas apenas uma vez.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ESCUDEIRO AGRESSIVO",
+   "d": "Uma vez por rodada, ao realizar uma ação de ataque e estiver empunhando um escudo, você pode fazer um ataque adicional com o escudo.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "EXTENSÃO DO CORPO",
+   "d": "Seu alcance em ataques com armas corpo a corpo aumenta em 1,5 metros e você recebe um bônus de +2 em jogadas de ataque e em testes para evitar ser desarmado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "FLANQUEADOR SUPERIOR",
+   "d": "Enquanto estiver flanqueando uma criatura, a criatura flanqueada recebe -2 em testes de resistência.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "GOLPE FALSO",
+   "d": "Você é capaz de fingir desferir um golpe, distraindo seus inimigos para auxiliar aliados. Como reação a um aliado atacando um inimigo dentro do seu alcance de ataque, você realiza o golpe falso. O inimigo deve realizar um TR de Astúcia e, caso falhe, o seu aliado recebe vantagem no teste de ataque.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "GOLPES POTENTES",
+   "d": "Sempre que você estiver usando uma arma com a qual você seja treinado o dano dela aumenta em um nível e suas rolagens de dano recebem um bônus de +2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "INDOMÁVEL",
+   "d": "Uma quantidade de vezes por descanso curto ou longo igual a metade do seu nível de personagem, você pode rolar novamente um teste de resistência em que você falhar, ficando com o melhor resultado.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PISTOLEIRO INICIADO",
+   "d": "Quando for realizar um ataque com uma arma de fogo, antes da jogada de ataque, você pode escolher aumentar a margem de Emperrar em 2 e, em troca, você causa 1 dado de dano adicional caso acerte.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "POSICIONAMENTO AMEAÇADOR",
+   "d": "A menos que esteja furtivo, você pode conceder os benefícios de Flanco para aliados, mesmo utilizando armas a distância ou de fogo, desde que o alvo do flanco esteja dentro do primeiro alcance da sua arma.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PRECISÃO DEFINITIVA",
+   "d": "Você pode receber +2 na rolagem para acertar. A cada quatro níveis, você pode gastar 1 ponto a mais para aumentar o bônus em +2. Você também pode optar por adicionar esse bônus na rolagem de dano ao invés da de acerto, com um bônus de +4 ao invés de +2 para esse uso.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Quando faz um ataque",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PRESENÇA SUPRIMIDA",
+   "d": "Você recebe um bônus de +2 em rolagens de Furtividade. Sua penalidade em furtividade por atacar e fazer outras ações chamativas é reduzida para -5.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "REVIGORAR",
+   "d": "Diante o quão extenso e cansativo um combate pode ser, você é capaz de focar e recuperar seu vigor. Uma quantidade de vezes igual ao seu bônus de treinamento você pode se curar em um valor igual a 1d10 + o dobro do seu modificador de Constituição + bônus de treinamento, aumentando em um dado a cada 4 níveis. Você recupera todos os usos em um descanso longo ou metade em um descanso curto.",
+   "execucao": "Ação Bônus",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "TIRO FALSO",
+   "d": "Como reação a um aliado atacando um inimigo dentro do seu alcance de ataque, caso esteja manejando uma arma a distância ou de fogo, você realiza um tiro falso, fingindo que dispararia. O inimigo deve realizar um TR de Astúcia e, caso falhe, o seu aliado recebe vantagem no teste de ataque.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ZONA DE RISCO",
+   "d": "Uma vez por rodada, se estiver empunhando uma arma corpo-a-corpo com a propriedade Estendida e um inimigo entrar no seu alcance de ataque, você pode realizar um ataque contra ele.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "APRENDER POSTURA",
+   "d": "Você aprende uma postura adicional à sua escolha. No 10° nível você aprende outra postura.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Assumir Postura"
+  },
+  {
+   "l": 4,
+   "n": "ARMAS ESCOLHIDAS",
+   "d": "Escolha um grupo de arma: seus ataques com armas dele tem o nível de dano aumentado em 3.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ARREMESSO RÁPIDO",
+   "d": "Uma vez por rodada, ao realizar um ataque com uma arma de arremesso, você pode realizar um ataque com arma de arremesso contra outro alvo. Você arremessa outra arma ou a mesma arma utilizada antes, desde que ela possua a propriedade Retorno. TÉCNICAS DE AVANÇO As técnicas de avanço envolvem a mistura do deslocamento com os golpes. Você aprende duas artes de combate de avanço, listadas no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "BUSCAR OPORTUNIDADE",
+   "d": "Realize um teste de Percepção com CD16 + 2 para cada inimigo em campo. Caso suceda no teste, você pode utilizar Andar, Desengajar ou Esconder como Ação Livre.",
+   "execucao": "Ação Livre",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "COMPENSAR ERRO",
+   "d": "Você se torna habilidoso o suficiente para compensar erros com a liberação bruta de energia. Uma vez por rodada, quando errar um ataque com uma arma corpo a corpo, você pode gastar até uma quantidade de PE igual ao seu bônus de treinamento para causar dano no alvo do ataque. Para cada ponto gasto, o alvo recebe 1d10 de dano Energético com o seu modificador de força, destreza ou sabedoria sendo somado ao total.",
+   "execucao": "Passiva",
+   "custo": "Variável",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ESPECIALISTA EM ESCUDO",
+   "d": "Você se especializa completamente na defesa e no uso de escudos. Você passa a somar o aumento base em RD do seu escudo em testes de resistência de Reflexos e Fortitude.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ESPÍRITO DE LUTA",
+   "d": "Você pode receber um bônus de +2 em jogadas de ataque até o fim da cena. Além disso, ao utilizar esta habilidade, você ganha PV temporários igual ao seu nível de personagem.",
+   "execucao": "Ação Livre",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "GRUPO FAVORITO",
+   "d": "Escolha um grupo de armas: você recebe acesso ao efeito de crítico do grupo enquanto manejando uma arma que pertença a ele.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "GUARDA ESTUDADA",
+   "d": "Você passa a somar metade do seu modificador de Sabedoria na sua Defesa, limitado pelo seu nível. Além disso, você pode escolher um Teste de Resistência para receber um bônus de +2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "MENTE OCULTA",
+   "d": "Você passa a adicionar também o seu bônus de sabedoria em rolagens de Furtividade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "PREPARO IMEDIATO",
+   "d": "Durante uma rolagem de iniciativa, você pode gastar 3 pontos de preparo para utilizar Preparar, mas apenas para uma ação bônus. A partir do 10° nível, você pode optar por gastar 7 pontos de preparo para preparar uma ação comum.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "RECARGA RÁPIDA",
+   "d": "O custo em ações para recarregar armas a distância que você empunhar diminui em um nível; custo de ação comum se torna ação bônus e ação bônus se torna ação livre.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "USO RÁPIDO",
+   "d": "Você pode usar um item adicional.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Ao utilizar uma ação para usar um item",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ACERVO AMPLO",
+   "d": "Você aprende mais um Estilo de Combate. Após meditar por 1 hora, você pode trocar quais estilos de combate você possui.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "APRIMORAMENTO ESPECIALIZADO",
+   "d": "Você passa a somar metade do modificador do seu atributo chave em sua CD de Especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ATAQUE EXTRA",
+   "d": "Você pode atacar duas vezes ao invés de uma.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Ao realizar a ação Atacar",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "CRÍTICO MELHORADO",
+   "d": "Você aguça o seu olhar para tornar mais fácil encaixar um golpe certeiro. A margem do seu acerto crítico reduz em um número.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "CRÍTICO POTENTE",
+   "d": "Acertar um golpe certeiro é realmente devastador para você. Ao acertar um ataque crítico, ele causa 1 dado de dano adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "FEITIÇARIA IMPLEMENTADA",
+   "d": "Uma vez por rodada, quando utilizar um Feitiço de dano, você pode realizar um ataque contra uma criatura que tenha sido afetada por ela, como Ação Livre.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Feitiçaria"
+  },
+  {
+   "l": 6,
+   "n": "FLUXO PERFEITO",
+   "d": "Caso você acerte todos os seus ataques no turno, no seu próximo turno você ganha 1 ponto de energia amaldiçoada temporária. No 12° nível, esse valor se torna 2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "OLHOS DE ÁGUIA",
+   "d": "Você pode usar Mirar como uma ação livre.",
+   "execucao": "Ação Livre",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "MANEJO ESPECIAL",
+   "d": "Você pode escolher uma propriedade de ferramenta amaldiçoada para ser aplicada em toda arma que você estiver manejando, se possível.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "MARCAR INIMIGO",
+   "d": "Você marca um inimigo como seu no campo de batalha, impedindo-o de atacar e retaliando tentativas de o ignorar. Você pode escolher marcá-la até o final do seu próximo turno: enquanto a criatura marcada estiver, ela recebe -4 em jogadas de ataque e, adicionalmente, caso a criatura marcada cause dano em alguém além de você, você pode realizar um ataque como Ação Bônus contra ela no seu próximo turno. Você pode realizar este ataque uma quantidade de vezes igual ao seu modificador de Força, Destreza ou Sabedoria por descanso curto. Caso seja incapacitado, desmaiado ou morto, o efeito da habilidade é cancelado.",
+   "execucao": "Ação Bônus",
+   "custo": "1 PE",
+   "alcance": "4,5 m",
+   "gatilho": "Após um golpe",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "MIRA DESTRUTIVA",
+   "d": "Você optar por deixar de receber vantagem para mirar em uma parte específica do corpo: escolha entre Olho, Braço, Perna ou Ferida Interna e, no seu próximo ataque, você recebe -15 na jogada de ataque, mas, caso acerte, o alvo recebe a consequência do membro de acordo com a tabela de Ferimentos Complexos durante uma rodada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar a ação Mirar",
+   "pre": "Treinado em Percepção"
+  },
+  {
+   "l": 6,
+   "n": "PREPARAÇÃO RÁPIDA",
+   "d": "Entrar em uma postura se torna uma Ação Livre e elas não são canceladas caso você seja empurrado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Assumir Postura"
+  },
+  {
+   "l": 8,
+   "n": "APTIDÕES DE COMBATE",
+   "d": "Você pode aumentar o seu nível de aptidão em Aura ou Controle e Leitura em 1. Você pode pegar esta habilidade duas vezes, uma para cada aptidão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "TÉCNICAS DA FORÇA",
+   "d": "As técnicas da força permitem uma concentração ainda maior da sua potência e poder. Você aprende duas artes de combate da força, listadas no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "DESTRUIÇÃO DUPLA",
+   "d": "Enquanto estiver lutando com duas armas de grupos diferentes, seu ataque com a segunda arma causa 1 dado de dano adicional e, caso consiga um acerto crítico, você pode aplicar o Efeito Crítico do grupo das duas armas que você maneja ao mesmo tempo, caso sejam de grupos diferentes.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "ESPÍRITO INCANSÁVEL",
+   "d": "Você pode optar por gastar 2PE ao invés de 1, aumentando o bônus em ataques para +5 e fazendo com que os pontos de vida temporários ganhos se tornam o seu bônus de ataque, ao invés do Nível do Personagem, já considerando o bônus da habilidade.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando utilizar Espírito de Luta",
+   "pre": "Espírito de Luta"
+  },
+  {
+   "l": 8,
+   "n": "PISTOLEIRO AVANÇADO",
+   "d": "Você pode optar por aumentar o Emperrar em até 6, ao invés de 2, causando 1 dado de dano adicional para cada outros 2 que aumentar. Além disso, caso uma criatura dentro do primeiro alcance da sua arma de fogo tente se mover, você pode gastar sua Reação para realizar um ataque contra ela e, se acertar, ela recebe dano e ela perde 4,5 metros de movimento até o final do turno dela.",
+   "execucao": "Reação",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Pistoleiro Iniciado"
+  },
+  {
+   "l": 8,
+   "n": "RICOCHETE CONSTANTE",
+   "d": "Você pode pagar 5PE ao invés de 1 para que, até o final do turno, seus ataques com armas de arremesso possam acertar uma criatura à sua escolha do alvo do ataque, caso sua jogada de ataque supere a Defesa da outra criatura.",
+   "execucao": "Passiva",
+   "custo": "5 PE",
+   "alcance": "4,5 m",
+   "gatilho": "Quando for ativar Arremessos Potentes",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "SOMBRA VIVA",
+   "d": "Uma vez por rodada, você pode utilizar Esgueirar e se mover todo o seu movimento, ao invés de apenas metade. Além disso, uma vez por rodada, caso fosse ser encontrado por uma criatura o procurando, você pode realizar outro teste de Furtividade e, caso o resultado do novo teste supere a Percepção do inimigo o procurando, você continua escondido.",
+   "execucao": "Reação",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Furtividade"
+  },
+  {
+   "l": 8,
+   "n": "SURTO DE AÇÃO",
+   "d": "Uma quantidade de vezes igual a metade do seu bônus de treinamento, por descanso longo, você pode, uma vez por rodada, realizar uma ação comum a mais no seu turno.",
+   "execucao": "Passiva",
+   "custo": "5 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "ANÁLISE ACELERADA",
+   "d": "Utilizar a ação de Análise se torna uma ação bônus.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "ARMAS PERFEITAS",
+   "d": "Suas armas escolhidas se tornaram perfeitas, sabendo como contornar fraquezas e defesas. Seus ataques com uma arma do grupo escolhido em Armas Escolhidas ignoram 10 de RD ao tipo de dano dela.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Armas Escolhidas"
+  },
+  {
+   "l": 10,
+   "n": "ASSASSINAR",
+   "d": "Durante a primeira rodada de um combate, ao atacar uma criatura desprevenida a partir da furtividade ou surpresa, seu primeiro ataque é um crítico garantido.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Mestre em Furtividade"
+  },
+  {
+   "l": 10,
+   "n": "ATAQUE CONCENTRADO",
+   "d": "Você pode gastar PE equivalentes a metade do custo de Ataque Extra e/ou Surto de Ação, até um limite igual ao máximo de vezes que poderia usá-los dentro do seu turno. Para cada vez que o fizer, você adiciona metade dos dados de dano de um ataque (mínimo 1 dado) à rolagem de dano do seu próximo ataque. Ao utilizar esta habilidade, considera-se que ataque extra e/ou Surto de Ação foram utilizados, não podendo os realizar novamente no mesmo turno.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao utilizar a ação Atacar",
+   "pre": "Ataque Extra"
+  },
+  {
+   "l": 10,
+   "n": "CHUVA DE ARREMESSOS",
+   "d": "Como uma ação completa você pode escolher realizar uma quantidade de ataques com armas de arremesso igual ao seu bônus de treinamento. Para cada ataque após o primeiro, você você só pode continuar realizando ataques enquanto ainda tenha armas de arremesso em sua posse.",
+   "execucao": "Ação Completa",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Arremessos Potentes e Arremesso Rápido"
+  },
+  {
+   "l": 10,
+   "n": "POTÊNCIA ANTES DE CAIR",
+   "d": "Se você for cair para 0 de vida, você pode realizar um turno impedindo o turno atual. Ao ter 0 de vida neste turno, tomar dano resulta em falhas no teste de morte. Você fica inconsciente e recebe um nível de exaustão. Pode ser usada uma vez por descanso longo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando o turno acaba",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "TÉCNICAS DE SAQUE",
+   "d": "Você aprende duas artes de combate de saque, listadas no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "CICLAGEM ABSOLUTA",
+   "d": "Você passa a poder, durante o seu turno, trocar a arma que esteja manejando toda vez que atacar. Além disso, sempre que trocar para outra arma de outro grupo durante seu turno, você recebe um bônus de +2 na próxima jogada de ataque que realizar.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Arsenal Cíclico"
+  },
+  {
+   "l": 12,
+   "n": "MANEJO ÚNICO",
+   "d": "Você escolhe mais uma propriedade para ser aplicada em toda arma que estiver manejando e, no começo de uma cena de combate, pode receber uma propriedade única durante o resto da cena. Essa propriedade pode tanto ser criada pelo jogador, quanto ser uma das já existentes.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Manejo Especial"
+  },
+  {
+   "l": 16,
+   "n": "CRÍTICO APERFEIÇOADO",
+   "d": "A margem do seu acerto crítico reduz em dois números, ao invés de um.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Crítico Melhorado"
+  },
+  {
+   "l": 16,
+   "n": "MESTRE PISTOLEIRO",
+   "d": "Fazer uma arma emperrada funcionar novamente se torna uma ação de movimento e sua margem de crítico com armas de fogo aumenta em 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Pistoleiro Avançado"
+  },
+  {
+   "l": 16,
+   "n": "SINCRONIA PERFEITA",
+   "d": "O alcance adicional concedido por Extensão do Corpo aumenta para 3 metros e recebe vantagem em testes para evitar ser desarmado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Extensão do Corpo"
+  },
+  {
+   "l": 16,
+   "n": "MESTRE DA POSTURA",
+   "d": "Você pode assumir duas posturas ao mesmo tempo, recebendo os benefícios de ambas.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando entrar em postura",
+   "pre": "Assumir Postura"
+  },
+  {
+   "l": 16,
+   "n": "ARTES DO COMBATE",
+   "d": "Você aprende as duas artes do combate abaixo: •  Avanço Bumerangue. Ao utilizar a ação Atacar, você pode gastar 3 Pontos de Preparo para saltar na direção de um inimigo dentro de 6 metros e, após encerrar a ação, você retorna para o ponto de partida. Nem o avanço nem o retorno causam ataques de oportunidade. Durante o retorno, você pode gastar 1 Ponto de Preparo para realizar um ataque com uma arma de arremesso ou a distância contra o mesmo alvo. • Sombra Descendente. Como uma Ação Comum, você pode gastar 3 Pontos de Preparo para avançar rapidamente contra um inimigo dentro de 6 metros e realizar um ataque contra ele. Após realizar o ataque, você o utiliza como apoio e se ergue no ar, podendo escolher cair em outro inimigo dentro de 6 metros e realizar um ataque contra ele, caindo em um lugar desocupado dentro de 3 metros do alvo após isso. Artes do Combate – Técnicas da Força. Ao obter essa habilidade, você aprende as duas artes do combate abaixo: • Nuvens Espirais. Como uma Ação Completa, você inicia uma sequência contra um inimigo dentro do alcance da sua arma: você pode realizar até três ataques, gastando 2 Pontos de Preparo para cada um. A cada ataque, o alvo é empurrado 3 metros para qualquer direção, com você o acompanhando, além de cada ataque causar 2d6 de dano Energético adicional. • Onda do Dragão. Quando utilizar a ação Atacar, você pode gastar 5 Pontos de Preparo para receber vantagem neste ataque e, caso acerte, o alvo é empurrado 6 metros para trás, recebe 3d12 de dano Energético adicional e tem metade da sua Redução de Dano ignorada. Artes do Combate – Técnicas de Saque. Ao obter essa habilidade, você aprende as duas artes do combate abaixo: • Saque Devastador. No final do seu turno, você pode gastar 2 Pontos de Preparo para preparar um saque, o qual dura até o começo do seu próximo turno. Caso seja atacado enquanto estiver com o saque preparado, você pode gastar 4 Pontos de Preparo e sua Reação para realizar um ataque contra a criatura atacante. Caso o resultado da sua Jogada de Ataque seja maior do que a da criatura, você anula o ataque dela e acerta o seu, o qual causa 4d10 de dano adicional do mesmo tipo da arma e ignora Redução de Dano. Caso o seu resultado seja menor, você apenas causa o dano comum de um ataque. • Saque Trovão. Como uma Ação Completa, você pode gastar 6 Pontos de Preparo para se mover uma distância igual ao seu Deslocamento e, enquanto se movendo desta maneira, você não recebe ataques de oportunidade e pode realizar um ataque contra todo inimigo que fique dentro de 3 metros de você durante a locomoção.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter essa habilidade",
+   "pre": ""
+  }
+ ],
+ "Especialista em Técnica": [
+  {
+   "l": 1,
+   "n": "DOMÍNIO DOS FUNDAMENTOS",
+   "d": "Você aprende duas das Mudanças de Fundamento abaixo no primeiro nível e uma adicional no nível 12. •  Feitiço Cruel. Quando usar um Feitiço que força um Teste de Resistência você pode gastar 1 ponto de energia amaldiçoada para aumentar a CD do teste em 2 ou 2 pontos para aumentar em 4. • Feitiço Distante. Quando usar um Feitiço a distância, você pode gastar 2 pontos de energia amaldiçoada para dobrar seu alcance. Caso seja um Feitiço corpo-a-corpo, você pode gastar 2 pontos de energia para a dar um alcance de 9 metros. • Feitiço Duplicado. Uma vez por rodada, quando usar um Feitiço de dano cujo alvo seja apenas uma criatura, você pode gastar pontos de energia para dar um segundo alvo a habilidade. O custo é igual ao dobro do nível do Feitiço (considere 1 para Feitiços nível 0). • Feitiço Expansivo. Quando usar um Feitiço em área, você pode gastar 3 pontos de energia amaldiçoada para aumentar a área em um valor igual a metade da área padrão (1,5x do total).",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 1,
+   "n": "CONJURAÇÃO APRIMORADA",
+   "d": "Você soma um bônus ao total de dano causado baseado no nível do Feitiço, de acordo com a tabela abaixo. Além disso, você passa a receber novos Feitiços em todo nível, ao invés de apenas nos níveis pares. NÍVEL DA HABILIDADE BÔNUS DE DANO Nível 1 Modificador de Atributo Nível 2 Modificador de Atributo Nível 3 Dobro do Modificador de Atributo Nível 4 2x Mod. de Atributo + Nível de Personagem Nível 5 2x Mod. de Atributo + 2x Nível de Personagem Técnica Máxima 3x Mod. de Atributo + 3x Nível de Personagem",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Sempre que utilizar um Feitiço que cause dano",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ADIANTAR A EVOLUÇÃO",
+   "d": "Ao invés de seguir o padrão para conseguir Feitiços de nível superior, com o aumento de treinamento, você segue o seguinte padrão: no nível 4, você recebe acesso a Feitiços nível 2; no nível 7, você recebe acesso a Feitiços nível 3; no nível 11, você recebe acesso a Feitiços nível 4; no nível 15, você recebe acesso a Feitiços nível 5.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna treinado em um segundo teste de resistência e mestre no concedido pela sua especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "FOCO AMALDIÇOADO",
+   "d": "Durante seu desenvolvimento, você se foca em certos aspectos do funcionamento da energia amaldiçoada, podendo escolher entre um dos três focos: •  Destruição. Todo Feitiço que você conjurar causa +1 de dano para cada dado rolado nela. Além disso, sempre que causar dano com um Feitiço ou aptidão amaldiçoada, você soma o seu bônus de treinamento no total de dano. • Economia. O custo de todos os seus Feitiços é reduzido em 2, podendo reduzir o custo dos Feitiços nível 1 para 0. Além disso, você passa a somar o seu bônus de treinamento no seu máximo de energia amaldiçoada. • Refino. Você recebe uma Aptidão Amaldiçoada ou Feitiço adicional a sua escolha. Além disso, você passa a somar metade do seu bônus de treinamento no cálculo de todas as suas CDs e em jogadas de ataque amaldiçoado.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "O HONRADO",
+   "d": "Feitiços de nível 1, 2 e 3 tem o seu custo reduzido pela metade; a CD de todos seus Feitiços e Aptidões Amaldiçoadas aumenta em 5 e você recebe +5 em rolagens de ataque para Feitiços e Aptidões Amaldiçoadas.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ABASTECIDO PELO SANGUE",
+   "d": "Quando um inimigo morre, você pode recuperar uma quantidade de energia amaldiçoada igual ao seu modificador de Inteligência ou Sabedoria, ao absorver os vestígios de sua energia. Você pode realizar essa ação uma vez por descanso longo. No nível 8 aumenta para duas vezes e no nível 16 para três vezes.",
+   "execucao": "Reação",
+   "custo": "",
+   "alcance": "12 m",
+   "gatilho": "Quando um inimigo morre dentro de 12 metros de você",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CONHECIMENTO APLICADO",
+   "d": "Você pode gastar pontos de energia amaldiçoada igual a metade do seu bônus de treinamento para receber um bônus: para cada ponto gasto, você adiciona +2 no teste de resistência.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Sempre que for realizar um teste de resistência contra o efeito de um Feitiço",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CONJURAÇÃO DEFENSIVA",
+   "d": "Você mantém parte da energia amaldiçoada como um revestimento em seu corpo. Você pode, até o começo do seu próximo turno, receber um bônus em Defesa e um valor em RD igual ao nível do Feitiço usado.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Após uma conjuração",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ECONOMIA DE ENERGIA",
+   "d": "Após um descanso curto, sua reserva é igual a 1d4, após um descanso longo esse valor é 1d6, aumentando em um dado a cada 5 níveis. Você pode adicionar a energia da reserva no seu valor atual. A economia não acumula.",
+   "execucao": "Ação Comum",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "EXPLOSÃO ENCADEADA",
+   "d": "Um bom desempenho em uma conjuração o permite aumentar o poder destrutivo, encadeando a força. Você rola mais um dado de dano de mesmo valor, adicionando o resultado ao total de dano. Tal habilidade funciona apenas uma vez por dado do Feitiço: caso role-se um dado adicional por causa de Explosão Encadeada, e tal seja dano máximo, não se ativa novamente.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao rolar o dano máximo em um dado de dano de um Feitiço de dano",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "FINTA AMALDIÇOADA",
+   "d": "Você pode utilizar Fintar com seu atributo-chave ao invés de Presença e os efeitos de Desprevenido por fintar são aplicados na sua próxima conjuração de Feitiço.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "MENTE PLÁCIDA",
+   "d": "Sua mente é sempre plácida, dificultando que sua concentração seja quebrada. Quando realizar um teste para manter concentração, você pode gastar 1 ponto de energia para receber um bônus de +3 ou 2 pontos de energia para receber +5, e a Classe de Dificuldade sempre será reduzida em um valor igual ao seu modificador de Inteligência ou sabedoria.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "NOVA HABILIDADE",
+   "d": "Você pode imediatamente criar dois novos Feitiços ou três variações de liberação. Você pode pegar essa habilidade repetidas vezes.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PERTURBAÇÃO AMALDIÇOADA",
+   "d": "Você pode perturbar uma criatura, a qual deve realizar um TR de Vontade. Caso a criatura falhe, ela receberá um prejuízo em rolagens igual ao seu modificador de Inteligência ou Sabedoria; caso a criatura suceda, esse prejuízo é apenas metade do bônus escolhido. A perturbação dura por uma quantidade de rolagens igual ao seu bônus de treinamento.",
+   "execucao": "Ação Comum",
+   "custo": "2 PE",
+   "alcance": "9 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "REAÇÃO RÁPIDA",
+   "d": "Você sempre reage rápido quando uma situação de combate começa. Você passa a adicionar seu modificador de Inteligência ou Sabedoria no seu bônus de iniciativa.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "REFORÇO AMALDIÇOADO",
+   "d": "Sua CD de Especialização e Amaldiçoada aumenta em +2. No nível 10, esse aumento se torna +3 e no nível 20, se torna +4.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "SOBRECARREGAR",
+   "d": "Focando em sobrecarregar as suas habilidades, você pode consumir energia para a deixar quase impossível de resistir. Quando usar um Feitiço que força um teste de resistência você pode gastar pontos de energia amaldiçoada igual ao seu bônus de treinamento para aumentar a dificuldade do teste. Para cada ponto gasto, a dificuldade aumenta em 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "TÉCNICAS DE COMBATE",
+   "d": "Você pode escolher duas armas quaisquer para se tornar treinado, caso não tenha, e para poder utilizar Inteligência ou Sabedoria nas jogadas de ataque e dano enquanto as manejando.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ZELO RECOMPENSADOR",
+   "d": "O seu zelo diante si mesmo é recompensador: sempre que você suceder em um teste de resistência para evitar o efeito de um Feitiço, você recebe 1 ponto de energia amaldiçoada temporário. A partir do nível 14 você passa a receber 2 pontos temporários, ao invés de 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ATÉ A ÚLTIMA GOTA",
+   "d": "Uma vez por descanso longo, caso esteja com menos da metade do seu máximo de energia amaldiçoada, você pode recuperar 1d4 + seu modificador de Int/ Sab em pontos de energia, aumentando em um dado a cada 5 níveis. Entretanto, é um processo exaustivo, e você recebe um ponto de exaustão após usar essa habilidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "CICLAGEM MALDITA",
+   "d": "Quando utilizar um Feitiço de dano diferente do último Feitiço que você utilizou anteriormente, ele causa uma quantidade de dados de dano adicionais igual a metade do seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "DETERMINAÇÃO ENERGIZADA",
+   "d": "A partir da energia, você consegue criar uma determinação superior para a sua mente, acelerando-a ou reforçando-a. Quando fizer um teste de resistência de Astúcia ou de Vontade, você pode pagar 1 ponto de energia amaldiçoada para receber vantagem no teste, aumentando em +1PE para cada teste após o primeiro, na mesma rodada.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ENERGIA FOCALIZADA",
+   "d": "Você escolhe uma perícia de Teste de Resistência (Fortitude, Reflexos, Astúcia e Vontade) para ter metade do seu modificador de Sabedoria ou Inteligência somado a rolagens dela.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ENERGIA INACABÁVEL",
+   "d": "Seu máximo de energia amaldiçoada aumenta em um valor igual a metade do seu nível de Especialista em Técnicas.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "EPIFANIA AMALDIÇOADA",
+   "d": "Você aprende uma Aptidão Amaldiçoada. No nível 12 você recebe outra aptidão amaldiçoada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter essa habilidade",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "EXPLOSÃO DEFENSIVA",
+   "d": "Reagindo a um ataque com uma grande explosão de energia amaldiçoada, você consegue reduzir os danos dele. Como uma Reação, quando for atingido por um ataque corpo a corpo, você pode gastar até uma quantidade de PE igual ao seu bônus de treinamento: para cada PE gasto, você reduz o dano em 5 e empurra o atacante em 3 metros para longe de si.",
+   "execucao": "Reação",
+   "custo": "Variável",
+   "alcance": "",
+   "gatilho": "Quando for atingido por um ataque corpo a corpo",
+   "pre": "Aptidão Cobrir-se"
+  },
+  {
+   "l": 4,
+   "n": "FEITIÇO FAVORITO",
+   "d": "Ao obter esta habilidade, escolha um Feitiço: ele recebe uma Melhoria de Ritual permanente, a qual não pode ser alterada após escolhida. A Melhoria concedida por esta habilidade contabiliza como um efeito já aplicado ao realizar um ritual.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "FEITIÇOS REFINADOS",
+   "d": "Você passa a somar metade do seu bônus de treinamento no cálculo de CD dos seus Feitiços e Aptidões Amaldiçoadas.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "MOVIMENTOS IMPREVISÍVEIS",
+   "d": "Você pode adicionar seu modificador de Inteligência ou de Sabedoria na sua Defesa, limitado pelo seu nível.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "NATURALIDADE COM RITUAIS",
+   "d": "Você pode utilizar Inteligência no lugar de Destreza em testes de Prestidigitação para realizar rituais.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Prestidigitação"
+  },
+  {
+   "l": 4,
+   "n": "PREPARAÇÃO DE TÉCNICAS",
+   "d": "Você pode preparar dois Feitiços por descanso longo, para conjurar com custo reduzido pela metade, na primeira vez que as usar. O nível do Feitiço deve ser um; no nível 5, você pode preparar Feitiços de nível dois; no nível 12 você pode preparar Feitiços de nível três; no nível 16 você pode preparar Feitiços de nível quatro e no nível 20 você pode preparar Feitiços de nível cinco.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "OLHAR PRECISO",
+   "d": "Você recebe um bônus de +2 em rolagens de ataque para Feitiços e aptidões amaldiçoadas. A cada 4 níveis, esse bônus aumenta em +1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "SACRIFÍCIO PELA ENERGIA",
+   "d": "Você pode se infligir dano para recuperar energia amaldiçoada. Para cada 6 de dano que você causar a si mesmo, você recupera 2 pontos de energia amaldiçoada. Os pontos de vida perdidos por meio desta habilidade não podem ser restaurados até o final do próximo descanso, e qualquer cura que fosse restaurar vida além desse novo limite, é reduzida pela metade e transformada em pontos de vida temporários. Caso cause dano a si mesmo igual ou superior a metade da sua vida máxima, você recebe 1 ponto de exaustão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "VERSATILIDADE EM FUNDAMENTOS",
+   "d": "Durante um descanso curto, você pode alterar quais Mudanças de Fundamentos você possui, até um limite de trocas igual a metade do seu bônus de treinamento. Em um descanso longo, este limite de trocas se torna seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "BASTIÃO INTERIOR",
+   "d": "Você recebe vantagem para resistir às condições amedrontado, desorientado e enfeitiçado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Vontade"
+  },
+  {
+   "l": 6,
+   "n": "COMBATE AMALDIÇOADO",
+   "d": "Todo ataque feito com uma arma com a qual você se tornou treinado graças a Técnicas de Combate causa dano adicional igual ao seu bônus de treinamento. Você pode também pode que a arma em sua posse cause dano como se fosse um nível de dano acima durante todo o combate.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Técnicas de Combate"
+  },
+  {
+   "l": 6,
+   "n": "CORREÇÃO",
+   "d": "Uma vez por rodada, quando você for perder a concentração em um Feitiço, você pode gastar pontos de energia amaldiçoada igual ao nível do Feitiço para evitar perder a concentração nele.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "DOMINÂNCIA EM FEITIÇO",
+   "d": "Você usa tanto um Feitiço da sua técnica que você passa a dominar ele completamente e otimizar seu uso ao máximo. O custo de um Feitiço a sua escolha diminui em um valor igual a metade do nível dele, arredondado para cima.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ELEVAR APTIDÃO",
+   "d": "Você aumenta um dos seus Níveis de Aptidão em 1. Você pode pegar esta habilidade uma quantidade de vezes igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ESPECIALIZAÇÃO",
+   "d": "Você se torna mestre em 3 perícias nas quais você seja treinado, a sua escolha.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "INCAPAZ DE FALHAR",
+   "d": "Ao realizar uma rolagem de aptidão amaldiçoada, exceto com Aptidões de Domínio, você pode adicionar um valor igual ao seu modificador de Inteligência ou Sabedoria no resultado. Você só pode utilizar esta habilidade uma vez por Aptidão usada na rodada.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "MENTE REPARTIDA",
+   "d": "Você pode se manter concentrando em duas fontes diferentes simultaneamente.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "NÍVEL PERFEITO",
+   "d": "Todos os seus Feitiços de um nível a sua escolha têm a CD de resistência aumentada em 2. Nos níveis 12 e 18 você pode escolher outro nível de Feitiço para ter a CD aumentada em 2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "PASSO RÁPIDO",
+   "d": "Você pode afastar-se em uma distância igual a metade do seu movimento. Tal movimento não permite um ataque de oportunidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando um inimigo se aproxima de você e você entra no alcance corpo a corpo dele",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "POTÊNCIA CONCENTRADA",
+   "d": "Você é capaz de se preparar e concentrar para aumentar o poder. Uma vez por rodada, você pode gastar uma Ação de Movimento para fazer com que seu próximo Feitiço de dano com alvo único cause dano adicional igual a 5 multiplicado pelo nível do Feitiço.",
+   "execucao": "Ação de Movimento",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando for disparar uma manifestação de sua técnica",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "RITUALISTA",
+   "d": "Você é familiar com a aplicação de rituais em suas conjurações, conseguindo ampliar a capacidade deles. Você recebe um bônus de +2 em testes para realizar Conjuração em Ritual e, uma quantidade de vezes igual a metade do seu bônus de treinamento, por Descanso Longo, você pode optar por colocar 1 melhoria adicional nela.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "EXPANSÃO DOS FUNDAMENTOS",
+   "d": "Você aprende mais uma Mudança de Fundamento. No nível 12, você aprende outro adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "FÍSICO AMALDIÇOADO DEFENSIVO",
+   "d": "A quantidade de PEs que você pode gastar com a aptidão Cobrir-se aumenta em 2. Caso possua Cobertura Avançada, aumenta em +1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Aptidão Cobrir-se"
+  },
+  {
+   "l": 8,
+   "n": "IMBUIR COM TÉCNICA",
+   "d": "Quando for utilizar um Feitiço de dano, que não seja de um tipo especial ou em área, você pode gastar 2 PE adicionais para a imbuir em uma arma que esteja manejando, desde que seja treinado com a arma e o Feitiço seja uma Ação Comum ou inferior. Se acertar o ataque, além de causar dano, você causa o efeito do Feitiço, como após ataque. Caso o Feitiço seja de TR, não será necessário um teste para efeito, aplicando-o diretamente, com exceção de Condições, que ainda irão exigir um TR.",
+   "execucao": "Ação Bônus",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Combate Amaldiçoado"
+  },
+  {
+   "l": 8,
+   "n": "LIBERAÇÕES EXPANDIDAS",
+   "d": "Você recebe uma Liberação Máxima adicional. Nos níveis 12 e 16 você recebe mais uma liberação máxima.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "MIRA APERFEIÇOADA",
+   "d": "Você pode utilizar Mirar para jogadas de ataque amaldiçoado e recebe a Mudança de Fundamento Técnica Precisa. Caso já possua Técnica Precisa, o bônus conferido por ela aumenta em +1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Olhar Preciso"
+  },
+  {
+   "l": 8,
+   "n": "PRIMEIRO DISPARO",
+   "d": "Durante a rolagem da iniciativa, você pode usar uma habilidade cujo custo de tempo seja Ação Bônus ou Ação Livre.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Reflexos"
+  },
+  {
+   "l": 8,
+   "n": "REVESTIMENTO CONSTANTE",
+   "d": "Você recebe redução de dano contra todos os tipos, exceto na alma, igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Aptidão Cobrir-se"
+  },
+  {
+   "l": 8,
+   "n": "SUSTENTAÇÃO AVANÇADA",
+   "d": "Seu corpo agora é capaz de dividir a liberação de energia entre dois feitiços diferentes. Você pode manter um feitiço sustentado adicional e, no começo do combate, pode ativar um feitiço sustentado à sua escolha como Ação Livre, desde que ele possua um custo de Ação Bônus ou inferior.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "DESTRUIÇÃO AMPLA",
+   "d": "Quanto mais você conseguir abranger em sua conjuração, mais você é capaz de destruir. Quando utilizar um Feitiço em área, ela causa 5 de dano adicional para cada criatura além da primeira que estiver sendo afetada por ela.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "DESTRUIÇÃO FOCADA",
+   "d": "Quando utilizar um Feitiço de dano de alvo único, ela ignora RD igual ao seu Modificador de Inteligência ou Sabedoria e tem seu dano aumentado em uma quantidade de dados igual a metade do seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "ESGRIMISTA JUJUTSU",
+   "d": "Você pode também utilizar um Feitiço Auxiliar tendo você mesmo como alvo, desde que seu custo padrão seja uma Ação Bônus.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar Combate Amaldiçoado",
+   "pre": "Combate Amaldiçoado"
+  },
+  {
+   "l": 12,
+   "n": "EXPANSÃO MAESTRAL",
+   "d": "Você pode utilizar expansões de domínio possuindo apenas uma mão livre e ataques a distância não causam ataques de oportunidade contra você enquanto expandindo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Aptidão Expansão de Domínio Completa"
+  },
+  {
+   "l": 12,
+   "n": "EXPLOSÃO MÁXIMA",
+   "d": "Para cada resultado máximo que conseguir, além de rolar um dado adicional, você soma +4 ao total de dano.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Explosão Encadeada"
+  },
+  {
+   "l": 12,
+   "n": "ECONOMIA DE ENERGIA AVANÇADA",
+   "d": "Os dados da energia colocada na economia aumentam para d6 em um descanso curto e d8 em um descanso longo. Colocar energia da economia no estoque atual agora é uma ação bônus.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Economia de Energia"
+  },
+  {
+   "l": 12,
+   "n": "SENTIDOS AGUÇADOS",
+   "d": "Sua atenção aumenta em um valor igual a metade do seu bônus de Inteligência ou Sabedoria, e você adiciona o mesmo bônus a rolagens de Percepção. Além disso, você pode, ao estar no ar, se manter estável nele, de pé, usando dos seus sentidos para perceber o ar como uma plataforma.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Mestre em Percepção"
+  },
+  {
+   "l": 12,
+   "n": "MESTRE DAS APTIDÕES",
+   "d": "Você recebe PE temporários igual a metade do seu Bônus de Treinamento, os quais podem ser utilizados exclusivamente no uso de Aptidões Amaldiçoadas. Estes pontos não podem acumular, mas são contabilizados separadamente de outros PEs temporários.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "No começo de toda rodada",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "VERSATILIDADE AMPLIADA",
+   "d": "Todos seus Feitiços recebem 1 variação de liberação e você pode escolher um deles para ter uma variação de cada nível que você possua acesso.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "MANIPULAÇÃO PERFEITA",
+   "d": "Seu conhecimento sobre a manipulação de energia é melhorado, permitindo que você escolha uma quantidade de Feitiços igual ao seu bônus de treinamento para terem seu custo reduzido em um valor igual a metade dele.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Dominância em Habilidade"
+  },
+  {
+   "l": 16,
+   "n": "SUSTENTAÇÃO MESTRE",
+   "d": "Você pode manter três feitiços sustentados ao invés de dois. Além disso, seu custo para sustentar feitiços é diminuído em 1, com um mínimo de 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Sustentação Avançada"
+  }
+ ],
+ "Controlador": [
+  {
+   "l": 1,
+   "n": "TREINAMENTO EM CONTROLE",
+   "d": "Ao obter esta habilidade, você: •  Recebe duas Invocações iniciais, as quais podem ser tanto shikigamis quanto corpos amaldiçoados. Nos níveis 3, 6, 9, 10, 12, 15 e 18 você recebe uma Invocação adicional. • A quantidade de Invocações que você pode manter ativas em campo aumenta em 1. • Nos níveis 6, 12 e 18 a quantidade de comandos que você realiza com uma Ação Comum e Bônus aumenta em um (no nível 6, uma Ação Comum permitiria duas Invocações realizarem uma ação complexa ou uma Invocação realizar duas ações complexas).",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "CONTROLE APRIMORADO",
+   "d": "Você é naturalmente mais capaz em comandar invocações, aprimorando o desempenho e aplicação delas. Suas invocações recebem um bônus em testes que realizarem igual a +2, aumentando em +1 para cada grau acima do quarto (+3 para terceiro, +4 para segundo etc.) Além disso, você pode utilizar Aptidões Amaldiçoadas das categorias Controle e Leitura a partir de suas Invocações, fazendo com que elas recebam os efeitos, como o aumento de dano de Canalizar em Golpe; entretanto, não é possível utilizar Punho Divergente e Emoção da Pétala Decadente a partir de Invocações.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "APOGEU",
+   "d": "Escolha entre: •  Controle Concentrado. Você opta por concentrar suas forças e foco em uma única invocação, a qual sozinha se torna uma arma absoluta. Ao invés de invocar/ativar duas invocações como uma ação bônus, você pode invocar apenas uma como ação livre. • Controle Disperso. Você prefere controlar diversas invocações, mantendo a quantidade sempre em número superior. O número de invocações que você pode manter ativas em campo aumenta em 1, assim como a quantidade que você pode invocar/ativar com uma ação aumenta em 1. Além disso, você recebe acesso à ação Criar Horda (p.259). A partir do nível 12, o número de invocações que você pode manter ativas em campo e invocar/ativar com uma ação aumenta em 1, assim como você pode criar duas hordas como parte de uma mesma ação de Criar Horda. • Controle Sintonizado. Você prefere ficar em sintonia com suas invocações, não deixando que apenas elas lutem sozinhas. Uma vez por rodada, quando uma invocação em campo realizar um ataque contra um alvo dentro do seu alcance, você pode pagar 2PE para, como uma Ação Livre, realizar um ataque contra o mesmo alvo. Além disso, para cada invocação que possua em campo, você recebe +1 em acerto e dano, com elas te auxiliando.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna treinado em um segundo teste de resistência e mestre no concedido pela sua especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "RESERVA PARA INVOCAÇÃO",
+   "d": "Uma vez por descanso curto, você pode optar por usar a ação Invocar para trazer duas invocações com o custo reduzido pela metade ou uma invocação sem custo. Caso utilize esta habilidade para Criar Horda, o custo total dela é reduzido pela metade.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "ÁPICE DO CONTROLE",
+   "d": "Suas invocações recebem duas ações/características adicionais, as quais não influenciam no custo delas; você passa a poder invocar ou ativar suas invocações como uma ação livre (caso ela já pudesse ser invocada como Ação Livre, ela tem seu custo reduzido em 2 PE). Além disso, conhecendo bem as táticas para utilizar invocações, você consegue prever parte dos movimentos delas: invocações de outras criaturas possuem desvantagem para realizar ações ofensivas contra você.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ACELERAÇÃO",
+   "d": "Estimulando-as com seus comandos, você é capaz de forçar uma aceleração maior em invocações. Uma vez por rodada, você pode fazer com que uma Invocação se mova duas vezes ao invés de uma.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CAMUFLAGEM APRIMORADA",
+   "d": "Você pode camuflar-se em meio as suas invocações adjacentes a você: para cada Invocação, todo ataque feito contra você tem 10% de chance de errar (1 em 1d10). Essa camuflagem dura até que não haja mais invocações adjacentes, e a chance de erro é diminuída conforme as invocações deixam de estar adjacentes.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CHAMADO DESTRUIDOR",
+   "d": "Um acerto preciso de uma invocação incentiva as outras a acompanhar, como um chamado destrutivo. Quando uma das suas invocações conseguir um acerto crítico em uma ação de ataque você pode fazer com que uma das suas invocações adjacentes ataque o mesmo alvo que recebeu o crítico.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "COMPANHEIRO AMALDIÇOADO",
+   "d": "Escolha uma invocação sua: ela se torna o seu companheiro amaldiçoado. Uma vez por rodada, a invocação escolhida pode utilizar Apoiar como Ação Livre. Durante um descanso ou interlúdio, você pode alternar a invocação que é seu companheiro amaldiçoado, caso a invocação escolhida anteriormente tenha sido exorcizada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "DOR PARTILHADA",
+   "d": "Você e uma invocação conseguem criar um laço para partilhar dor, e isso pode acabar amenizando-a. Você pode escolher formar um laço com uma delas: caso você e a invocação escolhida com o laço fossem receber quantidades diferentes de dano de uma mesma habilidade em área, ambos recebem o menor entre os dois valores de dano.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar a ação Invocar",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "FRENESI DA INVOCAÇÃO",
+   "d": "Uma vez por rodada, quando uma invocação realizar uma ação de ataque, você pode fazer com que ela realize essa ação duas vezes, ao invés de uma; com exceção de Ações com Custo. Mas, por uma rodada, ataques contra ela terão vantagem e ela terá a sua Defesa reduzida em 5 e -5 em testes de resistência.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "GUARDA VIVA",
+   "d": "Suas invocações atuam como uma guarda viva para você, auxiliando em sua defesa. Para cada Invocação que estiver, sua Defesa aumenta em 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "3 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "INVOCAÇÕES MÓVEIS",
+   "d": "O Deslocamento de todas suas Invocações aumenta em 1,5 metros. Nos níveis 6, 12 e 18 elas recebem +1,5 metros. INVOCAÇÕES RESISTENTES Você torna suas invocações mais resistentes, amplificando a vitalidade delas. Os Pontos de Vida Máximos de todas suas Invocações aumentam em um valor igual ao seu Bônus de Treinamento multiplicado por cinco.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "INVOCAÇÕES TREINADAS",
+   "d": "Todas suas Invocações se tornam treinadas em uma quantidade de Perícias adicional igual a metade do seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "MELHORIA DE CONTROLADOR",
+   "d": "Ao obter esta habilidade, escolha uma das quatro melhorias especificadas no final da especialização. Você pode pegar essa habilidade quatro vezes, uma para cada melhoria.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "OTIMIZAÇÃO DE ENERGIA",
+   "d": "Você pode escolher uma habilidade com custo de cada invocação para ter esse custo reduzido em 1PE.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao adquirir essa habilidade e em um descanso curto ou longo",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PROTEGER INVOCAÇÃO",
+   "d": "Caso uma invocação sobre seu controle, dentro de um alcance igual a metade do Deslocamento de outra Invocação, vá receber dano suficiente para ser dissipada ou exorcizada, você pode gastar sua reação para fazer com que ela se mova até ficar adjacente a ela e receber esse dano por ela. Além disso, caso você esteja no alcance de ataque de uma invocação que foi atacada, você pode gastar sua reação também para reduzir o dano que ela receberá em um valor igual a Xd6 + seu modificador de Presença ou Sabedoria. X é igual ao seu bônus de treinamento.",
+   "execucao": "Reação",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "REDE DE DETECÇÃO",
+   "d": "Para cada invocação, você recebe +2 em rolagens de Percepção e seu valor de atenção aumenta em 2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "3 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "TÉCNICAS DE COMBATE",
+   "d": "Você pode escolher duas armas quaisquer para se tornar treinado, caso não seja, e para poder utilizar Presença ou Sabedoria nas jogadas de ataque e dano enquanto as manejando.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "VISIONÁRIO",
+   "d": "Você expande sua visão para a criação de invocações, conseguindo as conferir mais aspectos únicos. Sempre que for criar uma invocação, a quantidade de ações e/ ou características que ela pode receber aumenta em um valor igual a metade do seu bônus de treinamento. Colocar ações e/ou características adicionais através desta habilidade ainda aumenta o custo da invocação normalmente.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "AÇÃO CORRETIVA",
+   "d": "Quando uma invocação realizar uma rolagem de perícia e obter um valor menor do que 10 no dado, você pode transformar o resultado em um 10.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "9 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ACOMPANHAMENTO AMALDIÇOADO",
+   "d": "Uma das suas invocações pode ser colocada para o acompanhar de perto, reagindo aos seus golpes. Você pode escolher uma das invocações para o acompanhar. Quando realizar um ataque contra uma criatura que esteja dentro do seu alcance e do alcance da Invocação, ela pode gastar uma Reação para utilizar uma ação de ataque ou auxílio, tendo como alvo você ou a criatura atacada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar Invocar",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ATAQUE EM CONJUNTO",
+   "d": "Uma vez por rodada você pode fazer com que todas as suas invocações ativas utilizem uma ação de ataque contra um mesmo alvo, cada invocação além da primeira. Para cada invocação participando do ataque em conjunto, todas recebem um bônus de +1 na jogada de ataque. Você pode, também, optar por participar do Ataque em Conjunto caso o alvo esteja no seu alcance. Você pode usar essa habilidade uma quantidade de vezes igual ao seu modificador de Sabedoria ou Presença por descanso longo.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "AUTONOMIA",
+   "d": "Assumindo uma abordagem diferente, você traz uma invocação a campo com autonomia, deixando-a agir de maneira independente enquanto foca em seu objetivo. Você pode pagar uma quantidade adicional de PE igual a 2 para cada grau dela (2 para quarto grau, 10 para grau especial). Caso o faça, aquela invocação recebe um turno próprio dentro de combate, no qual ela pode realizar uma ação por turno, além de se mover, sem a necessidade de comandos. A invocação irá seguir o que você desejar que ela faça, além de ainda contar para o seu número de invocações ativas e poder realizar outros comandos feitos durante o seu turno. COMPANHEIRO AVANÇADO O seu companheiro amaldiçoado se torna ainda mais avançado, conseguindo se versar em mais uma função, que é a de um aliado. Ao obter essa habilidade, o seu companheiro amaldiçoado se torna também um aliado de um tipo a sua escolha. Ele começa como um aliado iniciante. Os efeitos do companheiro como Aliado são aplicados a você ou ao aliado mais próximo da invocação, dentro de um alcance igual a metade do movimento dela. No nível 6 se torna um veterano e no nível 12 se torna um mestre. Pré-Requisito: Companheiro Amaldiçoado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao ativar uma invocação",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "CRÍTICO BRUTAL",
+   "d": "A brutalidade de um golpe bem encaixado por uma invocação é ampliada. Os acertos críticos da sua invocação causam 1 dado de dano adicional e, quando causar um crítico em uma criatura, você pode escolher diminuir o Deslocamento dela em um valor igual a 1,5 metros multiplicado pelo seu Bônus de Treinamento ou diminuir a Defesa dela em um valor igual a metade do seu Bônus de Treinamento. Qualquer um dos prejuízos dura até o começo do seu próximo turno.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "DOMADOR DE MALDIÇÕES",
+   "d": "Você possui vantagem em todas as rolagens envolvidas no processo, além de poder anular sua primeira falha, tendo outra chance.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Sempre que estiver no processo de domar uma maldição",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "INVOCAÇÃO ÀS",
+   "d": "Seu companheiro amaldiçoado se torna também a sua invocação às, capaz de o ajudar grandemente. Quando obter esta habilidade, a Invocação escolhida como companheiro amaldiçoado recebe os benefícios detalhados no final da especialização. Pré-Requisito: Companheiro Amaldiçoado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "INVOCAÇÃO PARCIAL",
+   "d": "Nem sempre é necessário trazer uma invocação por completo para se beneficiar de suas capacidades. Você pode utilizar de suas ações para realizar a ação de uma invocação que não esteja ativa; como uma ação comum, você utiliza uma ação complexa ou uma ação simples, de uma invocação a sua escolha.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "POTENCIAL SUPERIOR",
+   "d": "Todas suas invocações recebem 2 pontos de atributo adicionais por grau (2 para quatro grau, 10 para grau especial).",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "COMBATE EM ALCATEIA",
+   "d": "Enquanto manejando uma arma escolhida em Técnicas de Combate, você tem seu dano com ela aumentado em 1 nível para cada Invocação que esteja com a criatura no alcance de ataque dela.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Técnicas de Combate e Apogeu - Controle Sintonizado."
+  },
+  {
+   "l": 6,
+   "n": "CONCENTRAR PODER",
+   "d": "Priorizando qualidade acima de quantidade, você consegue concentrar o poder em uma única invocação. Enquanto estiver com apenas uma invocação em campo, você recebe benefícios de acordo com o seu nível de personagem, indicando o quanto a quantidade reduzida a aprimora. Você pode encontrar os benefícios e detalhes no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Apogeu Controle Concentrado"
+  },
+  {
+   "l": 6,
+   "n": "HOSTE AMALDIÇOADA",
+   "d": "Ao utilizar Criar Horda, durante o processo de criação você pode escolher por reduzir o limite de grau do Líder em 1 para criar duas hordas ao invés de uma. As hordas criadas desta maneira contam como apenas uma para o seu limite de hordas em campo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Apogeu - Controle Disperso"
+  },
+  {
+   "l": 6,
+   "n": "INVOCAÇÕES ECONÔMICAS",
+   "d": "Você pode escolher duas invocações para terem o seu custo da invocação ou ativação reduzido em 2. No nível 12 você pode escolher mais uma, assim como no nível 18.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "PROTEÇÃO AVANÇADA DE INVOCAÇÃO",
+   "d": "Você receberá apenas metade do dano total. Além disso, a reação para reduzir dano normal tem seu valor aumentado para Xd8. Caso esteja adjacente a invocação você pode, ao invés do padrão, utilizar o efeito como Ação Livre. Pré-Requisito: Proteger Invocação.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando usar sua reação para receber dano por sua invocação",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "TÁTICAS DE ALCATEIA",
+   "d": "Caso tenha uma criatura agressiva sendo flanqueada por uma das suas invocações, a Defesa dela diminui em um valor igual a metade seu bônus de treinamento, e ele recebe uma penalidade em todos os testes de resistência com o mesmo valor.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "APTIDÕES DE CONTROLE",
+   "d": "Você pode aumentar o seu nível de aptidão em Aura, Controle e Leitura ou Barreira em 1. Você pode pegar esta habilidade três vezes, uma para cada aptidão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "ATACAR E INVOCAR",
+   "d": "Priorizando um combate próximo e em meio as suas invocações, você consegue trazê-las junto de um golpe. Você pode trazer uma invocação ao campo, considerando como se ela já estivesse presente para efeitos e uso de habilidades, como Acompanhamento Amaldiçoado.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando você utilizar a ação Atacar",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "BUCHAS DE CANHÃO",
+   "d": "Você não precisa mais pagar PEs adicionais para colocar invocações de quarto grau como membros de uma horda ou invocá-la.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "CRÍTICO APRIMORADO",
+   "d": "Um 19 se torna crítico também para suas invocações. Ao conseguir um crítico você pode, também, escolher entre os seguintes efeitos: diminuir o acerto do inimigo em um valor igual a metade do seu bônus de treinamento ou diminuir todas as RDs dele em um valor igual ao seu bônus de treinamento. Além disso, você escolhe dois efeitos ao invés de apenas um. PréRequisito: Crítico Brutal.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "GOLPES ÁGEIS",
+   "d": "Uma vez por rodada, quando uma Invocação sua utilizar o efeito de Acompanhamento Amaldiçoado, você pode realizar um ataque armado ou desarmado adicional.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Acompanhento Amaldiçoado"
+  },
+  {
+   "l": 10,
+   "n": "TÉCNICAS DE OPORTUNIDADE",
+   "d": "Após obter essa habilidade, suas invocações passam a poder usar Ações de Ataque como uma reação, seguindo o mesmo gatilho de um ataque de oportunidade. Não é possível utilizar Ações com Custo como oportunidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "FLANCO AVANÇADO",
+   "d": "Caso tenha uma criatura agressiva dentro do alcance de ação de pelo menos duas de suas invocações, além de receber os efeitos da habilidade Táticas de Alcateia, sempre que essa criatura recebe um ataque, ela recebe 1d8 de dano adicional, aumentando em +1d8 para cada invocação além das duas primeiras. Pré-Requisito: Táticas de Alcateia.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "RESISTÊNCIA SOBRECARREGADA",
+   "d": "Você pode sobrecarregar a resistência das suas invocações a partir da sua própria energia amaldiçoada. Você pode gastar uma quantidade de PE igual a metade do seu bônus de treinamento e, para cada ponto gasto, a invocação tem seus pontos de vida aumentados em 10. Pré-Requisito: Invocações Resistentes.",
+   "execucao": "Passiva",
+   "custo": "Variável",
+   "alcance": "",
+   "gatilho": "Ao ativar ou invocar uma invocação",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "FANTOCHE SUPREMO",
+   "d": "Durante um descanso, você é capaz de reforçar o poderio de uma invocação que pareça que será essencial. Você pode, durante um descanso longo, escolher uma Invocação para ser o seu Fantoche Supremo, o qual recebe os seguintes benefícios: os pontos de vida da invocação aumentam em um valor igual ao seu bônus de treinamento multiplicado por cinco; a Defesa da invocação aumenta em um valor igual ao dobro do seu bônus de treinamento; o movimento da invocação aumenta em 4,5 metros e ela pode realizar uma ação complexa adicional todo turno. Porém, você só pode Invocar o seu fantoche supremo uma vez por descanso longo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "MESTRE DO CONTROLE",
+   "d": "Uma vez por rodada você pode fazer com que uma invocação sua se mova e realize uma ação complexa adicional.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  }
+ ],
+ "Suporte": [
+  {
+   "l": 1,
+   "n": "SUPORTE EM COMBATE",
+   "d": "Um suporte dispõe de um leque de capacidades que o permite auxiliar dentro do combate: •  Você pode usar Apoiar como uma ação bônus. • Você pode, como uma ação bônus, curar uma criatura em alcance de toque em um valor igual a 2d6 + seu modificador de Presença ou Sabedoria, uma quantidade de vezes igual ao seu modificador de Presença ou Sabedoria, por descanso curto ou longo. No nível 4, essa cura se torna 2d12, no nível 8, se torna 3d12, no nível 12 se torna 6d8, no nível 16 se torna 6d10.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 3,
+   "n": "PRESENÇA INSPIRADORA",
+   "d": "Você pode fazer com que, durante uma cena, todo aliado fique inspirado. Um aliado inspirado recebe um bônus de +1 em toda rolagem de perícia. Ao utilizar esta habilidade, você pode gastar uma quantidade de PE adicional igual a metade do seu modificador de Presença, aumentando o bônus em +1 para cada PE gasto dessa maneira.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "9 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 5,
+   "n": "VERSATILIDADE",
+   "d": "Você pode considerar como se fosse treinado. Você pode utilizar esta habilidade uma quantidade de vezes igual ao seu modificador de Sabedoria, por descanso curto ou longo.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "Sempre que realizar uma rolagem com uma perícia na qual você não seja treinado",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna treinado em um segundo teste de resistência e mestre no concedido pela sua especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "MEDICINA INFALÍVEL",
+   "d": "Uma quantidade de vezes igual a metade do seu nível de Suporte + bônus de treinamento, você pode, quando realizar uma rolagem para curar uma criatura, maximizar o valor de um dos dados dessa cura; você pode gastar vários usos para maximizar mais de um dado da mesma cura. Você recupera os usos após um descanso curto ou longo. Além disso, você soma o seu bônus de treinamento no total de toda cura que realizar.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "SUPORTE ABSOLUTO",
+   "d": "Uma vez por rodada, você pode utilizar Apoiar como uma Ação Livre. Além disso, sua quantidade de usos da habilidade Suporte em Combate são dobrados e você soma seu modificador de atributo escolhido para CD de especialização em toda cura que realizar.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "AMIZADE INQUEBRÁVEL",
+   "d": "Este aliado é considerado permanentemente seu “Amigo”. Você pode como ação livre realizar a Ação “Apoiar” no mesmo. Caso o Amigo morra, você só pode escolher outro amigo no próximo interlúdio.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao terminar seu turno ao lado de seu Amigo",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ANÁLISE PROFUNDA",
+   "d": "Você pode analisar uma criatura, realizando uma rolagem de Percepção com CD igual a 15 + ND da criatura. Caso você suceda, você descobre uma característica dela (pontos de vida, bônus em perícia ou ataque, por exemplo). Para cada 5 pontos excedentes no resultado do teste, você descobre uma característica adicional. Você só pode usar essa habilidade uma vez em cada criatura, por cena.",
+   "execucao": "Passiva",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "APOIO AVANÇADO",
+   "d": "Você pode fortalecer seu apoio com um efeito à sua escolha, com as possibilidades listadas no final da especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao utilizar a ação de Apoiar",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "CONCEDER OUTRA CHANCE",
+   "d": "Você pode conceder a um aliado outra chance em um teste no qual ele falhou. Ao ver um aliado falhar em um teste, você pode fazer com que ele role novamente, ficando com o melhor resultado. Você pode utilizar essa habilidade uma quantidade de vezes igual ao seu bônus de treinamento, por descanso longo; em um descanso curto, você recupera metade dos usos. TE ebe uma habilidade de suporte a sua escolha. o para poder obter a habilidade.",
+   "execucao": "Passiva",
+   "custo": "3 PE",
+   "alcance": "6 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "COMANDO MOTIVADOR",
+   "d": "Sua presença é motivadora, e o mesmo vale para um comando dado por você. Você pode falar um comando para um aliado e que, quando o aliado realize a ação comandada, ele receba um bônus igual ao seu bônus de treinamento na rolagem usada na ação.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "DESVENDAR TERRENO",
+   "d": "Realize um teste de Percepção com CD definida pelo Narrador e, caso suceda, você percebe pontos estratégicos sobre ele (como coberturas, terrenos difíceis e outros) e, até o final da cena, recebe um bônus igual ao seu bônus de treinamento em testes de Percepção que envolvam procurar e encontrar coisas ou pessoas no terreno analisado.",
+   "execucao": "Ação de Movimento",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "EXPANDIR REPERTÓRIO",
+   "d": "Você se torna treinado em uma quantidade de perícias igual a metade do seu bônus de treinamento. Você recebe também um bônus de +2 em uma perícia qualquer.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "MOBILIDADE AVANÇADA",
+   "d": "Em prol de alcançar mais rapidamente o lugar onde seu suporte é requisitado você recebe um bônus de +3 metros em seu movimento. Além disso, caso um aliado caia nas portas da morte, você pode mover-se metade do seu movimento na direção dele.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "OTIMIZAÇÃO DE ESPAÇO",
+   "d": "Você recebe espaços de item adicionais no seu inventário, em um valor igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PRONTO PARA AGIR",
+   "d": "Além disso, seus aliados recebem um bônus igual a metade do modificador.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "PROTETOR",
+   "d": "Quando um aliado é atacado, você pode diminuir o dano causado no ataque feito contra ele em Xd10 + seu modificador de Presença ou sabedoria, onde X é igual ao seu bônus de treinamento. É necessário estar com um escudo equipado para utilizar esta habilidade.",
+   "execucao": "Ação Livre",
+   "custo": "1 PE",
+   "alcance": "1,5 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "TÉCNICAS DE COMBATE",
+   "d": "Você pode escolher duas armas quaisquer para se tornar treinado, caso não seja, e para poder utilizar Presença ou Sabedoria nas jogadas de ataque e dano enquanto as manejando.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "TRANSMITIR CONHECIMENTO",
+   "d": "Durante um descanso, você pode transmitir conhecimento para seus aliados, preparando-os. Durante um descanso curto, você pode conceder treinamento temporário em perícias com as quais você seja treinado para seus aliados, com um limite igual a metade do seu bônus de treinamento. Durante um descanso longo, essa quantidade é igual a bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "APOIOS VERSÁTEIS",
+   "d": "No 10° nível você recebe outro apoio avançado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "GUARDA SINCRONIZADA",
+   "d": "Você pode sintonizar a guarda de todos seus aliados que possam te ver ou ouvir: para cada aliado dentro do alcance, todos os outros recebem +1 na Defesa.",
+   "execucao": "Ação Bônus",
+   "custo": "",
+   "alcance": "7,5 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "INSPIRAR ALIADOS",
+   "d": "Você sabe como dar a inspiração necessária para os seus aliados. Uma vez por cena, você pode inspirar uma quantidade de aliados igual a metade do seu bônus de treinamento. Uma quantidade de vezes igual ao seu modificador de presença ou sabedoria, dentro de 10 minutos, esses aliados podem escolher adicionar 2d3 em uma jogada de ataque, teste de habilidade ou teste de resistência, mas apenas uma vez por teste.",
+   "execucao": "Ação Bônus",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "INTERVENÇÃO",
+   "d": "Você pode encerrar uma condição fraca afetando um aliado dentro de alcance de toque. Nos níveis 6, 12 e 18 você se torna capaz de encerrar condições médias, fortes e extremas respectivamente, com o custo em PE aumentando em 3 para cada nível superior a fraca.",
+   "execucao": "Ação Comum",
+   "custo": "3 PE",
+   "alcance": "Toque",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "NEGAÇÃO CRÍTICA",
+   "d": "Uma quantidade de vezes igual a 1 + metade do seu bônus de treinamento, por cena, você pode negar uma falha crítica que você possa ver.",
+   "execucao": "Passiva",
+   "custo": "3 PE",
+   "alcance": "12 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "NO ÚLTIMO SEGUNDO",
+   "d": "Ao iniciar uma rodada com um ou mais aliados com 2 fracassos nos testes da porta da morte, aumente sua iniciativa atual em combate em +5. Caso você aja primeiro que um dos seus aliados nas portas da morte por causa deste bônus de iniciativa, você anula terreno difícil, tem seu movimento aumentado em 4,5m e recebe +5 de Defesa contra Ataques de Oportunidade durante a rodada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "PRÉ-ANÁLISE",
+   "d": "Você inconscientemente analisa o território a sua volta, sendo assim você não pode ser surpreendido e seu valor de atenção recebe um bônus de +5. Você pode escolher um aliado para não ser surpreendido.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Percepção"
+  },
+  {
+   "l": 4,
+   "n": "RECOMPENSA PELO SUCESSO",
+   "d": "Você pode escolher reduzir o bônus fornecido por ela pela metade e, caso o aliado motivado ainda assim consiga suceder, ele ganha 2 PE.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao utilizar Comando Motivador",
+   "pre": "Comando Motivador"
+  },
+  {
+   "l": 4,
+   "n": "SINTONIZAÇÃO VITAL",
+   "d": "Você pode que outra criatura (incluindo você) recupere uma quantidade de pontos de vida igual a metade da cura original.",
+   "execucao": "Passiva",
+   "custo": "3 PE",
+   "alcance": "3 m",
+   "gatilho": "Quando curar um aliado",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "CONTRA-ATAQUE",
+   "d": "Uma quantidade de vezes igual ao dobro do seu modificador de Presença ou Sabedoria, por descanso curto ou longo, você pode, como uma reação, gastar 1 ponto de energia amaldiçoada para aumentar a Defesa de um aliado em um valor igual ao seu bônus de treinamento e, se você fizer com que um ataque que iria acertar se torne um erro, você ou o aliado protegido podem pagar 1 ponto de energia amaldiçoada para realizar um ataque contra o inimigo.",
+   "execucao": "Reação",
+   "custo": "1 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "CURA AVANÇADA EM GRUPO",
+   "d": "Você pode usar sua habilidade de cura em grupo: quando a utilizar em um alvo, você pode curar mais um alvo, com um limite igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "DEVOLVER NA MESMA MOEDA",
+   "d": "Você pode fazer com que o próximo teste de resistência realizado por um inimigo para evitar uma condição do aliado possua desvantagem.",
+   "execucao": "Ação Livre",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "Quando um aliado que você possa ver é afetado por uma condição",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "DISSEMINAR CURA",
+   "d": "Você pode escolher um alvo adicional, gastando uma quantidade de PE igual ao nível da técnica adicional.",
+   "execucao": "Passiva",
+   "custo": "Variável",
+   "alcance": "",
+   "gatilho": "Ao utilizar um Feitiço de cura",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "INCITAR VIGOR",
+   "d": "Você pode fazer com que uma criatura a alcance de toque possa gastar seus dados de vida para se curar.",
+   "execucao": "Ação Bônus",
+   "custo": "3 PE",
+   "alcance": "Toque",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "INIMIGO COMUM",
+   "d": "Você pode escolher um inimigo comum entre uma quantidade de pessoas igual ao seu modificador de Presença ou sabedoria. Sempre que uma pessoa atacar o inimigo em comum, adiciona-se metade do seu bônus de Presença ou sabedoria na rolagem de acerto e o modificador inteiro nas rolagens de dano. Caso uma das pessoas escolhida ataque uma criatura que não for o inimigo comum, e o inimigo comum estiver vivo, ela para de receber os bônus.",
+   "execucao": "Ação Bônus",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "POSICIONAMENTO ESTRATÉGICO",
+   "d": "Durante o seu turno, você pode deixar de se mover (reduzir seu movimento a 0), para permitir que um dos seus aliados se mova, como Ação Livre.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "APTIDÕES DE SUPORTE",
+   "d": "Você pode aumentar o seu nível de aptidão em Aura, Controle e Leitura ou Energia Reversa em 1. Você pode pegar esta habilidade três vezes, uma para cada aptidão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter esta habilidade",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "CONTAMINAR COM DETERMINAÇÃO",
+   "d": "Uma vez por cena, você pode fazer com que você e dois aliados recebam vantagem em todo teste de resistência por duas rodadas. Você pode fazer com que mais aliados recebam vantagem, mas para cada aliado a mais, o custo da habilidade aumenta em 2 pontos de energia.",
+   "execucao": "Passiva",
+   "custo": "4 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "CRIAR MEDICINA",
+   "d": "Durante um descanso curto, você pode escolher recuperar 2 pontos de energia a menos para criar uma quantidade de remédios igual a metade do seu bônus de treinamento; em um descanso longo, a quantidade é igual ao seu bônus de treinamento e você recupera 4 pontos de energia a menos. Um remédio cura em um valor igual a sua cura da habilidade Suporte em Combate, dura 1 dia e consome uma ação comum para ser usado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Ferramentas de Médico"
+  },
+  {
+   "l": 8,
+   "n": "CURA APERFEIÇOADA",
+   "d": "Caso você tire 1 ou 2 em um dado de cura, você pode escolher rolar novamente o dado, ficando com o melhor resultado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "ELEVAR SUCESSO",
+   "d": "Quando um aliado suceder em um teste de resistência você pode somar +5 ao resultado do teste dele, com a possibilidade de se tornar um sucesso crítico.",
+   "execucao": "Reação",
+   "custo": "2 PE",
+   "alcance": "4,5 m",
+   "gatilho": "Quando um aliado dentro de 4",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "FÍSICO CONTROLADO",
+   "d": "Você passa a somar seu modificador de presença ou de sabedoria, ao invés de constituição, nos pontos de vida, mas com um limite de +4. Você calcula novamente a sua vida, levando em conta a alteração do atributo usado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao adquirir essa habilidade",
+   "pre": "Treinado em Fortitude"
+  },
+  {
+   "l": 8,
+   "n": "MOTIVAÇÃO PELO TRIUNFO",
+   "d": "Quando um inimigo tem seus pontos de vida reduzidos a 0 ou é morto por você ou um dos aliados presentes na cena, você pode conceder uma quantidade de pontos de vida temporários igual ao dobro do seu nível de Suporte para todos os aliados que tenham causado dano nesse inimigo. Caso o inimigo seja um Lacaio, essa quantidade é reduzida pela metade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "PRESSÃO DO MÉDICO",
+   "d": "Você pode tentar se estabilizar sozinho com CD aumentada em +10, porém ao fazer isso, você recebe uma falha nos testes de morte.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao invés de não agir",
+   "pre": "Mestre em Medicina"
+  },
+  {
+   "l": 8,
+   "n": "SUSTENTAÇÃO AVANÇADA",
+   "d": "Seu corpo agora é capaz de dividir a liberação de energia entre dois feitiços diferentes. Você pode manter um feitiço sustentado adicional e, no começo do combate, pode ativar um feitiço sustentado à sua escolha como Ação Livre, desde que ele possua um custo de Ação Bônus ou inferior.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "DESCARGA REANIMADORA",
+   "d": "Caso haja um aliado nas portas da morte, dentro do seu alcance de toque, você pode o estabilizar imediatamente, independente de quanta vida negativa ele tenha, e recupere pontos de vida igual a uma rolagem da sua cura de Suporte em Combate. Se o turno dele já tiver passado e ele não ter agido por estar nas portas da morte, ele pode realizar o turno imediatamente após o seu.",
+   "execucao": "Ação Completa",
+   "custo": "10 PE",
+   "alcance": "Toque",
+   "gatilho": "",
+   "pre": "Aptidão Cura Amplificada"
+  },
+  {
+   "l": 10,
+   "n": "NECESSIDADE DE CONTINUAR",
+   "d": "Quatro vezes por cena, se você estiver com menos da metade da sua vida máxima, você recebe um valor de pontos de vida temporários igual ao seu bônus da perícia Medicina + seu modificador de Presença ou Sabedoria, no começo do seu turno.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Vontade"
+  },
+  {
+   "l": 10,
+   "n": "OLHAR AGUÇADO",
+   "d": "Seus olhos são treinados para encontrar os pontos fracos dos inimigos: você pode analisar um inimigo, descobrindo onde é melhor o acertar, fazendo com que o primeiro ataque de todo aliado cause dano adicional igual ao seu bônus de treinamento multiplicado por 5. Você só pode usar essa habilidade duas vezes por criatura.",
+   "execucao": "Ação Bônus",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Percepção"
+  },
+  {
+   "l": 10,
+   "n": "TÁTICAS DEFENSIVAS",
+   "d": "Você pode escolher um tipo de dano Elemental para que você e dois aliados sejam resistentes. Em um descanso longo, você pode trocar esses tipos de dano e os aliados recebendo o benefício.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "AJUSTES EM EQUIPAMENTO",
+   "d": "Durante um descanso curto, você pode escolher uma quantidade de equipamentos igual ao seu Bônus de Treinamento, os quais recebem o efeito de um Encantamento que não possuam e atendam aos requisitos. Durante um Descanso Longo, essa quantidade se torna o dobro do seu Bônus de Treinamento. O efeito dos Encantamentos fica ativo até o próximo descanso.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Treinado em Ferramentas de Ferreiro"
+  },
+  {
+   "l": 12,
+   "n": "INTERFERÊNCIA",
+   "d": "Você pode forçar um inimigo a rolar novamente um teste, ficando com o menor resultado. Além disso, após usar essa habilidade você pode conceder a um aliado vantagem na próxima rolagem dele. NÃO DESISTA! Ao ver um aliado atingir 0 ou menos de vida ao receber dano, você pode, gastando 3 de PE, fazer um teste de Persuasão contra a CD de estabilização. Caso você passe, o aliado continua de pé e não entra nas portas da morte, ficando com 0 de vida ao invés do normal, durante uma rodada. Enquanto essa rodada durar, a vida necessária para ele cair nas portas da morte se torna -100 ou a vida máxima negativa, o que for menor. Se a rodada acabar e ele ainda estiver com 0 de vida ou menos, ele caíra nas portas da morte, recebendo 1 falha. Caso o aliado possua uma habilidade que permita o mesmo continuar agindo mesmo depois de bater 0, como “Mesmo Morto” ou “Potência Antes de Cair”, ao invés disso, você anula o efeito negativo das habilidades (No caso de mesmo morto, seria receber uma falha, no caso de potência antes de cair, seria a exaustão). Esta habilidade pode ser utilizada para negar efeitos negativos de habilidades apenas uma quantidade de vezes igual a metade do seu bônus de treinamento.",
+   "execucao": "Reação",
+   "custo": "2 PE",
+   "alcance": "9 m",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "SOBRECURA",
+   "d": "Ao curar um aliado você pode fazer com que essa cura supere o máximo de vida dele: caso ele fique com o máximo de vida por meio da sua cura, ele recebe o dobro do excedente como vida temporária, com um limite igual ao dobro do seu nível de suporte. Você pode, também, escolher conceder 5 multiplicado por seu modificador de Presença ou Sabedoria de Vida Temporária a alguém que já esteja com a vida completa com um uso da sua cura.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "REAÇÃO NECESSÁRIA",
+   "d": "Você sabe que, em certos momentos, sua reação é necessária, mesmo que isso signifique ir além do esperado. Uma vez por rodada, caso não possua uma reação, você pode realizar uma reação adicional.",
+   "execucao": "Reação",
+   "custo": "3 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 14,
+   "n": "APOIO ABRANGENTE",
+   "d": "Você pode colocar dois efeitos ao invés de um só.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando utilizar Apoio Avançado",
+   "pre": "Apoio Avançado"
+  },
+  {
+   "l": 16,
+   "n": "PURIFICAÇÃO DA ALMA",
+   "d": "Uma quantidade de vezes igual ao seu modificador de presença você pode restaurar a integridade de alguém em 50%. E, além disso, você domina ainda mais as técnicas de cura: o seu Bônus de Treinamento é adicionado ao número de usos da sua cura.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "SUSTENTAÇÃO MESTRE",
+   "d": "Você pode manter três feitiços sustentados ao invés de dois. Além disso, seu custo para sustentar feitiços é diminuído em 1, com um mínimo de 1.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Sustentação Avançada"
+  },
+  {
+   "l": 16,
+   "n": "APOIOS AVANÇADOS",
+   "d": "Após obter a habilidade “Apoio Avançado”, escolha um dos apoios abaixo para ser capaz de aplicar quando utilizar a ação Apoiar: •  Apoio Curativo. Quando apoiar um aliado, você pode escolher gastar uma carga da habilidade Suporte em Combate para curar o aliado com ela como parte da ação. • Apoio Defensivo. Quando apoiar um aliado, você pode escolher aumentar a Defesa dele em um valor igual metade do seu bônus de treinamento até o começo do próximo turno. • Apoio Focado. Quando apoiar um aliado, você pode escolher, além da vantagem, conceder um bônus no teste que ele realizar igual a metade do seu modificador de Presença ou Sabedoria. • Apoio Ofensivo. Quando apoiar um aliado, você pode gastar 2 PE para realizar um ataque como parte da ação. • Apoio Estratégico. Ao utilizar a ação de apoio, você pode aumentar a CD do próximo teste que force TR do Aliado em um valor igual a metade do seu Bônus de Treinamento.  Você recebe acesso a um novo apoio avançado nos níveis 6 e 12.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Nível 6"
+  }
+ ],
+ "Restringido": [
+  {
+   "l": 1,
+   "n": "RESTRITO PELOS CÉUS",
+   "d": "Para compensar sua falta de energia amaldiçoada, um restringido recebe vários benefícios atrelados ao seu físico maior e aptidão ao combate: •  Você pode escolher adicionar também seu modificador de Força ou de Constituição na sua Defesa, limitado pelo seu nível. • Você começa com uma ferramenta amaldiçoada de quarto grau e um meio de ver maldições (óculos ou lente). A partir do segundo nível, você recebe acesso ao Arsenal Amaldiçoado, detalhado no final da especialização. • No 4° nível, e depois a cada 4 níveis, você recebe uma Dádiva do Céu, listadas no final desta especialização. • Por não ter energia amaldiçoada, você possui Pontos de Estamina, os quais são baseados na sua própria força vital, e são usados por certas habilidades. Você inicia com 4 pontos de estamina, e recebe mais 4 a cada nível. Você os recupera por completo em um descanso longo, ou metade em um descanso curto. Além disso, você possui um Estilo Marcial, explicado após as habilidades da especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ATAQUE FURTIVO",
+   "d": "Uma vez por turno, ao realizar um ataque surpresa ou contra um inimigo desprevenido, você pode adicionar 1d8 ao dano dele. Caso você esteja flanqueando um inimigo, não é necessário ser um ataque surpresa ou um alvo desprevenido para aplicar o dano adicional. No nível 3, o dano se torna 2d8, no nível 6 se torna 3d8, no nível 9 se torna 4d8, no nível 12 se torna 5d8, no nível 15 se torna 6d8. No segundo nível você também recebe a habilidade Versatilidade: Versatilidade. Você pretende se tornar um pouco mais versátil em tudo. Você recebe +1 em todas as perícias. No 10° nível esse bônus se torna +2.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 3,
+   "n": "ESQUIVA SOBRE-HUMANA",
+   "d": "Você recebe +1 em sua Defesa e em rolagens de Reflexos. No nível 9 e no nível 16, esse bônus aumenta em +1. Além disso, a partir do 10° nível, o valor necessário para obter um sucesso crítico nela reduz em um valor igual a metade do seu bônus de treinamento.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "IMPLEMENTO CELESTE",
+   "d": "Você recebe +2 na CD de suas habilidades de restringido e técnicas marciais. Esse bônus aumenta em 1 nos níveis 8° e 16° de Restringido.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 9,
+   "n": "TESTE DE RESISTÊNCIA MESTRE",
+   "d": "Você se torna mestre nos dois Testes de Resistência conferidos por sua Especialização.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "RESTRIÇÃO DEFINITIVA",
+   "d": "Você recebe os seguintes benefícios: •  Você tem vantagem em testes de furtividade contra qualquer usuário de energia amaldiçoada e eles possuem desvantagem em testes para o perceber. • Você passa a ver o traçado da alma (veja página 312), assim como não necessita mais de uma ferramenta amaldiçoada para enxergar maldições. • Toda arma que você manejar conta como um nível de dano acima e seu valor de deslocamento aumenta em 3 metros. • Se for mestre em uma perícia ou teste de resistência que utilize Força, Destreza ou Constituição você soma seu bônus de treinamento inteiro ao invés de metade dele na perícia. • Você se torna imune a expansões de domínio, veja a página 246.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 20,
+   "n": "LIBERTAÇÃO DO DESTINO",
+   "d": "Você recebe resistência a todo tipo de dano físico (cortante, perfurante e de impacto), além de mais um tipo de dano a sua escolha, exceto na alma. Você também recebe +5 em rolagens de ataque e soma metade do seu nível de personagem no total de dano.",
+   "b": 1,
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ATAQUE INCONSEQUENTE",
+   "d": "Uma vez por rodada, ao realizar um ataque, você pode escolher atacar inconsequentemente: Você recebe vantagem na jogada de ataque e +5 na rolagem de dano dele. Porém, ao realizar um golpe inconsequente você fica Desprevenido por 1 rodada.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "APROPRIAR-SE",
+   "d": "Você recebe um bônus de +3 em testes para Desarmar ou evitar ser desarmado.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "APROXIMAÇÃO INSTINTIVA",
+   "d": "Quando um inimigo termina o turno dentro de uma distância igual a metade do seu deslocamento você pode se mover até metade do seu movimento para um espaço mais próximo do inimigo. Essa movimentação não causa ataques de oportunidade e ignora terreno difícil. Caso, com essa movimentação, a criatura acabe em seu alcance de ataque, você pode realizar uma manobra contra ela.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "EXISTÊNCIA IMPERCEPTÍVEL",
+   "d": "Você recebe um bônus de +2 em rolagens de Furtividade. Além disso, sua penalidade em Furtividade por atacar e fazer outras ações chamativas é reduzida para -4.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "FINTA MELHORADA",
+   "d": "Você passa a poder somar o seu Modificador de Destreza, ao invés de Presença, em rolagens de Enganação para fintar. Além disso, acertar um inimigo desprevenido pela sua finta causa um dado de dano adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "GOLPE IMPACTANTE",
+   "d": "Seu primeiro golpe encaixado é acompanhado de um grande impacto. Uma vez por rodada, ao realizar um ataque corpo a corpo contra um alvo, você pode também, como parte do mesmo ataque, realizar a ação de Empurrar contra o mesmo alvo. Caso tenha sucesso em empurrar, ele recebe Xd6 de dano adicional, onde X é igual a metade do seu modificador de Força.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "IMITAÇÃO",
+   "d": "Ao ver uma habilidade ativa de especialização marcial, manobra ou postura, você pode escolher a copiar como uma reação, e deve a usar no seu próximo turno, ou perderá a cópia. Você só pode manter uma coisa copiada por vez, e só usa uma vez cada uma delas. Porém, quando copiar algo, você pode tentar aprender aquilo, realizando um teste de percepção com CD35, a qual diminui em 2 para cada vez que você copiar a mesma habilidade e tentar a aprender. Se suceder em aprender, você não precisa ver alguém a usando para poder copiar, necessitando de uma ação bônus, e a quantidade de usos se torna a quantidade padrão da habilidade, ao invés de uma só. Você pode aprender uma habilidade ativa e uma postura ou manobra; durante um interlúdio você pode escolher trocar uma habilidade aprendida por outra que possa ver durante o interlúdio, tentando a copiar com o teste de percepção, o qual é feito com vantagem. Caso o que for copiado gaste energia amaldiçoada, você paga o custo em pontos de estamina.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "MANEJO SUPERIOR",
+   "d": "O dano de toda arma que você manejar conta como um nível acima e suas rolagens de dano recebem um bônus igual ao seu bônus de treinamento.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "ROUBO DE HABILIDADE",
+   "d": "Você pode aprender uma habilidade de Especialista em Combate ou Lutador, desde que tal não dependa do uso de energia amaldiçoada. Você usa seus níveis de Restringido para os requisitos. Você pode pegar essa habilidade uma quantidade de vezes igual ao seu bônus de treinamento, roubando habilidades diferentes. Você não pode roubar habilidades base das outras especializações, exceto Golpe Especial.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter essa habilidade",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "SURTO DE ADRENALINA",
+   "d": "Você pode entrar em um estado onde seu corpo está no limite. Enquanto em um surto de adrenalina, você recebe os seguintes benefícios: você recebe redução de dano a todos os tipos de dano igual a metade do seu nível de personagem, você recebe um bônus igual a 1 + metade do seu bônus de treinamento em testes de resistência de fortitude e reflexos, e você recebe um bônus em percepção igual ao seu bônus de treinamento. Um surto dura uma rodada, e você pode gastar 1 ponto de estamina adicional para cada rodada após a primeira que deseje o manter ativo.",
+   "execucao": "Ação Livre",
+   "custo": "3 Estamina / 1 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 2,
+   "n": "VALORIZAR INVOCAÇÃO",
+   "d": "Tendo domado maldições, elas se tornam invocações úteis dentro de combate, e você passa a valorizar elas quando necessário. Caso uma das suas invocações dentro de 3 metros vá ser exorcizada, você pode gastar 1 ponto de estamina e usar sua reação para se colocar a frente dela, recebendo o golpe letal em troca de manter a invocação viva. Caso vá defender uma invocação, você recebe pontos de vida temporários igual ao seu nível de personagem.",
+   "execucao": "Reação",
+   "custo": "1 Estamina",
+   "alcance": "3 m",
+   "gatilho": "Quando necessário",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "AÇÃO ÁGIL",
+   "d": "Você otimiza o seu tempo de ação. Uma vez por turno você pode gastar 2 PE para receber uma Ação Ágil, a qual pode ser utilizada para: Andar, Desengajar ou Esconder.",
+   "execucao": "Passiva",
+   "custo": "2 PE",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "ADRENALINA INTENSIFICADORA",
+   "d": "Ao entrar em um surto de adrenalina, você pode escolher pagar 2 pontos de estamina adicionais para poder distribuir um bônus de +4 entre as perícias de Atletismo e Acrobacia, da maneira que desejar (+3 em uma e +1 em outra, por exemplo), além de poder pagar 1 ponto de estamina para se conceder vantagem em uma rolagem de Atletismo e Acrobacia, uma vez por cena cada. Ao obter a Restrição Definitiva, o bônus de +4 se torna +8.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina / 1 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "CAÇADOR DE FEITICEIROS",
+   "d": "Sua especialização é conseguir lidar com feiticeiros, preparando-se para os caçar, tanto resistindo melhor quanto destruindo melhor. No começo de uma cena você pode receber 2 de RD, +1 em testes de resistência e ataques, além de causar +1d6 de dano contra todos os feiticeiros presentes na cena. A cada 5 níveis você pode gastar mais 2 pontos para aumentar os bônus; +2 de RD, +1 de bônus e +1d6 de dano para cada 2 pontos adicionais.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "DESENVOLVER IDEIAS",
+   "d": "Você recebe duas técnicas marciais adicionais ao obter essa habilidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "FOCO NO INIMIGO",
+   "d": "Você pode escolher um inimigo para ser seu foco. Ao atacar o inimigo que é seu foco você recebe um bônus de +2 para acertar e causa 1d6 de dano a mais, que aumenta para 1d8 no nível 6, 1d10 no nível 12 e 1d12 no nível 16, além de receber +5 em testes de Percepção para procurar o inimigo e em sua Atenção contra ele. Você pode passar o foco para outro inimigo. Caso ataque outra criatura que não seja seu foco, a habilidade se encerra.",
+   "execucao": "Reação",
+   "custo": "2 Estamina",
+   "alcance": "9 m",
+   "gatilho": "Ao iniciar um combate",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "PONTO CEGO",
+   "d": "Se mover pelo espaço de um inimigo não conta como terreno difícil, e sempre que você estiver no espaço de um inimigo, você recebe camuflagem leve, fazendo com que ataques contra você tenham 20% de chance de falhar (1 ou 2 em 1d10). A partir do 10° nível, você pode realizar uma rolagem de furtividade contra um alvo o qual esteja dentro do espaço dele; caso seu resultado seja superior ao valor de atenção dele, você passa a receber uma camuflagem total, fazendo com seus ataques tenham 40% de chance de falhar (1 a 4 em 1d10).",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 4,
+   "n": "RESILIÊNCIA PELA ADRENALINA",
+   "d": "Você pode adicionar 2d3 ao resultado. Caso seja um teste em que você não seja treinado, e se você falhar, você pode rolar novamente.",
+   "execucao": "Passiva",
+   "custo": "1 Estamina",
+   "alcance": "",
+   "gatilho": "Sempre que você realizar um teste de resistência durante um Surto de Adrenalina",
+   "pre": "Surto de Adrenalina"
+  },
+  {
+   "l": 4,
+   "n": "TÉCNICAS DE MEMORIZAÇÃO",
+   "d": "Você pode aprender uma habilidade adicional a partir da Imitação. Caso tenha a habilidade Imitação Perfeita, você pode aprender mais uma habilidade adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter essa habilidade",
+   "pre": "Imitação"
+  },
+  {
+   "l": 6,
+   "n": "APRIMORAMENTO CELESTE",
+   "d": "Você passa a somar metade do modificador do seu atributo chave em sua CD de Especialização.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "ATAQUE EXTRA",
+   "d": "Você pode atacar duas vezes ao invés de uma. ATAQUE INCONSEQUENTE APRIMORADO O bônus em dano ao usar o ataque inconsequente aumenta para +10 e, ao utilizar a habilidade, você recebe 2d6+4 pontos de vida temporária.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "Ao realizar a ação Atacar",
+   "pre": "Ataque Inconsequente"
+  },
+  {
+   "l": 6,
+   "n": "CORPO DE AÇO",
+   "d": "Seus pontos de vida máximos aumentam em um valor igual ao seu valor de Constituição, e você pode, durante uma cena, se curar em um valor igual a 2d8 + seu modificador de constituição no começo de todo turno seu. No nível 10, você pode pagar 1 ponto de estamina adicional para aumentar a cura em 1d8, assim como pode pagar mais 1 ponto no nível 15 para aumentar novamente.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina / 1 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "CORREDOR FANTASMA",
+   "d": "Você pode utilizar o movimento para andar em paredes, no entanto, não pode terminar seu turno em uma. Caso termine, você cai, respeitando as regras de queda. Você recebe um bônus de +2 em testes para reduzir dano de queda. Caso possua a dádiva Agilidade Exímia, você pode correr em tetos.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao se mover",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "DISPARADA TROVEJANTE",
+   "d": "Você consegue usar da sua agilidade para disparar como um trovão em reação a um golpe. Você pode reduzir o dano a metade e se mover até 4,5 metros para longe do atacante.",
+   "execucao": "Passiva",
+   "custo": "3 Estamina",
+   "alcance": "",
+   "gatilho": "Ao receber um ataque corpoa-corpo",
+   "pre": ""
+  },
+  {
+   "l": 6,
+   "n": "FRENESI",
+   "d": "Durante o Surto de Adrenalina, você assume um frenesi intenso que aumenta o potencial ofensivo dos seus golpes: sempre que realizar um ataque, ele causa +4 de dano adicional. No 12° nível, esse bônus se torna +8, no 16° nível ele se torna +12.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Surto de Adrenalina"
+  },
+  {
+   "l": 6,
+   "n": "MOVIMENTO REATIVO",
+   "d": "Uma vez por rodada, quando um oponente dentro de um alcance igual ao seu movimento iniciar a realização de uma ação que permitiria o uso de um ataque de oportunidade, você pode se locomover até ele com uma ação livre, e então gastar sua reação para executar o ataque de oportunidade.",
+   "execucao": "Ação Livre",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "AINDA DE PÉ",
+   "d": "Uma vez por descanso curto ou longo, quando você for chegar a 0 pontos de vida e cair você pode escolher se manter de pé e curar em 3d10 + nível de personagem, aumentando em +1d10 nos níveis 12, 16 e 20. Caso o dano fosse suficiente para ser uma morte instantânea, você apenas resiste e fica com 1 de vida, caindo com uma falha no próximo dano que receber. Se você morrer, você morre de pé.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "ARREMETIDA ENCOBERTA",
+   "d": "Você recebe vantagem no golpe. Caso o acerto dele já tenha sido garantido por qualquer motivo, você recebe +1d no dano do Ataque Furtivo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao realizar o Ataque Furtivo da rodada",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "BARREIRA INAMOVÍVEL",
+   "d": "Você pode transformar o resultado natural do dado no seu modificador de Constituição. Você não pode ser movido a força e tem vantagem para resistir a ser agarrado.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "Sempre que você fizer um teste de resistência de Fortitude e o resultado natural do dado for menor do que seu modificador de Constituição",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "FORÇA IMPARÁVEL",
+   "d": "Você pode transformar o resultado natural do dado no seu modificador de Destreza. Você se torna treinado em um teste de resistência à sua escolha e mestre em outro TR no qual já seja treinado.",
+   "execucao": "Passiva",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "Sempre que você fizer um TR de Reflexos e o resultado natural do dado for menor do que seu modificador de Destreza",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "IMITAÇÃO PERFEITA",
+   "d": "Você desenvolve a habilidade de imitação. Você se torna capaz de copiar habilidades passivas de especializações marciais e estilos de combate. Ao copiá-las, o efeito dura até o final do seu próximo turno. Você passa a poder aprender também uma habilidade passiva e um estilo de combate, mas é mais difícil, por ser algo sutil; a CD é igual a 40, e continua diminuindo em 2 por tentativa na mesma habilidade.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Imitação"
+  },
+  {
+   "l": 8,
+   "n": "PRESENÇA AMEAÇADORA",
+   "d": "Você pode demarcar a sua presença, fazendo com que toda criatura que consiga o ver realize um teste de resistência de vontade. Em uma falha, a criatura fica amedrontada por 2 rodadas, em um sucesso, fica abalada. Você só pode usar essa habilidade uma vez por cena em cada criatura.",
+   "execucao": "Passiva",
+   "custo": "1 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "REAÇÃO RÁPIDA",
+   "d": "Com um tempo de reação grandemente desenvolvido, você consegue incitar o seu corpo a reagir com uma rapidez extrema. Caso já tenha gasto a sua reação, você pode realizar uma reação adicional, uma vez por rodada.",
+   "execucao": "Reação",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 8,
+   "n": "RESPEITO CELESTE",
+   "d": "Você recebe uma dádiva do céu adicional. A partir do nível 12, você pode pegar esta habilidade outra vez.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao obter essa habilidade",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "ASSASSINAR",
+   "d": "Durante a primeira rodada de um combate, ao atacar uma criatura desprevenida a partir da furtividade ou surpresa, seu primeiro ataque é um crítico garantido.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "MENTE LIMPA",
+   "d": "Você recebe vantagem para resistir às seguintes condições: Amedrontado, Cego, Enfeitiçado e Surdo.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "PERCEBER O AR",
+   "d": "Você é imune a danos de queda, conseguindo se apoiar no ar, desde que a altura não seja superior ao dobro do seu movimento. Ao pular você pode realizar outro pulo em seguida, no nível 13 você pode dar dois pulos em seguida, e no nível 17 pode dar três pulos em seguida. Você pode realizar um teste de acrobacia contra um teste de reflexos do atacante e, caso o resultado do seu teste supere o do atacante, você desvia do ataque.",
+   "execucao": "Reação",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "Quando for alvo de um ataque",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "PRECISÃO FORÇADA",
+   "d": "Você consegue usar do seu físico impecável para forçar precisão absoluta em um golpe. Uma vez por rodada, quando você faz um ataque corpo-a-corpo, você pode pagar 3 pontos de estamina. Se acertar o ataque, causa dano máximo, sem necessidade de rolar danos.",
+   "execucao": "Passiva",
+   "custo": "3 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 10,
+   "n": "RETALIAÇÃO",
+   "d": "Se você receber dano de um inimigo que esteja dentro de seu alcance, você pode realizar um ataque contra ele.",
+   "execucao": "Reação",
+   "custo": "2 Estamina",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "ADRENALINA ABSOLUTA",
+   "d": "Você pode escolher pagar 4 pontos para ativar e 2 por rodada para manter e, caso o faça, você recebe os seguintes benefícios: enquanto estiver em um surto de adrenalina, o seu ataque extra passa a custar 1 PE, você recebe +3 metros de Deslocamento e a sua DEF aumenta em 2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Ao iniciar um surto de adrenalina",
+   "pre": ""
+  },
+  {
+   "l": 12,
+   "n": "PINÁCULO FÍSICO",
+   "d": "Você recebe +4 pontos de estamina máximos e pode escolher aumentar o valor de dois atributos entre Força, Destreza e Constituição em 2. No nível 16, o valor de ambos os atributos escolhidos aumentam novamente em 2.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "ENTRE AS SOMBRAS",
+   "d": "Além disso, quando for realizar um Ataque Furtivo, você pode ignorar parcialmente as regras de vantagem e acumular até uma vantagem adicional (totalizando 3d20). Caso ele seja um acerto garantido, além do efeito normal, a sua margem de crítico é reduzida em 2. Pré-Requisito: Arremetida Encoberta.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "INSTINTOS AGUÇADOS",
+   "d": "Enquanto seus pontos de estamina e de vida excederem metade do máximo deles, você recebe uma reação adicional por rodada. Pré-Requisito: Reação Rápida.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "REJEITAR A MORTE",
+   "d": "Você pode escolher receber uma falha garantida para fazer um teste de Fortitude contra a CD X, sendo X igual a 15 + 1 para cada 3 pontos de vida negativos. Se passar, você fica com 1 de vida e recebe 1 ponto de exaustão.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "Quando estiver nas portas da morte",
+   "pre": "Ainda de Pé"
+  },
+  {
+   "l": 16,
+   "n": "MESMO MORTO",
+   "d": "Ao cair para 0 de vida, sem possuir um uso de Ainda de Pé, ao invés de ir para as Portas da Morte você continua de pé e realizando seus turnos normalmente; porém, no final de todo turno, você deve realizar um teste de resistência de Fortitude com CD25 + 1 para cada 5 pontos de vida negativos que possuir. Caso falhe no teste, você cai imediatamente, com 1 falha nos testes de morte.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": "Rejeitar a Morte"
+  },
+  {
+   "l": 16,
+   "n": "ESTILO MARCIAL",
+   "d": "Embora não possua uma técnica amaldiçoada, o Restringido ainda tem sua maneira distinta de lutar, a qual é manifestada através de seu Estilo Marcial, sendo o equivalente da criação de técnicas amaldiçoadas para ele. Um Estilo Marcial é dividido entre o Fundamento do Estilo, que seria equivalente ao Funcionamento Básico e nas Técnicas Marciais, que são as habilidades que aplicam o fundamento. Os estilos marciais podem tanto ser baseados em artes marciais reais, como karatê, muay thai e várias outras se basear em maneiras de abordar situações e confrontos, como o caso de Toji Fushiguro, que analisava seu alvo, cansava-o e depois atacava. No segundo nível, ao receber o Arsenal Amaldiçoado, é interessante mesclá-lo em seu estilo marcial, incorporando as armas e as técnicas no combate. As técnicas marciais, quando se trata de nível, variam de 1 até 4. Todo restringido começa com acesso a habilidades de nível 1, e recebe acesso ao 2°, 3° e 4° nos níveis 5, 9 e 15, respectivamente. O custo das técnicas marciais é: NÍVEL DA TÉCNICA MARCIAL",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "CUSTO",
+   "d": "Nível 1 2 Pontos de Estamina Nível 2 5 Pontos de Estamina Nível 3 8 Pontos de Estamina Nível 4 12 Pontos de Estamina Um restringido começa com 2 técnicas marciais, e recebe mais uma nos níveis 3, 5, 7, 9, 11, 13, 15, 17 e 19. Sempre que subir de nível pode as alterar livremente.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "CRIANDO TÉCNICAS MARCIAIS",
+   "d": "Por isso, é necessário se lembrar da ausência de energia. Dois exemplos de técnicas marciais são: uma rasteira acompanhada de um golpe com arma, o qual se torna mais preciso ou um golpe desarmado em um ponto que deixaria o alvo atordoado. O nível define o poder e a capacidade. Habilidades de nível 1, por exemplo, podem ser ataques melhorados ou manobras simples, enquanto as de nível 4 podem ser uma enorme sequência de golpes com técnicas especiais sendo utilizadas para os otimizar ao máximo. Você pode encontrar mais detalhes no capítulo Criação de Técnica, junto de referências e exemplos.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "ARSENAL AMALDIÇOADO",
+   "d": "Um Restringido recebe acesso a uma certa quantidade de ferramentas amaldiçoadas de graus específicos, as quais se tornam mais poderosas conforme o personagem sobe de nível, seguindo a tabela adiante: TREINAMENTO",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "DÁDIVAS DO CÉU",
+   "d": "Dádivas do Céu são benefícios que os Restringidos recebem do próprio céu, como parte e amplificação da sua restrição celeste. Consegue-se uma dádiva do céu a cada 4 níveis. São elas: •  Agilidade Exímia. Uma leveza anormal e agilidade extrema são traços do seu corpo. Sempre que fizer um teste de perícia ou resistência usando destreza, você recebe um bônus de +2, além de receber 3 metros adicionais de movimento e sempre ignorar terreno difícil. • Físico Robusto. Seu corpo é naturalmente mais robusto e resistente a todo dano que seja causado nele. Você recebe redução de dano contra todo tipo, cujo valor é igual a metade do seu nível de personagem, além de receber um bônus de +2 em testes de perícia ou resistência usando constituição. • Força Devastadora. Você foi dotado com uma força extrema, a qual permite que seus golpes sejam ainda mais potentes, assim como a capacidade física dos seus músculos. A distância de todo pulo ou salto que realizar aumenta em 3 metros, a distância padrão que você empurra com a ação Empurrar aumenta em 4,5 metros e recebe +2 em testes de perícia usando Força. • Indulgente a Feitiçaria. Seu corpo recusa a energia amaldiçoada e, consequentemente, as técnicas. Você recebe Redução de Dano contra danos provindo de técnicas ou aptidões amaldiçoadas igual à metade do seu nível de personagem e um bônus de +1 em TRs de Vontade contra efeitos dessas mesmas fontes. No nível 10, o bônus em TRs aumenta em +1 e, no nível 15, passa a contar também para Fortitude e Reflexos. • Mente Afiada. Você tem uma mente afiada que o permite desenvolver habilidades facilmente. Você se torna treinado em duas perícias adicionais e se torna mestre em uma perícia. Você também recebe um bônus de +2 em testes de perícia ou resistência usando inteligência. • Percepção Aguçada. Sua percepção e seus instintos são aguçados ao máximo, permitindo-o perceber cada detalhe dos seus arredores. Sua atenção aumenta em um valor igual a metade do seu nível de personagem e você recebe um bônus de +3 em rolagens de percepção. Você também recebe um bônus de +2 em testes de perícia ou resistência usando sabedoria. • Reposição Sanguinária. Você consegue repor o seu vigor a partir do sangue derramado. Sempre que um inimigo no qual você causou dano for morto, você recupera 3 pontos de estamina. Você não pode exceder a quantidade de pontos que possuía no início do combate. • Semblante Cativante. Um semblante mais cativante e chamativo foi lhe concedido, apurando seu carisma e presença. Sempre que realizar um teste de perícia utilizando Presença, caso você tire um resultado inferior a metade do seu valor de Presença, você pode optar por tratar o resultado como metade do seu valor de Presença. Além disso, você se torna mestre em uma perícia de Presença à sua escolha e recebe um bônus de +2 em testes de perícia usando Presença. • Vigor Infindável. Você foi dotado de um vigor amplo e infindável e consegue o repor ao triunfar. Seus pontos de vida máximos aumentam em um valor igual ao seu nível de personagem e, a cada 2 níveis, você recebe 1 ponto de estamina máximo adicional.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "EQUIPAMENTOS",
+   "d": "Mas, é inegável que existem incontáveis equipamentos úteis, os quais servem tanto como extensões de suas capacidades quanto novas possibilidades. Dentro de Feiticeiros & Maldições, você encontrará tudo que precisa saber sobre os equipamentos comuns neste capítulo, enquanto verá sobre Ferramentas Amaldiçoadas no próximo. Em suma, existem quatro tipos principais de equipamentos: •  Armas, as quais são divididas em simples e complexas, possuindo seus próprios valores de dano, peculiaridades de manejo e propriedades distintas. Maioria dos feiticeiros se beneficiará de pelo menos uma arma. • Uniformes, os quais servem não só como uma identificação para os feiticeiros – maioria dos personagens – como também podem receber modificações para os melhorar defensivamente. • Escudos, sendo equipamentos defensivos adicionais que, embora não muito comuns, ainda podem vir para o benefício de feiticeiros que decidam implementálos em seu estilo de combate. • Itens Especiais, divididos em várias categorias e possuindo muitas funções, como os acessórios, que concedem bônus, e as medicinas, que permitem se curar ou eliminar toxinas. Cada tipo de equipamento possui o seu papel dentro de jogo. Além dos equipamentos em si, é necessário compreender antes sobre o inventário e carregamento, pois é impossível que um personagem carregue uma quantidade massiva de itens consigo sem prejuízo. Os equipamentos iniciais de um personagem são padrões, assim como há um ganho definido por grau, ambos explicados nas próximas páginas. No final do capítulo você lerá sobre os Kits de Ferramentas, que são conjuntos de ferramentas e itens que permitem aos seus portadores confeccionar diferentes equipamentos, assim como realizar a manutenção deles ou outras ações exclusivas dentro de descansos.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  },
+  {
+   "l": 16,
+   "n": "INVENTÁRIO E CARREGAMENTO",
+   "d": "Diferentes espadas podem ter pesos distintos, mas acabam enquadrando como ocupando um único espaço, com a especificidades sendo deixadas de lado para permitir um gerenciamento mais ágil e direto. Por padrão, um item ocupa um espaço, mas há exceções: •  Uniformes sem Revestimento, com Revestimento Leve ou Sob Medida não ocupam espaço. • Itens consumíveis como talismãs e misturas, ocupam meio espaço. • Armas de duas mãos, uniformes com Revestimento Médio, escudos e outros itens mais pesados ocupam dois espaços. • Armas massivas, uniformes com Revestimento Robusto e outros itens muito volumosos ocupam quatro espaços. Quando se trata dos equipamentos, você também pode encontrar quantos espaços um deles ocupa na sua descrição. Você tem um limite de carregamento de 8 espaços + o dobro do seu modificador de força (ou -2 por modificador de Força negativo). Caso ultrapasse esse limite, você fica sobrecarregado, recebendo -5 em sua Defesa e tendo o seu Deslocamento reduzido em 4,5 metros. É impossível carregar uma quantidade de itens superior ao dobro do seu limite de carga. Sendo assim, um personagem com +2 de Força poderia carregar 12 espaços em seu inventário, enquanto um personagem com -1 de Força poderia carregar apenas 6 espaços sem ficar sobrecarregado. Equipamentos continuam ocupando espaços do seu inventário mesmo se estiverem sendo manejados ou vestidos. Então, uma arma que você use e um uniforme que você vista continuarão ocupando espaços. Essa regra de carregamento tem a intenção de adicionar uma necessidade de se gerenciar quantos itens se pode carregar, visto que existem vários no sistema que são poderosos. O mestre pode escolher ignorar essa regra e apenas usar do senso comum como um limite para quantos itens podem ser carregados. A regra considera que você possui uma mochila onde carregar seu equipamento. A própria mochila não ocupa espaço. De forma similar, recipientes cuja única função seja carregar outros itens não ocupam espaço. Por exemplo, a bainha de uma espada está incluída no espaço da própria espada. Porém, recipientes que forneçam benefícios próprios ocupam espaço seguindo a métrica acima. É possível encontrar diferentes formas de contornar esse limite de carga, como a Maldição de Bolso, que consegue armazenar itens. A decisão do Narrador, itens pequenos, como cosméticos, não entram no cálculo do inventário, sendo apenas adicionais ao personagem.",
+   "execucao": "Passiva",
+   "custo": "",
+   "alcance": "",
+   "gatilho": "",
+   "pre": ""
+  }
+ ]
+}
