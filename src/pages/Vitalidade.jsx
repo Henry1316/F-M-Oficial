@@ -1,10 +1,9 @@
 import React from 'react';
 import {num} from '../utils/calc.js';
 import {UI} from '../components/UI.jsx';
-import {novoVotoReq,votoReqAtual,avaliarVotoIA,VotoErro} from '../services/votoIA.js';
 
 export default function renderVitalidade(ctx,...args){
- const {f,uv,d20r,mostrar,set,setF,CARD,PRI,BTN,campo,almaPen,estadoAlma,almaAt,almaMax,rolar,partesBase,B,setU,setVotoResultado,setVotoErro,votoMostrarChave,votoApiKey,setVotoApiKey,setVotoMostrarChave,votoModelo,setVotoModelo,votoLoading,votoErro,votoResultado,nivel,setVotoLoading,uiRef,ui}=ctx;
+ const {f,uv,d20r,mostrar,set,setF,CARD,PRI,BTN,campo,almaPen,estadoAlma,almaAt,almaMax,rolar,partesBase,B,setU,nivel,ui}=ctx;
  const Vitalidade=(grp)=>{const G=k=>grp===k;
 const AL={"analista":["+2 de dano","+1 acerto e +3 dano","+2 acerto e +4 dano"],"assassino":["Ataque furtivo 1d6 (cumulativo)","+ flanco contra inimigo adjacente","Furtivo 2d6"],"auxiliar":["+2 em 2 perícias","+2 em 3 perícias","+2 em 4 perícias"],"combatente":["1x/rodada 1d8 após ataque corpo a corpo","2d10","3d12"],"disparador":["1x/rodada 1d8 após ataque à distância","2d10","3d12"],"elementalista":["1 PE/EST: +1d10 elemental (9 m)","3 PE/EST: +3d10","4 PE/EST: +5d12"],"médico":["Ação bônus, 1 PE: cura 2d6+4","3 PE: 3d10+8 ou remove condição forte","5 PE: 5d10+12"],"protetor":["+2 Defesa","+3 Defesa, +1 TR","+3 Defesa, +2 TR"]};
 const TRL=["Agilidade","Barreiras","Compreensão","Controle de Energia","Domínios","Energia Reversa","Luta","Manejo de Arma","Perícia","Potencial Físico","Resistência"];
@@ -57,69 +56,19 @@ PE temp. <input id="tpe" type="number" min="0" {...campo("tpe","0")} className={
 <div className="mt-2 space-y-2 text-sm">
 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
 <label className="text-xs text-gray-300">Tipo e duração
-<select id="vTipo" value={uv("vTipo","Próprio Temporário")} className="block w-full mt-1 bg-[#1d1d33] rounded p-2 text-sm" onChange={e=>{setU("vTipo",e.target.value);setVotoResultado(null);setVotoErro("");}}>
+<select id="vTipo" value={uv("vTipo","Próprio Temporário")} className="block w-full mt-1 bg-[#1d1d33] rounded p-2 text-sm" onChange={e=>setU("vTipo",e.target.value)}>
 <option>Próprio Temporário</option><option>Próprio Permanente</option><option>Emergencial</option><option>Contratual</option><option>Congênita</option>
 </select></label>
 </div>
 <label className="block text-xs text-gray-300">Descrição do voto
-<textarea id="voto" value={uv("voto")} rows="4" placeholder="Descreva o benefício e o malefício do voto. Explique condições, limitações, duração e situações em que se aplica." className="block w-full mt-1 bg-[#1d1d33] rounded p-2 text-sm resize-y" onChange={e=>{setU("voto",e.target.value);setVotoResultado(null);setVotoErro("");}}></textarea>
+<textarea id="voto" value={uv("voto")} rows="4" placeholder="Descreva o benefício e o malefício do voto. Explique condições, limitações, duração e situações em que se aplica." className="block w-full mt-1 bg-[#1d1d33] rounded p-2 text-sm resize-y" onChange={e=>setU("voto",e.target.value)}></textarea>
 </label>
-<div className="rounded-lg border border-violet-400/30 bg-violet-950/20 p-3">
-<div className="font-semibold text-violet-200">Conectar sua própria API</div>
-<p className="text-xs text-gray-300 mt-1">Use sua própria chave do OpenRouter. O consumo da avaliação será associado à conta dessa chave.</p>
-<label className="block text-xs text-gray-300 mt-3">Chave de API
-<div className="flex gap-2 mt-1">
-<input type={votoMostrarChave?"text":"password"} value={votoApiKey} onChange={e=>setVotoApiKey(e.target.value)} autoComplete="off" spellCheck={false} placeholder="Cole sua chave do OpenRouter aqui" className="min-w-0 flex-1 bg-[#1d1d33] rounded p-2 text-sm"/>
-<button type="button" className={BTN} onClick={()=>setVotoMostrarChave(x=>!x)}>{votoMostrarChave?"Ocultar":"Mostrar"}</button>
-</div></label>
-<label className="block text-xs text-gray-300 mt-2">Modelo (identificador do OpenRouter)
-<input value={votoModelo} onChange={e=>setVotoModelo(e.target.value)} placeholder="ex.: openai/gpt-4o-mini" className="block w-full mt-1 bg-[#1d1d33] rounded p-2 text-sm"/>
-</label>
-<div className="flex flex-wrap items-center justify-between gap-2 mt-2">
-<p className="text-[11px] text-gray-400">A chave existe apenas enquanto esta página estiver aberta. Atualizar ou fechar a página apaga a chave.</p>
-<button type="button" className={BTN} onClick={()=>{setVotoApiKey("");setVotoMostrarChave(false);}}>Limpar chave</button>
-</div>
-<p className="text-[11px] text-amber-200 mt-2">A chave é enviada diretamente do navegador ao OpenRouter; não é salva na ficha, no armazenamento do site nem enviada ao Netlify. Use somente em um site/código em que você confia.</p>
-</div>
-<div className="rounded-lg border border-violet-400/30 bg-violet-950/20 p-3">
-<div className="flex items-center gap-2 font-semibold text-violet-200"><span>✦</span> Avaliação por IA</div>
-<p className="text-xs text-gray-300 mt-1">A IA determinará o peso adequado (quando aplicável), explicará a classificação, verificará as regras e apontará brechas ou ajustes. A decisão final continua sendo do mestre.</p>
-{votoLoading&&<p className="text-xs text-violet-200 mt-2 animate-pulse">Analisando o voto...</p>}
-{votoErro&&<p className="text-xs text-red-300 mt-2">{votoErro}</p>}
-{votoResultado&&<div className="mt-3 space-y-2 text-xs">
-<div className="rounded bg-[#161626] p-2"><b className="text-violet-200">Parecer:</b> {votoResultado.veredito}<br/><b className="text-violet-200">Peso sugerido:</b> {votoResultado.peso||"Não se aplica"}{votoResultado.pesoBeneficio&&<> <br/><b>Benefício:</b> {votoResultado.pesoBeneficio}</>}{votoResultado.pesoMaleficio&&<> <br/><b>Malefício:</b> {votoResultado.pesoMaleficio}</>}</div>
-<div><b>Justificativa</b><p className="text-gray-300 whitespace-pre-wrap">{votoResultado.justificativa}</p></div>
-{(votoResultado.problemas||[]).length>0&&<div><b className="text-amber-200">Pontos de atenção</b><ul className="list-disc pl-5 text-gray-300">{votoResultado.problemas.map((x,i)=><li key={i}>{x}</li>)}</ul></div>}
-{(votoResultado.sugestoes||[]).length>0&&<div><b className="text-green-200">Sugestões</b><ul className="list-disc pl-5 text-gray-300">{votoResultado.sugestoes.map((x,i)=><li key={i}>{x}</li>)}</ul></div>}
-{votoResultado.regrasAplicadas&&<p className="text-gray-400"><b>Regras consideradas:</b> {votoResultado.regrasAplicadas}</p>}
-<p className="text-amber-200">Este parecer é uma recomendação da IA, não uma aprovação automática.</p>
-<button className={BTN+" w-full"} onClick={()=>{const tp=uv("vTipo","Próprio Temporário"),t=(uv("voto")||"").trim();if(!votoResultado)return;set("votos",[...(f.votos||[]),"["+tp+" · "+(votoResultado.peso||"Sem peso")+" · Aguardando mestre] "+t]);setU("voto","");setVotoResultado(null);setVotoErro("");}}>Adicionar à ficha (aguardando mestre)</button>
-</div>}
-</div>
-<button className={BTN+" w-full"} disabled={votoLoading} onClick={async()=>{
-const tipo=uv("vTipo","Próprio Temporário"),descricao=(uv("voto")||"").trim();
-if(!votoApiKey.trim()){setVotoErro("Informe sua chave do OpenRouter para continuar.");return}
-if(!votoModelo.trim()){setVotoErro("Informe o identificador do modelo.");return}
-if(!descricao){setVotoErro("Descreva o benefício e o malefício antes de solicitar a avaliação.");return}
-if(tipo==="Congênita"&&nivel>1&&!await UI.confirm("Restrição Congênita é definida na criação do personagem. Deseja avaliar mesmo assim?"))return;
-setVotoLoading(true);setVotoErro("");setVotoResultado(null);
-const reqId=novoVotoReq(),ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),90000);
-try{
-const ficha={nivel,bônusTreinamento:B,aptidoes:(f.habs||[]).filter(h=>(h.k||"hab")==="apt").map(h=>h.n),niveisAptidao:f.aptN||{},graus:f.graus||{}};
-const avaliacao=await avaliarVotoIA({chave:votoApiKey.trim(),modelo:votoModelo.trim(),tipo,descricao,ficha,sinal:ctrl.signal});
-if(!votoReqAtual(reqId))return;
-const atual=(uiRef.current.voto||"").trim(),tipoAtual=uiRef.current.vTipo??"Próprio Temporário";
-if(atual!==descricao||tipoAtual!==tipo){setVotoErro("O voto foi alterado durante a avaliação. Clique em avaliar novamente.");return}
-setVotoResultado(avaliacao);
-}catch(e){
-if(!votoReqAtual(reqId))return;
-setVotoErro(e instanceof VotoErro?e.message:"Erro inesperado ao avaliar o voto. Tente novamente.");
-}finally{clearTimeout(timer);if(votoReqAtual(reqId))setVotoLoading(false);}
-}}>{votoLoading?"Avaliando...":"✦ Avaliar voto com IA"}</button>
+<p className="text-xs text-gray-400">Combine o voto com o mestre e confirme aqui quando ele concordar.</p>
+<button className={BTN+" w-full"} disabled={!(uv("voto")||"").trim()} onClick={async()=>{const tp=uv("vTipo","Próprio Temporário"),t=(uv("voto")||"").trim();if(!t)return;if(tp==="Congênita"&&nivel>1&&!await UI.confirm("Restrição Congênita é definida na criação do personagem. Deseja adicionar mesmo assim?"))return;set("votos",[...(f.votos||[]),"["+tp+"] "+t]);setU("voto","");}}>Confirmar voto na ficha</button>
 </div>
 {(f.votos||[]).map((v,k)=><div key={k} className="flex justify-between gap-2 text-xs mt-1 bg-[#161626] rounded p-2"><span className="whitespace-pre-wrap break-words">{v}</span><button className="shrink-0" onClick={()=>set("votos",f.votos.filter((_,x)=>x!==k))}>✕</button></div>)}
 {(f.votos||[]).length>B&&<p className="text-xs text-amber-300 mt-1">Acima do limite: o máximo de votos é igual ao bônus de treinamento.</p>}
-<p className="text-xs text-gray-400 mt-1"><b>Próprios:</b> só mudam Aptidões, Feitiços e PE (malefícios podem envolver conhecimentos simples), são feitos como ação bônus e não mexem em atributos, Defesa ou RD. Temporários vão até Pesado; permanentes começam em Médio; Extremo é sempre permanente. O tipo é definido pelo malefício. Quebrar um temporário não concede o benefício e o malefício vale até o próximo interlúdio. Só dá para fazer voto sobre aptidão que você já possui. <b>Emergencial:</b> reação, com o malefício um peso acima do benefício. <b>Contratual:</b> entre duas ou mais pessoas, sem peso; condições aceitas por todos. <b>Congênita:</b> definida na criação, sem peso; PE não pode ser afetado. A IA é consultiva; o mestre decide.</p></details></>}
+<p className="text-xs text-gray-400 mt-1"><b>Próprios:</b> só mudam Aptidões, Feitiços e PE (malefícios podem envolver conhecimentos simples), são feitos como ação bônus e não mexem em atributos, Defesa ou RD. Temporários vão até Pesado; permanentes começam em Médio; Extremo é sempre permanente. O tipo é definido pelo malefício. Quebrar um temporário não concede o benefício e o malefício vale até o próximo interlúdio. Só dá para fazer voto sobre aptidão que você já possui. <b>Emergencial:</b> reação, com o malefício um peso acima do benefício. <b>Contratual:</b> entre duas ou mais pessoas, sem peso; condições aceitas por todos. <b>Congênita:</b> definida na criação, sem peso; PE não pode ser afetado. O mestre decide.</p></details></>}
 {G("prog")&&<><details className={CARD}><summary className="cursor-pointer font-semibold text-sm">Interlúdio e Treinamento</summary>
 <p className="text-xs text-gray-300 mt-2">Cada interlúdio (~1 semana) dá 2 focos. <b>Adaptação:</b> troque até {Math.floor(nivel/2)} habilidades de especialização por outras da mesma especialização. <b>Criação de Itens:</b> {1+B} testes de perícia de Ofício (Acessórios: 1 por interlúdio do nv 1 ao 9). <b>Treinamento:</b> sem rolagem; a 4ª etapa custa 2 focos, as outras 1.</p>
 <div className="space-y-1 mt-2">{TRL.map(l=>{const e=(f.treino||{})[l]||0;return <div key={l} className="bg-[#161626] rounded p-1 text-xs"><div className="flex items-center gap-2"><b className="flex-1">{l} {e}/4{e>=4&&" ✓"}</b><button className={BTN} disabled={e<=0} onClick={()=>set("treino",{...(f.treino||{}),[l]:e-1})}>−</button><button className={BTN} disabled={e>=4} onClick={()=>set("treino",{...(f.treino||{}),[l]:e+1})}>+ etapa</button></div>

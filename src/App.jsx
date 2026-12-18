@@ -24,7 +24,7 @@ export default function App(){
  const [f,setF]=useState(load);
  const [res,setRes]=useState(null);
  const [hist,setHist]=useState([]);
- const [ui,setUi]=useState({}),uiRef=React.useRef(ui);uiRef.current=ui;
+ const [ui,setUi]=useState({});
  const uv=(k,d="")=>ui[k]??d,setU=(k,v)=>setUi(p=>({...p,[k]:v})),campo=(k,d="")=>({value:uv(k,d),onChange:e=>setU(k,e.target.value)});
  const [modo,setModo]=useState("normal");
  const [tab,setTab]=useState("ficha");
@@ -40,12 +40,6 @@ export default function App(){
  const [lv,setLv]=useState(null);
  const [faltam,setFaltam]=useState(null);
  const [avOk,setAvOk]=useState(false);
- const [votoLoading,setVotoLoading]=useState(false);
- const [votoResultado,setVotoResultado]=useState(null);
- const [votoErro,setVotoErro]=useState("");
- const [votoApiKey,setVotoApiKey]=useState("");
- const [votoMostrarChave,setVotoMostrarChave]=useState(false);
- const [votoModelo,setVotoModelo]=useState("openai/gpt-4o-mini");
  useEffect(()=>{const lista=[...Object.keys(PERS).map(k=>"assets/personagens/"+k+".jpg"),...[...Object.keys(PERS),"familia"].map(k=>"assets/personagens/tinta/"+k+".webp")];let feitos=0;const bad=[];
   lista.forEach(u=>{const im=new Image();const fim=()=>{feitos++;if(feitos===lista.length)setFaltam({bad,total:lista.length})};im.onload=fim;im.onerror=()=>{bad.push(u);fim()};im.src=u})},[]);
  const [wz,setWz]=useState({passo:0,metodo:"fixos",pool:[15,14,13,12,10,8],asg:{},pts:{FOR:10,DES:10,CON:10,INT:10,SAB:10,PRE:10},origem:"",cla:"",b21:{},bf:{},esp:"",chave:"INT",nome:"",nivel:1});
@@ -113,7 +107,7 @@ const almaMax=f.pv[1],almaAt=Math.min(almaMax,f.alma??almaMax),almaPct=almaMax?a
 
  const Habilidades=(...args)=>renderHabilidades({busca,fe,f,fm,set,setSub,sub,nivel,podeAprenderEnergiaReversa,setFe,setBusca,setFm,BTN,setF},...args);
 
- const Vitalidade=(...args)=>renderVitalidade({f,uv,d20r,mostrar,set,setF,CARD,PRI,BTN,campo,almaPen,estadoAlma,almaAt,almaMax,rolar,partesBase,B,setU,setVotoResultado,setVotoErro,votoMostrarChave,votoApiKey,setVotoApiKey,setVotoMostrarChave,votoModelo,setVotoModelo,votoLoading,votoErro,votoResultado,nivel,setVotoLoading,uiRef,ui},...args);
+ const Vitalidade=(...args)=>renderVitalidade({f,uv,d20r,mostrar,set,setF,CARD,PRI,BTN,campo,almaPen,estadoAlma,almaAt,almaMax,rolar,partesBase,B,setU,nivel,ui},...args);
 const Notas=(...args)=>renderNotas({f,set,CARD,BTN,setBk,PRI,setF,bk},...args);
 
 
